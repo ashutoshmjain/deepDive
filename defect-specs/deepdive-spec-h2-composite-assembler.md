@@ -1482,3 +1482,135 @@ tests (95 pass, 1 skip, 1 known pre-existing error in
 in an untouched file).
 V6 PASS: zero Mosaic runs, zero hub writes, zero auto-assemble/push, zero Patch
 runs, render path zero-diff.
+
+## Build summary XXI - Beats Studio Manim configurator (right side panel) + Mosaic retrigger removal
+
+Spec file `defect-specs/deepdive-spec-h2-design-section-manim.md` saved in
+deepDive (mdIngest is code-only). Note on `deepdive-prompt-remove-mosaic-retrigger.md`:
+that standalone prompt was never committed to `defect-specs/` in git (absent at
+pulled head `ed373e26`); its full Part B removal work is implemented here.
+
+STOP-RULE CHECK BEFORE BUILDING:
+1. Prompt composer: `_FRESH_PROMPT.format(...)` existed inline inside
+   `_gemini_fresh_choice` in `ddma/manim_fresh_design.py`, with no standalone
+   callable composer and no `GET /api/beats/design_prompt` route. Extracted the
+   exact template into `compose_design_prompt(...)` in `ddma/manim_fresh_design.py`
+   (reused by `_gemini_fresh_choice` — zero duplication) and exposed read-only
+   `GET /api/beats/design_prompt?ep=&clip_num=` in `ddma/beats_server.py`.
+2. Render-only / Re-render path: `/generate-manim-infographic` in
+   `ddma/scratch/run_curator.py` had `force_regen=False`, which routed to
+   `generate_or_load_storyboard_data` (pure cached redraw) and only accepted
+   async jobs when `fresh_design is not None`. Added the smallest extension:
+   `apply_configurator_overrides_to_storyboard` in `ddma/manim_fresh_design.py`
+   + the `is_rerender` branch in `run_curator.py` (when configurator fields are
+   unchanged from the stored storyboard, `changed=False` and the storyboard
+   bytes are untouched; when fields are modified, the stored storyboard is
+   updated deterministically with catalog validation and TeX resolution without
+   calling Gemini/deterministic choice) and enabled async polling for Re-render
+   jobs.
+
+WHAT WAS BUILT:
+- Part A (Three-panel layout + Manim configurator in right side panel):
+  - `ddma/beats.html`: three-column grid (`260px minmax(0, 1fr) 360px`) with
+    collapsible left (`#beats-left-pane`) and right (`#beats-right-pane`,
+    "MANIM — Design") side panels (`toggleSidePane('left'|'right', ...)`).
+  - Central pane (`#lf-manim-panel`) remains the status and landing space
+    (title, equation/anchor/diagram summary, status line, stages list, playable
+    Manim-only video, last outcome, and "Design this clip" `#btn-design-this-clip`
+    always enabled), with `#lf-manim-patch-bar` ("⚡ Patch (takes a few minutes)",
+    `#btn-patch-lf-chapter`) positioned BELOW the status/landing card so the
+    user sees the landed graphic before patching.
+  - Right-pane configurator (`#lf-manim-configurator`, rendered by
+    `renderManimConfigurator`):
+    (A1) Kind dropdown (`#lf-cfg-kind`: `FORMULA` / `ANCHOR` / `DIAGRAM`),
+    prefilled from the stored storyboard design when present, otherwise from the
+    deterministic scorer's pick (`_deterministic_choice`, read-only);
+    (A2) FORMULA slot: custom KaTeX dropdown (`#lf-cfg-eq-picker` /
+    `#lf-cfg-eq-trigger` / `#lf-cfg-eq-dropdown-list`) rendering each episode
+    catalog entry's `[index] section` and math via KaTeX (`katex.renderToString`,
+    using TeX attached to `fetch_episode_equations` from `EPISODE_TEX_SOURCES`
+    and `src/<ep>.md` display blocks), storing the catalog index in
+    `#lf-cfg-equation-ref`;
+    (A3) DIAGRAM slot: dropdown (`#lf-cfg-diagram`: `tunnel` / `numberline` /
+    `groundzero`);
+    (A4) ANCHOR slot: Label (`#lf-cfg-anchor-label`, 1-4 words) + Hook
+    (`#lf-cfg-anchor-hook`) text inputs prefilled from the stored design or clip
+    hook;
+    (A5) Directive (`#lf-manim-directive`, relocated into the configurator with
+    identical id, persistence, and override semantics);
+    (A6) Effective prompt (`#lf-cfg-effective-prompt`) + "Reset to default"
+    (`#btn-reset-effective-prompt`), showing the composed prompt (or stored
+    `design.prompt_override` on revisit) and sending edits as `prompt_override`;
+    (A7) Re-render button (`#btn-rerender-manim`), enabled ONLY when a stored
+    storyboard exists for the active clip (`has_storyboard === true`), disabled
+    otherwise.
+- Part B (Remove Mosaic retrigger from Beats Studio):
+  - `ddma/beats.html`: removed `#btn-retrigger-mosaic` ("↻ Retrigger Mosaic-only")
+    and `#beats-mosaic-status` from the top row with no gap; removed
+    `beatsMosaicRetrigger()` and the client `compositeRetrigger('mosaic')` branch.
+  - `ddma/beats_server.py`: `POST /api/beats/composite_retrigger` with
+    `side == "mosaic"` and `POST /api/beats/mosaic_retry` both refuse with HTTP
+    400 `{"success": False, "error": "Mosaic runs happen in Cutroom"}`.
+- Part C (Three-hop structured params wiring):
+  - Page (`collectConfiguratorPayload` -> `designArtifacts('clip')`,
+    `rerenderActiveClipManim()`, `switchClipToManim()`) -> Beats server
+    (`/api/beats/design_artifacts`, `_h2_run_design_group`,
+    `/api/beats/manim_retrigger`) -> Curator (`/generate-manim-infographic`) ->
+    `manim_fresh_design.design_clip_artifact` &
+    `apply_configurator_overrides_to_storyboard`.
+
+VERIFICATION (V1-V9):
+- V1 PASS: Right side panel renders `MANIM — Design` with Kind (`#lf-cfg-kind`),
+  active slot (`#lf-cfg-slot-container`), Directive (`#lf-manim-directive`),
+  Effective prompt (`#lf-cfg-effective-prompt`) + Reset (`#btn-reset-effective-prompt`),
+  and Re-render (`#btn-rerender-manim`); central pane keeps "Design this clip"
+  in the status/landing card and Patch in `#lf-manim-patch-bar` below it;
+  verified in Node DOM harness (`test_v1_v9_configurator_dom_prefill_reset_and_clip_switch`)
+  that a 249 clip with a stored storyboard prefills stored kind, catalog
+  equation index with KaTeX math, directive, and prompt override, with Re-render
+  enabled.
+- V2 PASS: `test_v2_kind_forces_anchor_formula_diagram` verifies: Kind=ANCHOR +
+  label `"BOUNDLESS HORIZON"` -> storyboard `kind: "anchor"`, label
+  `"BOUNDLESS HORIZON"`, report `"kind-forced: anchor"`; Kind=FORMULA +
+  `equation_ref=1` -> storyboard `kind: "formula"`, `equation_ref: 1`, exact
+  catalog norm, report `"kind-forced: formula; equation-picked: catalog 1"`;
+  Kind=DIAGRAM + `diagram="tunnel"` -> storyboard `kind: "diagram"`,
+  `diagram: "tunnel"`, report `"kind-forced: diagram; diagram-picked: tunnel"`.
+- V3 PASS: `test_v3_guard_out_of_range_equation_ref_degrades_to_anchor` +
+  `test_unmatched_equation_degrades_reported` verify out-of-range `equation_ref=99`
+  or non-catalog equation directives degrade to `kind: "anchor"` with
+  `"equation-rejected-not-on-page"` / `"directive-unmatched"` reported — never
+  an invented equation.
+- V4 PASS: `test_v4_prompt_override_records_fallback_deterministic_and_gemini`
+  verifies that editing the full prompt stores `design.prompt_override`; when
+  Gemini is unavailable/401, the deterministic fallback runs from the structured
+  params and reports `"prompt-override: fallback-deterministic"`; when Gemini is
+  available, the override is passed verbatim and reports `"prompt-override: gemini"`;
+  `resetConfiguratorPrompt()` restores the composed default prompt.
+- V5 PASS: `test_v5_rerender_unchanged_storyboard_vs_changed_override` verifies
+  Re-render with unchanged configurator values returns `changed=False` and leaves
+  storyboard bytes identical (pure redraw of stored storyboard via
+  `force_regen=False`), while changing a configurator value (or running
+  Re-design) updates the storyboard deterministically.
+- V6 PASS: `test_v6_mosaic_retrigger_removed_from_page_and_refused_by_server`
+  verifies zero occurrences of `btn-retrigger-mosaic`, `Retrigger Mosaic-only`,
+  or `beatsMosaicRetrigger` in `ddma/beats.html`; `POST /api/beats/composite_retrigger`
+  (`side="mosaic"`) and `POST /api/beats/mosaic_retry` both return HTTP 400
+  `"Mosaic runs happen in Cutroom"` with zero Mosaic runs; `"Retrigger Manim-only"`
+  remains intact.
+- V7 PASS: Patch (`#btn-patch-lf-chapter`) sits below the status/landing card,
+  disabled (`disabled`, `"Run Design this clip first."`) when a clip has no
+  Manim artifact (`!hasManim || artMtime == null`), and enabled after Design or
+  Re-render produces an artifact newer than the master (or when no master exists
+  yet).
+- V8 PASS: H3 directive tests (`test_manim_fresh_design_directive.py`, 6/6) and
+  all existing suites pass; all 21 episode 249 storyboards and 250-1 storyboard
+  are git-clean; zero Mosaic runs, zero hub writes, zero auto-assemble/push;
+  suites green in both clones: `deepDive` 103 tests + `mdIngest` 103 tests
+  (101 pass, 1 skip, 1 known pre-existing error in
+  `test_mosaic_pipeline_recovery.test_safe_load_json_resilience_to_missing_and_corrupt_files`
+  in an untouched file).
+- V9 PASS: `test_v1_v9_configurator_dom_prefill_reset_and_clip_switch` verifies
+  switching from clip 3 to clip 1 discards unsubmitted typing in both the
+  directive and effective-prompt boxes, prefills clip 1's own defaults, and
+  disables Re-render when clip 1 has no stored storyboard.
