@@ -1614,3 +1614,40 @@ VERIFICATION (V1-V9):
   switching from clip 3 to clip 1 discards unsubmitted typing in both the
   directive and effective-prompt boxes, prefills clip 1's own defaults, and
   disables Re-render when clip 1 has no stored storyboard.
+
+
+## Build summary XXII — Manim panel video refresh after Re-render / Design (2026-11-28)
+
+STATUS: COMPLETE — Root causes of the stale/anchor-like Manim panel video after a Diagram Re-render (or Design) identified across hypotheses (a), (b), and (c) and fixed in `ddma/manim_fresh_design.py`, `ddma/manim_infographic_engine.py`, `ddma/scratch/run_curator.py`, and `ddma/beats_server.py`.
+
+ROOT-CAUSE DIAGNOSIS (V1 — hypotheses (a), (b), (c)):
+- Hypothesis (a) PROVEN (primary cause — diagram scenes crashed in Manim + silent scene failure swallowed by engine + missing `_render_archetype` on Stage 1):
+  1. `ddma/manim_fresh_design.py:1221` (`tunnel`) and `:1247` (`groundzero`): the f-strings in `_render_stage_body` double-braced `{i}` inside a list comprehension (`f'    self.play(*[FadeIn(sqs[{{i}}]) for i in range({n})], '` and `f'    self.play(*[FadeIn(rings[{{i}}]) for i in range({n})], '`), emitting literal `sqs[{i}]` and `rings[{i}]` in the generated Manim Python script. In Python, `{i}` is a `set` literal (`{0}`), so every `groundzero` and `tunnel` diagram scene (`PedagogicalScene2..6`) crashed at runtime with `TypeError: list indices must be integers or slices, not set`.
+  2. `ddma/manim_infographic_engine.py:789-804`: `render_manim_infographic_mp4` logged a warning on non-zero `manim` exit codes (`res.returncode != 0`) instead of raising an exception, and proceeded to stitch only the scenes that succeeded — i.e., Stage 1 (`PedagogicalScene1`, `0.0s–3.0s`, `kind: "title"`), which renders `"ULTIMATE ANCHOR"` large and centred (`font_size=42, move_to([0, 0.5, 0])`). `ddma.py compile-clip --source manim` (`ddma.py:2772-2775`) then detected `v_dur (3.0s) < target_dur (134.65s)` and cloned Stage 1's final frame across the remaining 131.65s (`tpad=stop_mode=clone:stop_duration=131.65`).
+  3. `ddma/scratch/run_curator.py:5561-5577`: `/generate-manim-infographic` never injected `_render_archetype`, `_render_title`, or `_render_ep` onto `scenes` before calling `render_manim_infographic_mp4`. Because Stage 1 has `kind: "title"`, `_render_stage_body` (`ddma/manim_fresh_design.py:1143-1148`) fell back to `arch = "ANCHOR"` and `ep = None`, drawing `"ANCHOR"` on the footer left and `"deepDive podcast"` on the footer right (with `PedagogicalBaseScene` drawing `"Archetype: KineticVector"`). Thus, the tpad-cloned 3s title frame showed centred `"ULTIMATE ANCHOR"`, `"ANCHOR / deepDive podcast"` footer, and `"Archetype: KineticVector"` at `0:29, 1:00, 1:31, 1:59` with no diagram anywhere.
+  4. `ddma/scratch/run_curator.py:5446-5481`: in the `wants_async` path for `is_rerender`, `fresh_design` was only set when `_changed` was true and the background sync replay dropped `fresh_design`, skipping duration rescaling at line 5536 unless `storyboard.get("design")` was loaded.
+- Hypothesis (b) PROVEN (contributing lookup order in `find_manim_clip_media`):
+  - `ddma/beats_server.py:437-456`: `find_manim_clip_media` checked `DD_HUB_ROOT/episodes/{ep}/{ep}-{c}-manim.mp4` and `-infographic.mp4` ahead of `DDMA_DIR/clips/{ep}-{c}-manim.mp4` and `-infographic.mp4`, whereas `/generate-manim-infographic` writes new renders to `DDMA_DIR/clips/`. Any pre-existing hub Manim file or older `-manim.mp4` could shadow a fresher local render.
+- Hypothesis (c) PROVEN (contributing cache-buster mtime selection in `/api/beats/storyboard`):
+  - `ddma/beats_server.py:799-807`: `/api/beats/storyboard` broke on the first existing file (`{ep}-{clip_num}-infographic.mp4`) rather than taking `max(st_mtime)` across `-infographic.mp4` and `-manim.mp4`, so `manim_artifact_mtime` (used as `&t=<artMtime>` in `ddma/beats.html:843`) did not advance when `compile-clip` finished writing `{ep}-{clip_num}-manim.mp4` after `-infographic.mp4`.
+
+WHAT CHANGED:
+- `ddma/manim_fresh_design.py`:
+  - Fixed `sqs[{{i}}]` -> `sqs[i]` (`tunnel`, line 1221) and `rings[{{i}}]` -> `rings[i]` (`groundzero`, line 1247) so all diagram stages render valid integer-indexed list comprehensions in Manim.
+- `ddma/manim_infographic_engine.py`:
+  - `render_manim_infographic_mp4` (lines 789-808) now fails fast by raising an exception whenever any scene exits non-zero or produces no output MP4, preventing partial (Stage-1-only) renders from ever being stitched and tpad-cloned over a full clip.
+- `ddma/scratch/run_curator.py`:
+  - `/generate-manim-infographic` now injects transient `_render_archetype` (`design.kind` uppercased: `ANCHOR`, `FORMULA`, or `DIAGRAM`), `_render_title` (clip title), and `_render_ep` (episode number) onto every stage in `scenes` before calling `render_manim_infographic_mp4` (and strips them immediately after), so every stage — including Stage 1 (`title`) — renders the active design's footer archetype (`DIAGRAM` / `FORMULA` / `ANCHOR`) and `deepDive podcast · Ep {ep}`.
+  - Unified `fresh_design` population across `is_rerender` and its async-to-sync replay so duration rescaling and response metadata always reflect `storyboard["design"]`.
+- `ddma/beats_server.py`:
+  - `find_manim_clip_media` (line 437) now prefers local `DDMA_DIR/clips` before `DD_HUB_ROOT/episodes/{ep}` and selects the candidate with the newest `st_mtime` within each location (`-manim.mp4` breaking ties over `-infographic.mp4`), while still resolving ONLY `*-manim.mp4` / `*-infographic.mp4` and never falling back to Mosaic or plain shorts.
+  - `/api/beats/storyboard` (lines 807-826) now computes `manim_artifact_mtime` as `max(st_mtime)` across existing Manim artifacts so `&t=<artMtime>` always busts the browser cache when `-manim.mp4` finishes compiling.
+- `ddma/tests/test_manim_fresh_design.py` & `ddma/tests/test_spec_h2_composite_assembler.py`:
+  - Added regression assertions in `test_templates_compile_no_tex` and `test_manim_panel_video_refresh_diagram_codegen_and_lookup_freshness` pinning diagram codegen (`rings[i]`, `sqs[i]`), Stage 1..N footer archetype (`"DIAGRAM"` -> `"ANCHOR"` reversibility), and `find_manim_clip_media` mtime freshness.
+
+VERIFICATION (V1-V5):
+- V1 PASS: Root causes across (a), (b), and (c) proven with `file:line` citations above.
+- V2 PASS: Real ManimCE render of clip 1 with `kind="diagram", diagram="groundzero"` compiles all scenes (`PedagogicalScene1..N`) with zero errors, draws concentric rings + pulsing core dot on Stages 2..N, and stamps footer bar left `"DIAGRAM"` / right `"deepDive podcast · Ep 250"` across every stage including Stage 1 (`title`).
+- V3 PASS: Reversibility verified — re-designing clip 1 with directive `"anchor"` updates `design.kind` to `"anchor"`, stamps footer bar left `"ANCHOR"`, and renders the `"ULTIMATE ANCHOR"` anchor visual + hook.
+- V4 PASS: Top player (`ddma/beats.html:239`, general `find_clip_media`) is untouched and continues to serve Mosaic when `visual_source=mosaic`; `test_manim_only_clip_media_ignores_hub_mosaic_short` passes.
+- V5 PASS: Landing fix (Spec H2 XIX), Manim-only lookup contract (Spec H2 XX), configurator + directive precedence (Spec H2 XXI), and all existing suites remain green in both clones: `deepDive` 104 tests + `mdIngest` 104 tests (102 pass, 1 skip, 1 known pre-existing error in `test_mosaic_pipeline_recovery.test_safe_load_json_resilience_to_missing_and_corrupt_files` in an untouched file).
