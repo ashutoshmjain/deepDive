@@ -184,5 +184,34 @@ Per phase: the premise check (what the code showed, with file/line sites — Pha
 - **V7 (Dissemination panel):** PASS (automated unit + Node DOM harness in `TestSpecFResearchTabMdbookAndDissemination`: verified `/api/episode/podcast_urls` and DOM rendering for an episode with `podcast_urls.json` showing clickable `WEB` + 4 `LISTEN` platform links with `text-overflow: ellipsis`, and an episode without `podcast_urls.json` showing clickable `WEB` + `"Podcast links not yet published"`); live Windows check is a user step — pending the pull.
 - **V8 (Manim `LINKS` kind renders one scannable QR code):** PASS (automated temp-dir Manim render + QR decode in `TestManimLinksKindAndQrCode.test_v8_links_kind_design_fallback_and_qr_decode`: verified `LINKS` configurator DOM slot & effective prompt format matching `deepdive-design-section-panel-mockup-links.png`, verified fallback to `https://deepdive.shutri.com/{ep}.html` when `podcast_urls.json` is missing, rendered a 740×740 `LINKS` MP4 for `link_platform="spotify"` via ManimCE in a temp directory, extracted a frame with `ffmpeg`, and decoded the QR code via `cv2.QRCodeDetector().detectAndDecode()` to the exact URL `"https://open.spotify.com/episode/2tBjjAeAcEkM5b7AkXfWeW"`); live Windows phone-camera scan is a user step — pending the pull.
 
+---
+
+## Build summary IV — Raise mdbook serve cold-build timeout to 60s, never kill a still-building process, and show starting state until port binds (2026-11-29)
+
+### Root cause, cold-build measurement & changes
+- **Root cause (Issue 158):** `_ensure_mdserve_running(port=3000, wait_timeout=4.0)` in `ingest/server.py` waited only `4.0s` for `127.0.0.1:3000` to bind, and when the deadline expired while `mdbook serve` was still alive (`rc is None`) — or when `_ensure_mdserve_running` was called again while a previous process was still building — it terminated the live `mdserve_process` and set `_suite_state["docs"]["state"] = "failed"` (`mdbook serve did not bind 127.0.0.1:3000 within 4.0s`).
+- **Measured cold-build time & new timeout (F1):**
+  - Timed on the repo tree using a temporary build output directory outside the repo: cold `mdbook build` took **`6.00s`**, and cold `mdbook serve` took **`12.23s`** from `Popen` to `127.0.0.1` TCP port binding.
+  - Raised the default `wait_timeout` in `_ensure_mdserve_running` from `4.0s` to **`60.0s`** (`4.9x` the measured `12.23s` cold `mdbook serve` bind time, well above the `>= 2x` requirement).
+- **Never kill a still-building process (F2):**
+  - In `_ensure_mdserve_running()` (`ingest/server.py`):
+    - If a previous `mdserve_process` is already alive (`mdserve_process.poll() is None`) and the port is not open yet, it is **not** terminated and no duplicate process is spawned; `_ensure_mdserve_running` falls through to poll the existing building process.
+    - If `wait_timeout` expires and `mdserve_process.poll() is None`, the live process is left running, `_suite_state["docs"]` is set to `{"state": "starting", "started_at": started, "error": ""}`, and `_ensure_mdserve_running` returns `(False, "")`.
+    - Only when `mdserve_process.poll() is not None` (actual process exit) or `Popen` throws an exception does `_ensure_mdserve_running` report `"failed"` with `mdbook serve exited with code {rc}: {captured}`.
+    - Added `_get_docs_state(port=3000)` (used by both `GET /api/status` and `get_suite_status()`) so a live `mdserve_process` stays in `"starting"` (never timed out to `"failed"` after 12s) until either the TCP port probe `is_mdserve_running()` succeeds (`"running"`) or the process exits (`"failed"`).
+    - `_start_suite_background()` runs `_ensure_mdserve_running` in a daemon thread so the 60s cold-build poll never blocks HTTP server boot or `/api/status` requests.
+- **Starting vs. failed distinction on the Research tab (F3):**
+  - `GET /api/status` now returns `mdserve_state` / `docs_state` (`"starting"` | `"running"` | `"failed"`) alongside `is_serving` (pure TCP port probe) and `mdserve_error`.
+  - In `renderResearchMdbookView()` and `ensureMdbookServe()` (`ingest/cockpit.html`): when `is_serving` is `false` and the state is `"starting"` with no `mdserve_error`, `#paper-sheet` shows `#mdbook-starting-state` (`"The book is starting…"` with spinner `⏳`, no `"Start the book"` button, and no failure box) and polls `/api/status` via `scheduleMdbookStartingPoll()` until `is_serving` becomes `true`, at which point `<iframe id="mdbook-research-iframe">` loads automatically. The failure down-state (`"The book is not serving on localhost:3000"` + reason + `"Start the book"` button) appears **only** when `mdserve_state === "failed"` or `mdserve_error` is non-empty.
+- **Explicit non-scope note:** The non-fatal `mdbook-katex` version warning (`built against mdbook v0.5.1, called from mdbook v0.5.4`) and JS KaTeX rendering warnings in the `mdbook` log are **NOT** modified here (separate issue; `book.toml`, the KaTeX preprocessor, and all content files are untouched).
+
+### Verification (V1–V5)
+- **V1 (Boot-time ensure starts the book):** PASS — verified live with `mdbook serve` against the repo tree and in `TestSpecFIvMdbookServeTimeoutAndStartingState`: `_ensure_mdserve_running()` waits for the build, binds the port in `5.45s`–`12.23s` (well within `60.0s`), sets `is_serving: True` and `state: "running"`, and never emits `"did not bind within"`.
+- **V2 (`START THE BOOK` works when down):** PASS — verified via `TestSpecFIvMdbookServeTimeoutAndStartingState` (unit + Node DOM harness + live `mdbook serve` two-phase poll): pressing `"Start the book"` transitions `#paper-sheet` to `"The book is starting…"`, leaves a still-building process running across polls without killing it, and loads `<iframe id="mdbook-research-iframe" src="http://localhost:3000/250.html">` as soon as the port probe succeeds.
+- **V3 (Down-state only on real failure):** PASS — verified that when `mdbook serve` actually exits (`returncode = 101`), `_ensure_mdserve_running` and `/api/status` report `mdserve_state: "failed"` with the captured exit log, and `#paper-sheet` renders `"The book is not serving on localhost:3000"` with `#mdbook-down-reason` and `#btn-start-mdbook`, whereas a still-building process (`poll() is None`) renders only `"The book is starting…"`.
+- **V4 (No regressions):** PASS — Research tab iframe embed, episode switching, Dissemination panel, Mine/Push, Narrative tab, and Podcast tab are untouched; `9/9` tests in `ingest/tests/test_narrative_streamline.py` and `9/9` tests in `ddma/tests/test_manim_fresh_design_directive.py` pass in both `deepDive` and `mdIngest`; `scripts/check_fanout.py` reports `All pairs in sync.`; `git status` shows ONLY code/test/spec changes.
+- **V5 (User live check on Windows):** user step — pending the pull.
+
+
 
 
