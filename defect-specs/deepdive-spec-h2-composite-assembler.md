@@ -1710,3 +1710,38 @@ VERIFICATION (V1-V5):
 - V3 PASS: Verified by code and unit test (`test_v1_v2_v3_single_footer_all_kinds_and_design_artifacts_preserves_stored_design`) that an episode-wide `POST /api/beats/design_artifacts` (`{"ep": "250"}`) schedules a clip with a stored diagram design (`kind="diagram", diagram="groundzero", diagram_text="Is infinity a boundless horizon or a terminal wall?"`) as `force_regen=False, rerender=True` and preserves its `kind`, `diagram`, and `diagram_text` byte-identically through `apply_configurator_overrides_to_storyboard`, while scheduling a clip with no stored storyboard as `force_regen=True, rerender=False`. Zero repo files written.
 - V4: User step — pending the pull (live Windows UI verification on 250-1).
 - V5 PASS: Diagram rendering, configurator, fail-fast scene render, and `diagram_text` overrides (short, totally different, empty-fallback) all hold; `ddma/manim_infographic_engine.py` untouched; zero Mosaic runs, zero hub writes, zero auto-assemble/push; `git status` shows ONLY the intended code/test/spec changes with zero untracked files; test suites pass in both `deepDive` and `mdIngest` (`107` tests: `105` pass, `1` skip, `1` known pre-existing error in untouched `test_mosaic_pipeline_recovery.py`).
+
+
+## Build summary XXV — Clip 3 FORMULA Manim render landing + honest completion gate (2026-11-28)
+
+STATUS: COMPLETE — Fixed the premature `tex_tmp` SVG directory deletion and missing `equation_tex` backfill that caused Clip 3 (`FORMULA`, equation catalog `0`, `a(x - y) = 0`) to fail during background rendering after the design was saved, and added a hard post-render video existence verification gate so a design/render job never reports `"done"` when no video file was produced.
+
+ROOT-CAUSE DIAGNOSIS (A1 — case (a) proven with `file:line` evidence):
+- Which of (a)/(b)/(c) happened: **Case (a)** — the design was saved synchronously to `clip_3_storyboard.json` in the `async=1` handoff (`ddma/scratch/run_curator.py:5445-5462`), and then the background render thread (`_h2_manim_async_run`) failed during the Manim render while the UI Re-render progress bar finished and reset without surfacing the render error in the configurator or toast.
+- Two concrete bugs caused the FORMULA render failure on Clip 3 (while Clips 0, 1, 2 succeeded because they were `ANCHOR`/`DIAGRAM` and did not use `tex_tmp` / `SVGMobject`):
+  1. **Premature `shutil.rmtree(tex_tmp)` BEFORE `render_manim_infographic_mp4` (`ddma/scratch/run_curator.py:5569-5594`):**
+     For every `kind == "formula"` stage (`Stages 2..6`), `_fresh_tex.render_tex_rows_svg(_tex, tex_tmp, "clip3")` rendered the KaTeX-validated equation SVG (`clip3_row0.svg`) into `tex_tmp` and stored its path in `_st["_render_svg_rows"]` (line 5585). Immediately after the `for _st in scenes:` loop — at line 5587, **before** `_manim_engine.render_manim_infographic_mp4(...)` was called at line 5594 — `finally: shutil.rmtree(tex_tmp, ignore_errors=True)` executed and deleted `tex_tmp` and `clip3_row0.svg`. When Manim subsequently executed `SVGMobject("/tmp/texrows_250_3_.../clip3_row0.svg")` on Stage 2 (`PedagogicalScene2`), the SVG file no longer existed, crashing Manim with `FileNotFoundError` / `OSError`.
+  2. **Missing `equation_tex` backfill on unchanged-slot Re-render (`ddma/manim_fresh_design.py:870-871` & `ddma/scratch/run_curator.py:5582`):**
+     When `apply_configurator_overrides_to_storyboard` saw `same_kind and same_slot and same_dir and same_po` on a stored FORMULA storyboard that lacked `equation_tex`, it returned `(storyboard, False)` early without resolving `equation_tex` via `resolve_catalog_tex`, causing `run_curator.py:5583` to raise `REFUSAL: clip 3 formula stage has no equation_tex`.
+  3. **Swallowed HTTP 500 details & missing video-landed check (`ddma/scratch/run_curator.py:1873-1890`, `ddma/beats_server.py:234-248`, `ddma/beats.html:1209-1215`):**
+     `_h2_manim_async_run` did not read the JSON error body on `urllib.error.HTTPError`, `_h2_run_design_group` marked jobs `"done"` without verifying that a non-empty video file existed at one of the four checked paths, and `renderDesignStatus` in `beats.html` reset the Re-render button without showing the error message in `#lf-rerender-progress-status` or the toast.
+
+WHAT CHANGED:
+- `ddma/scratch/run_curator.py`:
+  - Wrapped `_manim_engine.render_manim_infographic_mp4(...)` inside the `try:` block so `finally: shutil.rmtree(tex_tmp, ignore_errors=True)` (and `_st.pop("_render_...", None)`) runs **after** Manim finishes rendering all formula SVG stages.
+  - Added on-the-fly `equation_tex` fallback resolution via `_fresh_tex.resolve_catalog_tex` when a stored formula storyboard lacks `equation_tex`.
+  - Updated `_h2_manim_async_run` to extract the JSON error message from `HTTPError` bodies and to verify that the compiled artifact exists and has `st_size > 0` before setting `state="done"`.
+- `ddma/manim_fresh_design.py`:
+  - Updated `apply_configurator_overrides_to_storyboard` so the `same_kind and same_slot` early return still backfills `equation_tex` (and `equation_ref`) via `resolve_catalog_tex` when missing on a formula storyboard.
+- `ddma/beats_server.py` & `ddma/beats.html`:
+  - Added `_h2_verify_manim_video_landed(ep, clip_num)` checking all four canonical Manim paths (`DDMA_DIR/clips/{ep}-{c}-infographic.mp4`, `DDMA_DIR/clips/{ep}-{c}-manim.mp4`, `DD_HUB_ROOT/episodes/{ep}/{ep}-{c}-infographic.mp4`, `DD_HUB_ROOT/episodes/{ep}/{ep}-{c}-manim.mp4`) and called it in `_h2_run_design_group` before setting `job["status"] = "done"`.
+  - Updated `renderDesignStatus` in `ddma/beats.html` to surface any job failure message directly in `#lf-rerender-progress-status` and the completion toast.
+
+VERIFICATION (V1–V6):
+- V1 PASS: Rendered a FORMULA clip (`equation_ref=0`, `a ( x − y ) = 0`, `equation_tex="a(x - y) = 0"`) to a temp directory outside the repo (deleted after inspection) through `apply_configurator_overrides_to_storyboard` -> `render_tex_rows_svg` -> `render_manim_infographic_mp4`: produced a non-empty `250-3-infographic.mp4` (`177,300` bytes) with valid `manim_artifact_mtime` and preserved `kind="formula"`, `equation_ref=0`, `equation_text="a ( x − y ) = 0"`. Zero repo files written.
+- V2 PASS: Verified by code and unit test (`TestClip3FormulaLandingAndHonestCompletion.test_v2_honest_complete_fails_when_no_video_file_produced`) that when a render job produces no video file at any of the four checked paths, `_h2_verify_manim_video_landed` raises `RuntimeError` and `_h2_run_design_group` sets `job["status"] = "failed"` with the failure reason in `job["error"]`. Zero repo files written.
+- V3 PASS (Part B — Cockpit mdbook status): `is_mdserve_running()` probes `127.0.0.1:3000` and returns `False` when a process handle is alive without port 3000 bound, and `_ensure_mdserve_running()` logs and surfaces startup/bind failures (see Spec F Build summary II).
+- V4 PASS (Part C — Cockpit SUMMARY.md deduplication): `parse_summary_structure()` and `sync_summary_file()` deduplicate all sections and place `#251` in Block Template (see Spec F Build summary II).
+- V5 PASS: No regressions across Beats Studio (`109` ddma tests in both clones: `107` pass, `1` skip, `1` known pre-existing error in untouched `test_mosaic_pipeline_recovery.py`) or Cockpit (`7/7` ingest tests pass in both clones); `scripts/check_fanout.py` reports `All pairs in sync.`; `git status` shows ONLY the intended code/test/spec changes with zero untracked files.
+- V6: User step — pending the pull (live Windows verification on Clip 3 FORMULA Re-render, localhost:3000 mdbook preview, and Cockpit left panel).
+

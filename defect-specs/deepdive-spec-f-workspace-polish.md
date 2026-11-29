@@ -123,3 +123,31 @@ Per phase: the premise check (what the code showed, with file/line sites — Pha
 - **V3 (No regressions):** PASS — `#native-audio-player` speed controls (`1x`/`1.5x`/`2x`), `#btn-trigger-gemini-deck` (`runGeminiReview()`), and `#podcast-export-deck-card` (`renderPodcast()`) remain intact; `ingest/tests` (`5/5` pass) and `ddma/tests` pass in both clones; `scripts/check_fanout.py` reports `All pairs in sync.`
 - **V4 (Live Episode 251 transcription):** user step — pending the pull.
 
+---
+
+## Build summary II — Honest mdbook preview status + SUMMARY.md mempool deduplication & Episode 251 template restoration (2026-11-28)
+
+### Root cause & changes
+- **Part B (mdbook preview falsely reports "running"):**
+  - **Root cause:** `is_mdserve_running()` (`ingest/server.py:203`) returned `True` whenever `mdserve_process.poll() is None` without probing `127.0.0.1:3000`, and `_ensure_mdserve_running()` (`ingest/server.py:58`) redirected `stdout/stderr` to `subprocess.DEVNULL` and returned `(True, "")` immediately after `Popen` without waiting for port 3000 to bind. Furthermore, **the user's hypothesis in B2 was confirmed**: `mdbook build` / `mdbook serve` fails with exit code `101` (`ERROR Summary parsing failed ... Caused by: Duplicate file in SUMMARY.md`) whenever `SUMMARY.md` contains duplicate filenames, so the Part C `SUMMARY.md` duplication bug also caused `mdbook serve` to fail its build while the Cockpit reported green `"🟢 Preview:3000"`.
+  - **Fix (`ingest/server.py`):**
+    - `is_mdserve_running(port=3000)` now returns `True` **only** when `127.0.0.1:3000` actually accepts a TCP connection (`_port_open(port)`), never on a process handle alone.
+    - `_ensure_mdserve_running(port=3000, wait_timeout=4.0)` heals `SUMMARY.md` via `sync_summary_file` if `_summary_needs_heal()` detects duplicate filenames on disk, captures `mdbook serve` stdout/stderr to a log file instead of `DEVNULL`, polls `_port_open(port)` until it binds (or the process exits), and on failure logs the captured output (`[suite] Failed to start Docs (mdbook :3000): ...`), sets `_suite_state["docs"]["state"] = "failed"`, and returns `(False, err_msg)`.
+- **Part C (Mempool duplicates in the left panel + Episode 251 placement):**
+  - **Root cause:**
+    1. In `sync_summary_file()` (`ingest/server.py:3395-3406`), the `for line in middle_lines:` loop emitted `_emit_mempool()` on `- [mempool](mempool.md)` and `_emit_template()` on `- [template](template.md)`, and then fell into `else: new_lines.append(line)` for all the indented child lines (`    - [Title](file.md)`) of the old `mempool` and `template` sections — re-appending every old child line (including drafts that had just been mined to template or deleted) and doubling the entries on every sync/drop/mine.
+    2. `parse_summary_structure()` (`ingest/server.py:3248-3306`) appended every markdown link with no deduplication.
+    3. When `_attention-as-ai-economic-engine.md` ("Intension and the Active Attention") was mined to `#251` (`src/251.md`), `sync_summary_file` kept the old `_attention-as-ai-economic-engine.md` line in `- [mempool](mempool.md)`, and `_ingest_research_payload_to_episode` did not check if a non-numeric slug's title already matched a mined episode in `template`.
+  - **Fix (`ingest/server.py`):**
+    - C1: `parse_summary_structure()` deduplicates `chain_items`, `template_items`, and `mempool_items` by `filename` and `slug` (keeping the first occurrence), promotes any numbered episode (`^\d+\.md$` or `number` set) found in `mempool` to `template_items`, auto-discovers any mined numbered `src/<num>.md` file on disk (`> max_chain_num`, such as `src/251.md`) into `template_items`, and filters out any stale mempool ghost entry whose normalized title matches a mined episode in `template_items` or `chain_items`.
+    - C2 & C3: `sync_summary_file()` deduplicates `template_items` and `mempool_items`, removes any mempool entry whose filename/slug/title is already in `template_items`, and skips all old child lines inside `- [mempool` and `- [template` when regenerating `middle_lines`. `_ingest_research_payload_to_episode()` matches incoming research drops by normalized title against `template` so an already-mined episode (like `#251 : Intension and the Active Attention`) stays in Block Template and never resurrects its old Mempool draft.
+
+### Verification (V1–V6)
+- **V1 (Part A — Clip 3 FORMULA Manim lands in temp dir):** PASS — see Spec H2 Build summary XXV.
+- **V2 (Part A — "complete" is honest):** PASS — see Spec H2 Build summary XXV.
+- **V3 (Part B — mdbook status tells the truth):** PASS — verified by code and unit test (`TestSpecFMdbookAndMempoolDedup.test_v3_mdserve_status_probes_port_and_logs_bind_failure`) that `is_mdserve_running()` returns `False` when `mdserve_process` is alive (`poll() is None`) but nothing is listening on the port, returns `True` only when a TCP listener answers on the port, and `_ensure_mdserve_running()` logs the captured `mdbook` error output and reports `state == "failed"` when `mdbook` fails to bind.
+- **V4 (Part C — no duplicates + 251 in Block Template):** PASS — verified by code and unit test (`TestSpecFMdbookAndMempoolDedup.test_v4_summary_parse_and_sync_deduplicate_and_place_251_in_template`) with a fixture `SUMMARY.md` containing 3× duplicated mempool drafts plus `_attention-as-ai-economic-engine.md` and `src/251.md`: `parse_summary_structure()` returns each mempool draft once (`_mathematics-of-cognition.md`, `_bitcoin-core-architecture.md`, `_quarks-as-photons-in-3d-space.md`), places `(251, "251.md", "251 : Intension and the Active Attention")` at the top of `template` ahead of `#250` and `#249`, and `sync_summary_file()` writes a clean `SUMMARY.md` with zero duplicate links.
+- **V5 (No regressions):** PASS — `7/7` tests in `ingest/tests/test_narrative_streamline.py` and `109` tests in `ddma/tests` pass in both clones; `scripts/check_fanout.py` reports `All pairs in sync.`; `git status` shows ONLY the intended code/test/spec changes with zero untracked files and zero edits to the repo's clean `src/SUMMARY.md`.
+- **V6 (User live checks on Windows):** user step — pending the pull.
+
+
