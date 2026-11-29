@@ -179,7 +179,7 @@
     "planPath": "episodes/250/plan.json",
     "clipsDir": "episodes/250/clips",
     "links": {},
-    "isDefault": true,
+    "isDefault": false,
     "availableClips": [
       0,
       1,
@@ -187,5 +187,15 @@
       3,
       4
     ]
+  },
+  {
+    "id": "251",
+    "number": 251,
+    "title": "Intension and the Active Attention",
+    "fullTitle": "Episode 251: Intension and the Active Attention",
+    "planPath": "episodes/251/plan.json",
+    "clipsDir": "episodes/251/clips",
+    "links": {},
+    "isDefault": true
   }
 ]

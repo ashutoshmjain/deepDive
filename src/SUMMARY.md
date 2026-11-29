@@ -47,6 +47,7 @@
     - [Mathematics of Cognition](_mathematics-of-cognition.md)
 
 - [template](template.md)
+    - [251 : Intension and the Active Attention](251.md)
     - [250 : What Exactly is Infinity?](250.md)
     - [249 : What Exactly is Reality](249.md)
     - [248 : What exactly is AI Autonomy](248.md)
