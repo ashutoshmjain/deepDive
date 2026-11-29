@@ -99,3 +99,27 @@ Source: the user's manual test of the Workspace page and both studios (2026-11-2
 ## Report
 
 Per phase: the premise check (what the code showed, with file/line sites — Phase 1 must include the full caller inventory of the transcription pipeline with its side-effect/deliberate classification; Phase 4 the mapping table; Phase 6 the two-pattern inventory), files changed, the fan-out check output, the Verify outcomes, and the two commit hashes. Then: the final heads of both repos, `git status` of both clones (any residue named, never silently left), and any divergence from this spec stated plainly with its reason.
+
+---
+
+## Build summary I — Restore the Transcribe Audio trigger on the Cockpit podcast tab (2026-11-28)
+
+### Root cause & changes
+- **Root cause:** Commit `e3503a2e` deleted the "2. Local Whisper Speech-to-Text Engine" card in `ingest/cockpit.html` (which contained `#whisper-model-select` and `#btn-transcribe`) when transcription was temporarily changed to auto-run on `dd_hub` sync, leaving `triggerWhisperTranscribe()` (`ingest/cockpit.html:4581`) and `POST /api/audio/transcribe` (`ingest/server.py:5018`) intact without any DOM trigger after Spec F removed the automatic sync call.
+- **Changes:**
+  - `ingest/cockpit.html`:
+    - Restored `#whisper-model-select` (`large-v3-turbo` selected by default, plus `small.en`, `small`, `base.en`, `base`, `medium.en`) and `#btn-transcribe` (`⚡ Transcribe Audio`, wired to `onclick="triggerWhisperTranscribe()"`) inside the Source Audio card (`#source-audio-track-card`) right above `#transcribe-status-text`.
+    - Updated `loadAudioStatus()` so `#btn-transcribe` is disabled (`⏳ Transcribing...`) while `data.job_status === 'processing'` and enabled (`!data.has_audio`, `⚡ Transcribe Audio`) when audio is ready.
+    - Updated `triggerWhisperTranscribe()` to disable `#btn-transcribe` (`⏳ Transcribing...`) immediately upon click and `await loadAudioStatus(selectedEpisode.filename)` when the background job starts.
+    - Updated the empty-state message in `renderPodcastStudioView()` (`#podcast-transcript-paper`) to name `"Source Audio (Audio Track) card"` and `"⚡ Transcribe Audio"`.
+  - `ingest/tests/test_narrative_streamline.py` (mirrored to `mdIngest/tests/test_narrative_streamline.py`):
+    - Added `TestSpecFTranscribeTrigger.test_v1_v2_v3_transcribe_trigger_dom_harness_and_guardrails` verifying V1, V2, and V3 via structural assertions and a Node DOM harness.
+  - `defect-specs/deepdive-spec-f-transcribe-trigger.md`:
+    - Saved the full spec document in `deepDive/defect-specs/`.
+
+### Verification (V1–V4)
+- **V1 (Button + select present and wired in the Source Audio card):** PASS — `#btn-transcribe` (`⚡ Transcribe Audio`, `onclick="triggerWhisperTranscribe()"`) and `#whisper-model-select` (`large-v3-turbo` default) are inside `#source-audio-track-card` alongside `#native-audio-player` and `#transcribe-status-text`; in Episode 251's state (`has_audio: true, has_transcript: false`), `#btn-transcribe` is enabled and `#podcast-transcript-paper` empty state names `"Source Audio (Audio Track) card"` and `"⚡ Transcribe Audio"`.
+- **V2 (Progress + confirm + never automatic):** PASS — `start_auto_transcription_pipeline` has a single caller in `ingest/server.py` (`POST /api/audio/transcribe`); loading status makes zero calls to `/api/audio/transcribe`; clicking `#btn-transcribe` disables the button, displays `⏳` progress in `#transcribe-status-text`, and POSTs `{"filename": "251.md", "model": "large-v3-turbo"}`; when `has_transcription` is true, `confirm(...)` gates re-transcription.
+- **V3 (No regressions):** PASS — `#native-audio-player` speed controls (`1x`/`1.5x`/`2x`), `#btn-trigger-gemini-deck` (`runGeminiReview()`), and `#podcast-export-deck-card` (`renderPodcast()`) remain intact; `ingest/tests` (`5/5` pass) and `ddma/tests` pass in both clones; `scripts/check_fanout.py` reports `All pairs in sync.`
+- **V4 (Live Episode 251 transcription):** user step — pending the pull.
+
