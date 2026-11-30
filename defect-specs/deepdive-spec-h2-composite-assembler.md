@@ -1807,4 +1807,45 @@ VERIFICATION (V1–V7):
 - V7 (user live check on Windows): user step — pending the pull.
 
 
+## Build summary XXVIII — Remove all captions from the longform; re-center the two 740×740 boxes below the host strip (2026-11-30, Issue 163 / Spec H2 XXIX)
+
+STATUS: COMPLETE — Removed both longform caption sets (the top-center karaoke ASS burn-in and the Manim pane's upper spoken-sentence stage text) from the longform composite and moved the two `740×740` boxes up to sit `10px` below the `1920×120` host strip at `(220, 130)` and `(960, 130)` while keeping the vertical shorts/reels captions completely untouched.
+
+NEW LONGFORM LAYOUT COORDINATES (`1920×1080` frame, `composite_frame_spec()` in `ddma/spec_h2_composite_assembler.py`):
+- **Frame:** `1920×1080` (`FRAME_W = 1920`, `FRAME_H = 1080`, `CHROME_FRAMERATE = 30`).
+- **Host strip:** `1920×120` at `(0, 0)` (`HOST_STRIP_W = 1920`, `HOST_STRIP_H = 120`, `loop_s = 3.0`, `SATOSHA` center `x = 590`, `SATOSHI` center `x = 1330`, mic icon center `x = 960`, pure `#000000` background) — unchanged.
+- **Captions band:** `None` (removed from the longform composite; vertical reels/shorts keep their ASS captions for mute viewers).
+- **Manim box (left pane):** `740×740` at `(220, 130)` (`ART_POS = (220, 130)`, spanning `x = 220..960`, `y = 130..870`, top edge `10px` below the host strip bottom `y = 120`). Shows only the visual artifact (diagram / formula / anchor / title / QR link + the artifact's own bottom title and `ARCHETYPE | deepDive podcast · Ep {ep}` footer bar) with zero spoken stage sentences.
+- **Mosaic box (right pane):** `740×740` at `(960, 130)` (`MOS_POS = (960, 130)`, spanning `x = 960..1700`, `y = 130..870`, top edge `10px` below the host strip bottom `y = 120`). Together the two `740×740` boxes span `x = 220..1700` (horizontally centered with `220px` left/right margins) and `y = 130..870`.
+- **Footer:** Delimiter line at `y = 970` (`x = 100..1820`); `"Manim"` bottom-left, `"N/total"` bottom-center (`CHROME_LABEL_Y = 1013`, blank on clip 0), `"Mosaic"` bottom-right — unchanged.
+
+WHAT CHANGED:
+- `ddma/spec_h2_composite_assembler.py`:
+  - Updated `ART_POS = (220, 130)` and `MOS_POS = (960, 130)` (from `(220, 230)` and `(960, 230)`), and updated `composite_frame_spec()` (`"captions_band": None`, `"origins": {"art": (220, 130), "mosaic": (960, 130)}`).
+  - Updated `segment_filter(clip_num, total_clips)` to overlay `[art]` at `220:130` and `[mos]` at `960:130` and removed `subtitles=caps_{clip_num}.ass,` completely.
+  - Updated `merge_clip_segment(...)` to stop calling `write_caption_ass` for longform segments (and to delete any stale `caps_{c_num}.ass` in `scratch/{ep}-merge/`). If a pre-Issue-163 `740×740` Manim infographic on disk (whose storyboard does not yet record `stage_text=False`) is re-merged before a full Manim re-render, `merge_clip_segment` also masks the legacy top stage-text band on `[1:v]` so re-merging immediately produces a caption-free Manim pane.
+  - Updated `inspect_clip_merge_readiness(...)` so any existing segment on disk whose `vf_{c_num}.txt` sidecar still contains `subtitles=` or the old `220:230` origin is flagged as `segment_fresh = False` (`merge_state = "needs_merge"`).
+- `ddma/manim_fresh_design.py` & `ddma/scratch/run_curator.py`:
+  - Removed `_sent` (the spoken stage sentence `Text` mobject at `y = 3.05` / `3.20` and `FadeIn(_sent)`) from `_render_stage_body` across all kinds (`formula`, `diagram`, `anchor`, `title`; `links` already had no `_sent`), and recorded `"stage_text": False` on `design`.
+  - Left `ddma.py` (`compile_clip` and `write_ass_file`) and `_caption_words` completely untouched so compiled `1080×1920` vertical shorts (`{ep}-{n}.mp4` and `{ep}-{n}-manim.mp4`) keep their captions for mute viewers.
+- `ddma/beats.html`:
+  - Added a 1-click `↻ Re-merge` button in `renderClipManimPanel` when `merge_status.state === 'merged'` so any already-merged clip can also be manually re-merged in one click.
+
+VERIFICATION (V1–V8):
+- V1–V5 PASS (code + temp-dir segment merge & Manim render verification): Verified in `TestSpecH2XxviiPerClipMergeAndAssembleMaster.test_v6_spec_h2_xxix_no_longform_captions_and_recentered_boxes_below_host_strip` that merged segments for clip 0 and clip 1 have zero karaoke ASS burned in (`no subtitles=`, no `caps_{n}.ass` written, stale `caps_0.ass` removed), the two `740×740` boxes are placed at `(220, 130)` and `(960, 130)` (`10px` below the `1920×120` host strip), `_render_stage_manim_code` renders zero `_sent` stage sentences across all kinds (`diagram`, `formula`, `anchor`, `title`, `links`), and `ddma.write_ass_file` for vertical shorts remains untouched and emits `Dialogue:` caption events.
+- V6 PASS (unit tests in both clones): All test suites pass in both `deepDive` and `mdIngest`:
+  - `ddma/tests/test_spec_h2_composite_assembler.py`: `35` tests (`34` pass, `1` environmental skip on 249 hub run files)
+  - `ddma/tests/test_manim_fresh_footer.py`: `7/7` pass
+  - `ddma/tests/test_manim_fresh_design_directive.py`: `9/9` pass
+  - `ddma/tests/test_manim_fresh_tex.py`: `16/16` pass
+  - `ddma/tests/test_manim_fresh_design.py`: `10/10` pass
+  - `ddma/tests/test_manim_fresh_design2.py`: `10/10` pass
+  - `ddma/tests/test_spec_h_composite_longform.py`: `23/23` pass
+  - `ingest/tests/test_narrative_streamline.py`: `9/9` pass
+  - `scripts/check_fanout.py`: `All pairs in sync.`
+- V7 (user live check on Windows): user step — pending the pull (re-merge clip 0 and at least one more merged clip on Windows and verify no captions and boxes at `y=130`).
+- V8 PASS (commit hygiene): Code, test, and spec changes only; spec file saved in `deepDive/defect-specs/deepdive-spec-h2-remove-longform-captions.md` only; `mdIngest` is code-only; `git status` clean.
+
+
+
 
