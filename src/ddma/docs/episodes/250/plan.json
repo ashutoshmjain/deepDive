@@ -4702,7 +4702,7 @@
         "source_start": 0.0,
         "source_end": 140.71,
         "_audio_sig": "af9098286c898e23b1ac319627cfe492",
-        "_compiled_sig": "89734128986731f211f6d8658be2d99f",
+        "_compiled_sig": "34275d26ae730a16c2e3d512bff15155",
         "published": true,
         "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-0.mp4",
         "mosaic_run_id": "54b3ea3a-7532-425d-b083-899a314d4d6c",
@@ -4721,7 +4721,7 @@
                 "visual": {
                     "type": "anchor",
                     "label": "WHAT EXACTLY IS INFINITY",
-                    "hook": "What if I told you that if you try to build a 16 -dimensional universe, the physical number one, multiplied by the physical number one, suddenly and violently equals exactly zero?",
+                    "hook": "If you try to build a 16 -dimensional universe, the number one, multiplied by the number one, equals exactly zero !",
                     "progress": 0.0,
                     "stage_index": 0,
                     "stage_count": 6
@@ -4741,7 +4741,7 @@
                 "visual": {
                     "type": "anchor",
                     "label": "WHAT EXACTLY IS INFINITY",
-                    "hook": "What if I told you that if you try to build a 16 -dimensional universe, the physical number one, multiplied by the physical number one, suddenly and violently equals exactly zero?",
+                    "hook": "If you try to build a 16 -dimensional universe, the number one, multiplied by the number one, equals exactly zero !",
                     "progress": 0.2,
                     "stage_index": 1,
                     "stage_count": 6
@@ -4761,7 +4761,7 @@
                 "visual": {
                     "type": "anchor",
                     "label": "WHAT EXACTLY IS INFINITY",
-                    "hook": "What if I told you that if you try to build a 16 -dimensional universe, the physical number one, multiplied by the physical number one, suddenly and violently equals exactly zero?",
+                    "hook": "If you try to build a 16 -dimensional universe, the number one, multiplied by the number one, equals exactly zero !",
                     "progress": 0.4,
                     "stage_index": 2,
                     "stage_count": 6
@@ -4781,7 +4781,7 @@
                 "visual": {
                     "type": "anchor",
                     "label": "WHAT EXACTLY IS INFINITY",
-                    "hook": "What if I told you that if you try to build a 16 -dimensional universe, the physical number one, multiplied by the physical number one, suddenly and violently equals exactly zero?",
+                    "hook": "If you try to build a 16 -dimensional universe, the number one, multiplied by the number one, equals exactly zero !",
                     "progress": 0.6,
                     "stage_index": 3,
                     "stage_count": 6
@@ -4801,7 +4801,7 @@
                 "visual": {
                     "type": "anchor",
                     "label": "WHAT EXACTLY IS INFINITY",
-                    "hook": "What if I told you that if you try to build a 16 -dimensional universe, the physical number one, multiplied by the physical number one, suddenly and violently equals exactly zero?",
+                    "hook": "If you try to build a 16 -dimensional universe, the number one, multiplied by the number one, equals exactly zero !",
                     "progress": 0.8,
                     "stage_index": 4,
                     "stage_count": 6
@@ -4821,7 +4821,7 @@
                 "visual": {
                     "type": "anchor",
                     "label": "WHAT EXACTLY IS INFINITY",
-                    "hook": "What if I told you that if you try to build a 16 -dimensional universe, the physical number one, multiplied by the physical number one, suddenly and violently equals exactly zero?",
+                    "hook": "If you try to build a 16 -dimensional universe, the number one, multiplied by the number one, equals exactly zero !",
                     "progress": 1.0,
                     "stage_index": 5,
                     "stage_count": 6
@@ -8928,7 +8928,7 @@
         "source_start": 140.75,
         "source_end": 341.17,
         "_audio_sig": "88a372d1270ce658745b74e6fc5313fe",
-        "_compiled_sig": "39848e29b2a3594c935efedd00bceea0",
+        "_compiled_sig": "3a3ca816644b090c3daf86884c1e395a",
         "published": true,
         "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-1.mp4",
         "infographic_scenes": [
@@ -8944,9 +8944,9 @@
                 "archetype": "fresh-title",
                 "footer_label": "TITLE",
                 "visual": {
-                    "type": "anchor",
-                    "label": "ULTIMATE ANCHOR",
-                    "hook": "Clip one, the ultimate anchor.",
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Is infinity a boundless horizon or a terminal wall?",
                     "progress": 0.0,
                     "stage_index": 0,
                     "stage_count": 6
@@ -8955,18 +8955,18 @@
             {
                 "start": 3.0,
                 "end": 28.82,
-                "kind": "anchor",
+                "kind": "diagram",
                 "title": "Ultimate Anchor",
-                "text": "Is infinity a boundless horizon or a terminal wall? That is the big question, really. Okay. Let's  unpack  this. When  we  look  at  the  physical  universe  or,  you  know,  when  we  look  at  quantum  mechanics  or  e",
+                "text": "Is infinity a boundless horizon or a terminal wall?",
                 "labels": [
                     "ULTIMATE ANCHOR"
                 ],
-                "archetype": "fresh-anchor",
-                "footer_label": "ANCHOR",
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
                 "visual": {
-                    "type": "anchor",
-                    "label": "ULTIMATE ANCHOR",
-                    "hook": "Clip one, the ultimate anchor.",
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Is infinity a boundless horizon or a terminal wall?",
                     "progress": 0.2,
                     "stage_index": 1,
                     "stage_count": 6
@@ -8975,18 +8975,18 @@
             {
                 "start": 28.82,
                 "end": 58.89,
-                "kind": "anchor",
+                "kind": "diagram",
                 "title": "Ultimate Anchor",
-                "text": "So  to  map  that  kind  of  physical  universe,  we  need  a  mathematical  system  that  is  entirely  foolproof. Absolutely  foolproof. Right. We  need  a  system  with  unbreakable  structural  integrity. But  what  ",
+                "text": "Is infinity a boundless horizon or a terminal wall?",
                 "labels": [
                     "ULTIMATE ANCHOR"
                 ],
-                "archetype": "fresh-anchor",
-                "footer_label": "ANCHOR",
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
                 "visual": {
-                    "type": "anchor",
-                    "label": "ULTIMATE ANCHOR",
-                    "hook": "Clip one, the ultimate anchor.",
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Is infinity a boundless horizon or a terminal wall?",
                     "progress": 0.4,
                     "stage_index": 2,
                     "stage_count": 6
@@ -8995,18 +8995,18 @@
             {
                 "start": 58.89,
                 "end": 93.09,
-                "kind": "anchor",
+                "kind": "diagram",
                 "title": "Ultimate Anchor",
-                "text": "The  absolute  essence  of  a  division  algebra  is  that  it's  this  pristine,  continuous  mathematical  space. It  is  an  algebraic  environment  that  is  completely  and  utterly  free  of  structural  traps. Fre",
+                "text": "Is infinity a boundless horizon or a terminal wall?",
                 "labels": [
                     "ULTIMATE ANCHOR"
                 ],
-                "archetype": "fresh-anchor",
-                "footer_label": "ANCHOR",
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
                 "visual": {
-                    "type": "anchor",
-                    "label": "ULTIMATE ANCHOR",
-                    "hook": "Clip one, the ultimate anchor.",
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Is infinity a boundless horizon or a terminal wall?",
                     "progress": 0.6,
                     "stage_index": 3,
                     "stage_count": 6
@@ -9015,18 +9015,18 @@
             {
                 "start": 93.09,
                 "end": 122.76,
-                "kind": "anchor",
+                "kind": "diagram",
                 "title": "Ultimate Anchor",
-                "text": "I  want  to  make  sure  we  are  visualizing  this  correctly  rather  than  relying  on,  like,  abstract  terms. In  our  previous  notes,  we  used  this  idea  of  a  flawless,  infinitely  stretching  highway. Yes,",
+                "text": "Is infinity a boundless horizon or a terminal wall?",
                 "labels": [
                     "ULTIMATE ANCHOR"
                 ],
-                "archetype": "fresh-anchor",
-                "footer_label": "ANCHOR",
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
                 "visual": {
-                    "type": "anchor",
-                    "label": "ULTIMATE ANCHOR",
-                    "hook": "Clip one, the ultimate anchor.",
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Is infinity a boundless horizon or a terminal wall?",
                     "progress": 0.8,
                     "stage_index": 4,
                     "stage_count": 6
@@ -9035,18 +9035,18 @@
             {
                 "start": 122.76,
                 "end": 134.65,
-                "kind": "anchor",
+                "kind": "diagram",
                 "title": "Ultimate Anchor",
-                "text": "It  scales  logically. But  what  happens  if  the  algebra  isn't  a  division  algebra? Imagine  if  suddenly,  right  in  the  middle  of  that  pristine  road,  there  is  a  pothole. But  a  very  specific  kind  of",
+                "text": "Is infinity a boundless horizon or a terminal wall?",
                 "labels": [
                     "ULTIMATE ANCHOR"
                 ],
-                "archetype": "fresh-anchor",
-                "footer_label": "ANCHOR",
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
                 "visual": {
-                    "type": "anchor",
-                    "label": "ULTIMATE ANCHOR",
-                    "hook": "Clip one, the ultimate anchor.",
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Is infinity a boundless horizon or a terminal wall?",
                     "progress": 1.0,
                     "stage_index": 5,
                     "stage_count": 6
@@ -14122,9 +14122,132 @@
         "source_start": 341.63,
         "source_end": 576.62,
         "_audio_sig": "8fa878bc8b4886f7cd6e3bdbf8b3cdcd",
-        "_compiled_sig": "6b3c03833312f3299bdde233320bff3c",
+        "_compiled_sig": "d514b542f965f8943f12e62ee069dfd9",
         "published": true,
-        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-2.mp4"
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-2.mp4",
+        "infographic_scenes": [
+            {
+                "start": 0.0,
+                "end": 5.87,
+                "kind": "title",
+                "title": "Logic Bomb",
+                "text": "Logic Bomb",
+                "labels": [
+                    "LOGIC BOMB"
+                ],
+                "archetype": "fresh-title",
+                "footer_label": "TITLE",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "progress": 0.0,
+                    "stage_index": 0,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 5.87,
+                "end": 25.54,
+                "kind": "diagram",
+                "title": "Logic Bomb",
+                "text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                "labels": [
+                    "LOGIC BOMB"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "progress": 0.2,
+                    "stage_index": 1,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 25.54,
+                "end": 56.45,
+                "kind": "diagram",
+                "title": "Logic Bomb",
+                "text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                "labels": [
+                    "LOGIC BOMB"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "progress": 0.4,
+                    "stage_index": 2,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 56.45,
+                "end": 88.36,
+                "kind": "diagram",
+                "title": "Logic Bomb",
+                "text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                "labels": [
+                    "LOGIC BOMB"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "progress": 0.6,
+                    "stage_index": 3,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 88.36,
+                "end": 120.21,
+                "kind": "diagram",
+                "title": "Logic Bomb",
+                "text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                "labels": [
+                    "LOGIC BOMB"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "progress": 0.8,
+                    "stage_index": 4,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 120.21,
+                "end": 165.25,
+                "kind": "diagram",
+                "title": "Logic Bomb",
+                "text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                "labels": [
+                    "LOGIC BOMB"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "progress": 1.0,
+                    "stage_index": 5,
+                    "stage_count": 6
+                }
+            }
+        ],
+        "infographic_ready": true
     },
     {
         "num": 3,
@@ -19658,9 +19781,132 @@
         "source_start": 576.66,
         "source_end": 736.24,
         "_audio_sig": "70b852d2e6d62d59ba26cc84767e988c",
-        "_compiled_sig": "b11927f3253a4e24046ed3850f88f82a",
+        "_compiled_sig": "f4de458ba0d58d98fd3c800ef99af820",
         "published": true,
-        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-3.mp4"
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-3.mp4",
+        "infographic_scenes": [
+            {
+                "start": 0.0,
+                "end": 5.38,
+                "kind": "title",
+                "title": "Cancellation Law",
+                "text": "Cancellation Law",
+                "labels": [
+                    "CANCELLATION LAW"
+                ],
+                "archetype": "fresh-title",
+                "footer_label": "TITLE",
+                "visual": {
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
+                    "progress": 0.0,
+                    "stage_index": 0,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 5.38,
+                "end": 43.75,
+                "kind": "formula",
+                "title": "Cancellation Law",
+                "text": "This is where things get genuinely unnerving. we think about normal logic, the kind of logic we use to navigate our everyday lives and the kind physicists use to track particles, it relies on something fundamentally impo",
+                "labels": [
+                    "CANCELLATION LAW"
+                ],
+                "archetype": "fresh-formula",
+                "footer_label": "FORMULA",
+                "visual": {
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
+                    "progress": 0.2,
+                    "stage_index": 1,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 43.75,
+                "end": 74.96,
+                "kind": "formula",
+                "title": "Cancellation Law",
+                "text": "You just divide by five. Exactly. You simply divide by five and you know with absolute certainty that my starting number was four. The operation is entirely reversible. What's fascinating here is that zero divisors compl",
+                "labels": [
+                    "CANCELLATION LAW"
+                ],
+                "archetype": "fresh-formula",
+                "footer_label": "FORMULA",
+                "visual": {
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
+                    "progress": 0.4,
+                    "stage_index": 2,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 74.96,
+                "end": 99.18,
+                "kind": "formula",
+                "title": "Cancellation Law",
+                "text": "Right. Think about the implications. If I show you a mathematical zero and I tell you it was created in a system that contains zero divisors, you have absolutely no way of knowing which two non -zero entities collided to",
+                "labels": [
+                    "CANCELLATION LAW"
+                ],
+                "archetype": "fresh-formula",
+                "footer_label": "FORMULA",
+                "visual": {
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
+                    "progress": 0.6,
+                    "stage_index": 3,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 99.18,
+                "end": 127.61,
+                "kind": "formula",
+                "title": "Cancellation Law",
+                "text": "We talked about a paper shredder earlier, but let's, you know, refine that a bit. Go for it. A standard paper shredder cuts a document in two tiny strips. It destroys the readability, but technically, if you had enough t",
+                "labels": [
+                    "CANCELLATION LAW"
+                ],
+                "archetype": "fresh-formula",
+                "footer_label": "FORMULA",
+                "visual": {
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
+                    "progress": 0.8,
+                    "stage_index": 4,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 127.61,
+                "end": 169.94,
+                "kind": "formula",
+                "title": "Cancellation Law",
+                "text": "It is like dropping the document into a vat of powerful acid. The chemical bonds dissolve. The paper turns into a generic slurry. You can analyze that slurry all day long, but you can never, ever reconstruct the specific",
+                "labels": [
+                    "CANCELLATION LAW"
+                ],
+                "archetype": "fresh-formula",
+                "footer_label": "FORMULA",
+                "visual": {
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
+                    "progress": 1.0,
+                    "stage_index": 5,
+                    "stage_count": 6
+                }
+            }
+        ],
+        "infographic_ready": true
     },
     {
         "num": 4,
@@ -24129,9 +24375,138 @@
         "source_start": 736.32,
         "source_end": 901.4,
         "_audio_sig": "62bea5a39671785e6b1a57d42867b228",
-        "_compiled_sig": "c12420aeeac9c3a519c0e987188058bc",
+        "_compiled_sig": "e2767d344035a5df9007bd84e71d5455",
         "published": true,
-        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-4.mp4"
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-4.mp4",
+        "infographic_scenes": [
+            {
+                "start": 0.0,
+                "end": 3.0,
+                "kind": "links",
+                "title": "Absolute Indeterminate Infinity",
+                "text": "Web",
+                "labels": [
+                    "ABSOLUTE INDETERMINATE I"
+                ],
+                "archetype": "fresh-links",
+                "footer_label": "LINKS",
+                "visual": {
+                    "type": "links",
+                    "link_platform": "web",
+                    "link_label": "Web",
+                    "link_url": "https://deepdive.shutri.com/250.html",
+                    "progress": 0.0,
+                    "stage_index": 0,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 3.0,
+                "end": 31.19,
+                "kind": "links",
+                "title": "Absolute Indeterminate Infinity",
+                "text": "Web",
+                "labels": [
+                    "ABSOLUTE INDETERMINATE I"
+                ],
+                "archetype": "fresh-links",
+                "footer_label": "LINKS",
+                "visual": {
+                    "type": "links",
+                    "link_platform": "web",
+                    "link_label": "Web",
+                    "link_url": "https://deepdive.shutri.com/250.html",
+                    "progress": 0.2,
+                    "stage_index": 1,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 31.19,
+                "end": 60.73,
+                "kind": "links",
+                "title": "Absolute Indeterminate Infinity",
+                "text": "Web",
+                "labels": [
+                    "ABSOLUTE INDETERMINATE I"
+                ],
+                "archetype": "fresh-links",
+                "footer_label": "LINKS",
+                "visual": {
+                    "type": "links",
+                    "link_platform": "web",
+                    "link_label": "Web",
+                    "link_url": "https://deepdive.shutri.com/250.html",
+                    "progress": 0.4,
+                    "stage_index": 2,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 60.73,
+                "end": 92.03,
+                "kind": "links",
+                "title": "Absolute Indeterminate Infinity",
+                "text": "Web",
+                "labels": [
+                    "ABSOLUTE INDETERMINATE I"
+                ],
+                "archetype": "fresh-links",
+                "footer_label": "LINKS",
+                "visual": {
+                    "type": "links",
+                    "link_platform": "web",
+                    "link_label": "Web",
+                    "link_url": "https://deepdive.shutri.com/250.html",
+                    "progress": 0.6,
+                    "stage_index": 3,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 92.03,
+                "end": 135.05,
+                "kind": "links",
+                "title": "Absolute Indeterminate Infinity",
+                "text": "Web",
+                "labels": [
+                    "ABSOLUTE INDETERMINATE I"
+                ],
+                "archetype": "fresh-links",
+                "footer_label": "LINKS",
+                "visual": {
+                    "type": "links",
+                    "link_platform": "web",
+                    "link_label": "Web",
+                    "link_url": "https://deepdive.shutri.com/250.html",
+                    "progress": 0.8,
+                    "stage_index": 4,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 135.05,
+                "end": 154.62,
+                "kind": "links",
+                "title": "Absolute Indeterminate Infinity",
+                "text": "Web",
+                "labels": [
+                    "ABSOLUTE INDETERMINATE I"
+                ],
+                "archetype": "fresh-links",
+                "footer_label": "LINKS",
+                "visual": {
+                    "type": "links",
+                    "link_platform": "web",
+                    "link_label": "Web",
+                    "link_url": "https://deepdive.shutri.com/250.html",
+                    "progress": 1.0,
+                    "stage_index": 5,
+                    "stage_count": 6
+                }
+            }
+        ],
+        "infographic_ready": true
     },
     {
         "num": 5,
@@ -24180,8 +24555,4704 @@
                 "music_file": "music/deepDive-conclusion.mp3"
             }
         ],
-        "locked": false,
-        "visual_source": "mosaic"
+        "locked": true,
+        "visual_source": "mosaic",
+        "mosaic_run_id": "eec97e65-9185-455e-8e7e-67bfeaa4c531",
+        "_caption_words": [
+            {
+                "word": "Clip",
+                "start": 0.03,
+                "end": 0.53
+            },
+            {
+                "word": "5,",
+                "start": 0.53,
+                "end": 0.83
+            },
+            {
+                "word": "the",
+                "start": 1.13,
+                "end": 1.33
+            },
+            {
+                "word": "terminal",
+                "start": 1.33,
+                "end": 1.63
+            },
+            {
+                "word": "boundary.",
+                "start": 1.63,
+                "end": 2.05
+            },
+            {
+                "word": "We",
+                "start": 2.05,
+                "end": 2.97
+            },
+            {
+                "word": "are",
+                "start": 2.97,
+                "end": 3.15
+            },
+            {
+                "word": "exploring",
+                "start": 3.15,
+                "end": 3.53
+            },
+            {
+                "word": "what",
+                "start": 3.53,
+                "end": 3.73
+            },
+            {
+                "word": "happens",
+                "start": 3.73,
+                "end": 4.13
+            },
+            {
+                "word": "when",
+                "start": 4.13,
+                "end": 4.39
+            },
+            {
+                "word": "infinity",
+                "start": 4.39,
+                "end": 4.81
+            },
+            {
+                "word": "ceases",
+                "start": 4.81,
+                "end": 5.23
+            },
+            {
+                "word": "to",
+                "start": 5.23,
+                "end": 5.45
+            },
+            {
+                "word": "be",
+                "start": 5.45,
+                "end": 5.61
+            },
+            {
+                "word": "an",
+                "start": 5.61,
+                "end": 5.85
+            },
+            {
+                "word": "open",
+                "start": 5.85,
+                "end": 6.19
+            },
+            {
+                "word": "horizon",
+                "start": 6.19,
+                "end": 6.71
+            },
+            {
+                "word": "and",
+                "start": 6.71,
+                "end": 7.09
+            },
+            {
+                "word": "becomes",
+                "start": 7.09,
+                "end": 7.45
+            },
+            {
+                "word": "a",
+                "start": 7.45,
+                "end": 7.71
+            },
+            {
+                "word": "fixed,",
+                "start": 7.71,
+                "end": 8.29
+            },
+            {
+                "word": "inescapable",
+                "start": 8.99,
+                "end": 9.73
+            },
+            {
+                "word": "trap.",
+                "start": 9.73,
+                "end": 10.03
+            },
+            {
+                "word": "It's",
+                "start": 14.9,
+                "end": 15.04
+            },
+            {
+                "word": "a",
+                "start": 15.04,
+                "end": 15.1
+            },
+            {
+                "word": "completely",
+                "start": 15.1,
+                "end": 15.36
+            },
+            {
+                "word": "different",
+                "start": 15.36,
+                "end": 15.66
+            },
+            {
+                "word": "paradigm.",
+                "start": 15.66,
+                "end": 16.0
+            },
+            {
+                "word": "Okay,",
+                "start": 16.7,
+                "end": 17.34
+            },
+            {
+                "word": "we",
+                "start": 17.48,
+                "end": 17.6
+            },
+            {
+                "word": "just",
+                "start": 17.6,
+                "end": 17.94
+            },
+            {
+                "word": "established",
+                "start": 17.94,
+                "end": 18.44
+            },
+            {
+                "word": "that",
+                "start": 18.44,
+                "end": 18.7
+            },
+            {
+                "word": "in",
+                "start": 18.7,
+                "end": 18.86
+            },
+            {
+                "word": "a",
+                "start": 18.86,
+                "end": 18.98
+            },
+            {
+                "word": "flawless",
+                "start": 18.98,
+                "end": 19.48
+            },
+            {
+                "word": "system,",
+                "start": 19.48,
+                "end": 20.02
+            },
+            {
+                "word": "dividing",
+                "start": 20.24,
+                "end": 20.54
+            },
+            {
+                "word": "by",
+                "start": 20.54,
+                "end": 20.76
+            },
+            {
+                "word": "a",
+                "start": 20.76,
+                "end": 20.94
+            },
+            {
+                "word": "number",
+                "start": 20.94,
+                "end": 21.14
+            },
+            {
+                "word": "approaching",
+                "start": 21.14,
+                "end": 21.58
+            },
+            {
+                "word": "zero",
+                "start": 21.58,
+                "end": 21.94
+            },
+            {
+                "word": "gives",
+                "start": 21.94,
+                "end": 22.32
+            },
+            {
+                "word": "you",
+                "start": 22.32,
+                "end": 22.48
+            },
+            {
+                "word": "an",
+                "start": 22.48,
+                "end": 22.62
+            },
+            {
+                "word": "open",
+                "start": 22.62,
+                "end": 22.9
+            },
+            {
+                "word": "horizon",
+                "start": 22.9,
+                "end": 23.36
+            },
+            {
+                "word": "of",
+                "start": 23.36,
+                "end": 23.6
+            },
+            {
+                "word": "boundless",
+                "start": 23.6,
+                "end": 24.02
+            },
+            {
+                "word": "growth.",
+                "start": 24.02,
+                "end": 24.36
+            },
+            {
+                "word": "But",
+                "start": 24.62,
+                "end": 25.26
+            },
+            {
+                "word": "what",
+                "start": 25.26,
+                "end": 25.6
+            },
+            {
+                "word": "mechanically",
+                "start": 25.6,
+                "end": 26.44
+            },
+            {
+                "word": "happens",
+                "start": 26.44,
+                "end": 26.8
+            },
+            {
+                "word": "in",
+                "start": 26.8,
+                "end": 27.04
+            },
+            {
+                "word": "a",
+                "start": 27.04,
+                "end": 27.12
+            },
+            {
+                "word": "mathematical",
+                "start": 27.12,
+                "end": 27.48
+            },
+            {
+                "word": "system",
+                "start": 27.48,
+                "end": 27.92
+            },
+            {
+                "word": "that",
+                "start": 27.92,
+                "end": 28.14
+            },
+            {
+                "word": "does",
+                "start": 28.14,
+                "end": 28.5
+            },
+            {
+                "word": "contain",
+                "start": 28.5,
+                "end": 28.92
+            },
+            {
+                "word": "zero",
+                "start": 28.92,
+                "end": 29.22
+            },
+            {
+                "word": "divisors?",
+                "start": 29.22,
+                "end": 29.74
+            },
+            {
+                "word": "In",
+                "start": 30.0,
+                "end": 30.36
+            },
+            {
+                "word": "those",
+                "start": 30.36,
+                "end": 30.56
+            },
+            {
+                "word": "corrupted",
+                "start": 30.56,
+                "end": 30.88
+            },
+            {
+                "word": "systems,",
+                "start": 30.88,
+                "end": 31.46
+            },
+            {
+                "word": "attempting",
+                "start": 32.06,
+                "end": 32.34
+            },
+            {
+                "word": "to",
+                "start": 32.34,
+                "end": 32.54
+            },
+            {
+                "word": "navigate",
+                "start": 32.54,
+                "end": 32.88
+            },
+            {
+                "word": "division",
+                "start": 32.88,
+                "end": 33.28
+            },
+            {
+                "word": "by",
+                "start": 33.28,
+                "end": 33.46
+            },
+            {
+                "word": "zero",
+                "start": 33.46,
+                "end": 33.68
+            },
+            {
+                "word": "does",
+                "start": 33.68,
+                "end": 33.86
+            },
+            {
+                "word": "not",
+                "start": 33.86,
+                "end": 34.08
+            },
+            {
+                "word": "scale",
+                "start": 34.08,
+                "end": 34.46
+            },
+            {
+                "word": "endlessly",
+                "start": 34.46,
+                "end": 35.06
+            },
+            {
+                "word": "toward",
+                "start": 35.06,
+                "end": 35.38
+            },
+            {
+                "word": "an",
+                "start": 35.38,
+                "end": 35.56
+            },
+            {
+                "word": "open",
+                "start": 35.56,
+                "end": 35.72
+            },
+            {
+                "word": "sky.",
+                "start": 35.72,
+                "end": 36.08
+            },
+            {
+                "word": "It",
+                "start": 36.26,
+                "end": 36.38
+            },
+            {
+                "word": "doesn't.",
+                "start": 36.38,
+                "end": 36.76
+            },
+            {
+                "word": "No.",
+                "start": 36.76,
+                "end": 37.24
+            },
+            {
+                "word": "Instead,",
+                "start": 37.76,
+                "end": 38.14
+            },
+            {
+                "word": "it",
+                "start": 38.28,
+                "end": 38.34
+            },
+            {
+                "word": "hits",
+                "start": 38.34,
+                "end": 38.5
+            },
+            {
+                "word": "a",
+                "start": 38.5,
+                "end": 38.62
+            },
+            {
+                "word": "massive",
+                "start": 38.62,
+                "end": 38.92
+            },
+            {
+                "word": "structural",
+                "start": 38.92,
+                "end": 39.56
+            },
+            {
+                "word": "wall.",
+                "start": 39.56,
+                "end": 40.1
+            },
+            {
+                "word": "It",
+                "start": 40.26,
+                "end": 40.8
+            },
+            {
+                "word": "hits",
+                "start": 40.8,
+                "end": 40.96
+            },
+            {
+                "word": "a",
+                "start": 40.96,
+                "end": 41.06
+            },
+            {
+                "word": "known",
+                "start": 41.06,
+                "end": 41.32
+            },
+            {
+                "word": "determinate",
+                "start": 41.32,
+                "end": 42.0
+            },
+            {
+                "word": "state",
+                "start": 42.0,
+                "end": 42.24
+            },
+            {
+                "word": "where",
+                "start": 42.24,
+                "end": 42.38
+            },
+            {
+                "word": "the",
+                "start": 42.38,
+                "end": 42.5
+            },
+            {
+                "word": "math",
+                "start": 42.5,
+                "end": 42.7
+            },
+            {
+                "word": "simply",
+                "start": 42.7,
+                "end": 43.34
+            },
+            {
+                "word": "breaks.",
+                "start": 43.34,
+                "end": 43.64
+            },
+            {
+                "word": "It",
+                "start": 43.82,
+                "end": 43.98
+            },
+            {
+                "word": "just",
+                "start": 43.98,
+                "end": 44.16
+            },
+            {
+                "word": "snaps.",
+                "start": 44.16,
+                "end": 44.52
+            },
+            {
+                "word": "Exactly.",
+                "start": 44.88,
+                "end": 45.2
+            },
+            {
+                "word": "In",
+                "start": 45.42,
+                "end": 45.72
+            },
+            {
+                "word": "a",
+                "start": 45.72,
+                "end": 45.8
+            },
+            {
+                "word": "mathematical",
+                "start": 45.8,
+                "end": 46.14
+            },
+            {
+                "word": "space",
+                "start": 46.14,
+                "end": 46.58
+            },
+            {
+                "word": "riddled",
+                "start": 46.58,
+                "end": 46.9
+            },
+            {
+                "word": "with",
+                "start": 46.9,
+                "end": 47.12
+            },
+            {
+                "word": "zero",
+                "start": 47.12,
+                "end": 47.44
+            },
+            {
+                "word": "divisors,",
+                "start": 47.44,
+                "end": 48.06
+            },
+            {
+                "word": "the",
+                "start": 48.26,
+                "end": 48.94
+            },
+            {
+                "word": "zero",
+                "start": 48.94,
+                "end": 49.24
+            },
+            {
+                "word": "divisor",
+                "start": 49.24,
+                "end": 49.66
+            },
+            {
+                "word": "acts",
+                "start": 49.66,
+                "end": 49.94
+            },
+            {
+                "word": "as",
+                "start": 49.94,
+                "end": 50.08
+            },
+            {
+                "word": "a",
+                "start": 50.08,
+                "end": 50.2
+            },
+            {
+                "word": "definitive",
+                "start": 50.2,
+                "end": 50.62
+            },
+            {
+                "word": "fatal",
+                "start": 50.62,
+                "end": 51.46
+            },
+            {
+                "word": "endpoint.",
+                "start": 51.46,
+                "end": 51.84
+            },
+            {
+                "word": "It",
+                "start": 51.86,
+                "end": 52.16
+            },
+            {
+                "word": "is",
+                "start": 52.16,
+                "end": 52.28
+            },
+            {
+                "word": "a",
+                "start": 52.28,
+                "end": 52.5
+            },
+            {
+                "word": "structural",
+                "start": 52.5,
+                "end": 53.18
+            },
+            {
+                "word": "singularity.",
+                "start": 53.18,
+                "end": 54.0
+            },
+            {
+                "word": "A",
+                "start": 54.18,
+                "end": 54.32
+            },
+            {
+                "word": "singularity.",
+                "start": 54.32,
+                "end": 54.96
+            },
+            {
+                "word": "Yes.",
+                "start": 54.96,
+                "end": 55.42
+            },
+            {
+                "word": "The",
+                "start": 55.58,
+                "end": 55.66
+            },
+            {
+                "word": "concept",
+                "start": 55.66,
+                "end": 55.94
+            },
+            {
+                "word": "of",
+                "start": 55.94,
+                "end": 56.48
+            },
+            {
+                "word": "infinity",
+                "start": 56.48,
+                "end": 56.9
+            },
+            {
+                "word": "in",
+                "start": 56.9,
+                "end": 57.26
+            },
+            {
+                "word": "this",
+                "start": 57.26,
+                "end": 57.44
+            },
+            {
+                "word": "compromised",
+                "start": 57.44,
+                "end": 57.86
+            },
+            {
+                "word": "system",
+                "start": 57.86,
+                "end": 58.28
+            },
+            {
+                "word": "ceases",
+                "start": 58.28,
+                "end": 58.96
+            },
+            {
+                "word": "to",
+                "start": 58.96,
+                "end": 59.14
+            },
+            {
+                "word": "be",
+                "start": 59.14,
+                "end": 59.26
+            },
+            {
+                "word": "about",
+                "start": 59.26,
+                "end": 59.52
+            },
+            {
+                "word": "boundless",
+                "start": 59.52,
+                "end": 60.24
+            },
+            {
+                "word": "open",
+                "start": 60.24,
+                "end": 60.6
+            },
+            {
+                "word": "growth.",
+                "start": 60.6,
+                "end": 61.0
+            },
+            {
+                "word": "Instead,",
+                "start": 61.36,
+                "end": 61.66
+            },
+            {
+                "word": "it",
+                "start": 61.92,
+                "end": 62.3
+            },
+            {
+                "word": "becomes",
+                "start": 62.3,
+                "end": 62.54
+            },
+            {
+                "word": "a",
+                "start": 62.54,
+                "end": 62.64
+            },
+            {
+                "word": "paradoxical",
+                "start": 62.64,
+                "end": 63.32
+            },
+            {
+                "word": "singularity.",
+                "start": 63.32,
+                "end": 64.04
+            },
+            {
+                "word": "Because",
+                "start": 64.2,
+                "end": 64.72
+            },
+            {
+                "word": "of",
+                "start": 64.72,
+                "end": 64.84
+            },
+            {
+                "word": "the",
+                "start": 64.84,
+                "end": 65.0
+            },
+            {
+                "word": "acid",
+                "start": 65.0,
+                "end": 65.4
+            },
+            {
+                "word": "vat.",
+                "start": 65.4,
+                "end": 65.72
+            },
+            {
+                "word": "Right.",
+                "start": 65.94,
+                "end": 66.16
+            },
+            {
+                "word": "Because",
+                "start": 66.42,
+                "end": 67.04
+            },
+            {
+                "word": "the",
+                "start": 67.04,
+                "end": 67.2
+            },
+            {
+                "word": "system",
+                "start": 67.2,
+                "end": 67.44
+            },
+            {
+                "word": "allows",
+                "start": 67.44,
+                "end": 67.78
+            },
+            {
+                "word": "two",
+                "start": 67.78,
+                "end": 68.14
+            },
+            {
+                "word": "non",
+                "start": 68.14,
+                "end": 68.4
+            },
+            {
+                "word": "-zero",
+                "start": 68.4,
+                "end": 68.64
+            },
+            {
+                "word": "elements",
+                "start": 68.64,
+                "end": 69.06
+            },
+            {
+                "word": "to",
+                "start": 69.06,
+                "end": 69.22
+            },
+            {
+                "word": "mysteriously",
+                "start": 69.22,
+                "end": 69.82
+            },
+            {
+                "word": "multiply",
+                "start": 69.82,
+                "end": 70.36
+            },
+            {
+                "word": "and",
+                "start": 70.36,
+                "end": 70.56
+            },
+            {
+                "word": "create",
+                "start": 70.56,
+                "end": 70.88
+            },
+            {
+                "word": "zero.",
+                "start": 70.88,
+                "end": 71.4
+            },
+            {
+                "word": "Attempting",
+                "start": 72.04,
+                "end": 72.68
+            },
+            {
+                "word": "to",
+                "start": 72.68,
+                "end": 72.78
+            },
+            {
+                "word": "perform",
+                "start": 72.78,
+                "end": 73.06
+            },
+            {
+                "word": "the",
+                "start": 73.06,
+                "end": 73.22
+            },
+            {
+                "word": "reverse,",
+                "start": 73.22,
+                "end": 73.66
+            },
+            {
+                "word": "attempting",
+                "start": 73.86,
+                "end": 74.5
+            },
+            {
+                "word": "to",
+                "start": 74.5,
+                "end": 74.72
+            },
+            {
+                "word": "navigate",
+                "start": 74.72,
+                "end": 75.32
+            },
+            {
+                "word": "division",
+                "start": 75.32,
+                "end": 75.72
+            },
+            {
+                "word": "by",
+                "start": 75.72,
+                "end": 75.92
+            },
+            {
+                "word": "zero,",
+                "start": 75.92,
+                "end": 76.26
+            },
+            {
+                "word": "forces",
+                "start": 76.48,
+                "end": 77.18
+            },
+            {
+                "word": "the",
+                "start": 77.18,
+                "end": 77.44
+            },
+            {
+                "word": "entire",
+                "start": 77.44,
+                "end": 77.8
+            },
+            {
+                "word": "mathematical",
+                "start": 77.8,
+                "end": 78.2
+            },
+            {
+                "word": "structure",
+                "start": 78.2,
+                "end": 78.64
+            },
+            {
+                "word": "to",
+                "start": 78.64,
+                "end": 78.82
+            },
+            {
+                "word": "fold",
+                "start": 78.82,
+                "end": 79.06
+            },
+            {
+                "word": "in",
+                "start": 79.06,
+                "end": 79.32
+            },
+            {
+                "word": "on",
+                "start": 79.32,
+                "end": 79.48
+            },
+            {
+                "word": "itself.",
+                "start": 79.48,
+                "end": 79.8
+            },
+            {
+                "word": "I",
+                "start": 79.8,
+                "end": 80.3
+            },
+            {
+                "word": "want",
+                "start": 80.3,
+                "end": 80.44
+            },
+            {
+                "word": "to",
+                "start": 80.44,
+                "end": 80.52
+            },
+            {
+                "word": "create",
+                "start": 80.52,
+                "end": 80.7
+            },
+            {
+                "word": "a",
+                "start": 80.7,
+                "end": 80.84
+            },
+            {
+                "word": "clear",
+                "start": 80.84,
+                "end": 81.08
+            },
+            {
+                "word": "geometric",
+                "start": 81.08,
+                "end": 81.58
+            },
+            {
+                "word": "metaphor",
+                "start": 81.58,
+                "end": 81.94
+            },
+            {
+                "word": "for",
+                "start": 81.94,
+                "end": 82.2
+            },
+            {
+                "word": "this,",
+                "start": 82.2,
+                "end": 82.54
+            },
+            {
+                "word": "perfectly",
+                "start": 82.84,
+                "end": 83.16
+            },
+            {
+                "word": "suited",
+                "start": 83.16,
+                "end": 83.6
+            },
+            {
+                "word": "for",
+                "start": 83.6,
+                "end": 83.82
+            },
+            {
+                "word": "the",
+                "start": 83.82,
+                "end": 83.94
+            },
+            {
+                "word": "visual",
+                "start": 83.94,
+                "end": 84.22
+            },
+            {
+                "word": "clips.",
+                "start": 84.22,
+                "end": 84.52
+            },
+            {
+                "word": "Imagine",
+                "start": 84.94,
+                "end": 85.46
+            },
+            {
+                "word": "a",
+                "start": 85.46,
+                "end": 85.64
+            },
+            {
+                "word": "three",
+                "start": 85.64,
+                "end": 85.9
+            },
+            {
+                "word": "-dimensional",
+                "start": 85.9,
+                "end": 86.28
+            },
+            {
+                "word": "grid",
+                "start": 86.28,
+                "end": 86.68
+            },
+            {
+                "word": "representing",
+                "start": 86.68,
+                "end": 87.34
+            },
+            {
+                "word": "physical",
+                "start": 87.34,
+                "end": 87.88
+            },
+            {
+                "word": "space.",
+                "start": 87.88,
+                "end": 88.52
+            },
+            {
+                "word": "Okay.",
+                "start": 88.74,
+                "end": 88.94
+            },
+            {
+                "word": "A",
+                "start": 89.08,
+                "end": 89.28
+            },
+            {
+                "word": "3D",
+                "start": 89.28,
+                "end": 89.52
+            },
+            {
+                "word": "grid.",
+                "start": 89.52,
+                "end": 89.84
+            },
+            {
+                "word": "In",
+                "start": 90.06,
+                "end": 90.5
+            },
+            {
+                "word": "a",
+                "start": 90.5,
+                "end": 90.66
+            },
+            {
+                "word": "flawless",
+                "start": 90.66,
+                "end": 91.12
+            },
+            {
+                "word": "division",
+                "start": 91.12,
+                "end": 91.54
+            },
+            {
+                "word": "algebra,",
+                "start": 91.54,
+                "end": 91.9
+            },
+            {
+                "word": "you",
+                "start": 91.94,
+                "end": 92.18
+            },
+            {
+                "word": "could",
+                "start": 92.18,
+                "end": 92.3
+            },
+            {
+                "word": "fly",
+                "start": 92.3,
+                "end": 92.5
+            },
+            {
+                "word": "a",
+                "start": 92.5,
+                "end": 92.66
+            },
+            {
+                "word": "ship",
+                "start": 92.66,
+                "end": 92.82
+            },
+            {
+                "word": "along",
+                "start": 92.82,
+                "end": 93.02
+            },
+            {
+                "word": "this",
+                "start": 93.02,
+                "end": 93.24
+            },
+            {
+                "word": "grid",
+                "start": 93.24,
+                "end": 93.4
+            },
+            {
+                "word": "forever.",
+                "start": 93.4,
+                "end": 93.76
+            },
+            {
+                "word": "Your",
+                "start": 93.98,
+                "end": 94.4
+            },
+            {
+                "word": "coordinates",
+                "start": 94.4,
+                "end": 94.78
+            },
+            {
+                "word": "would",
+                "start": 94.78,
+                "end": 95.16
+            },
+            {
+                "word": "just",
+                "start": 95.16,
+                "end": 95.32
+            },
+            {
+                "word": "keep",
+                "start": 95.32,
+                "end": 95.58
+            },
+            {
+                "word": "scaling",
+                "start": 95.58,
+                "end": 95.92
+            },
+            {
+                "word": "infinitely",
+                "start": 95.92,
+                "end": 96.42
+            },
+            {
+                "word": "outwards.",
+                "start": 96.42,
+                "end": 96.98
+            },
+            {
+                "word": "But",
+                "start": 97.32,
+                "end": 97.84
+            },
+            {
+                "word": "in",
+                "start": 97.84,
+                "end": 97.98
+            },
+            {
+                "word": "a",
+                "start": 97.98,
+                "end": 98.1
+            },
+            {
+                "word": "system",
+                "start": 98.1,
+                "end": 98.44
+            },
+            {
+                "word": "infected",
+                "start": 98.44,
+                "end": 98.96
+            },
+            {
+                "word": "with",
+                "start": 98.96,
+                "end": 99.28
+            },
+            {
+                "word": "zero",
+                "start": 99.28,
+                "end": 99.68
+            },
+            {
+                "word": "divisors,",
+                "start": 99.68,
+                "end": 100.2
+            },
+            {
+                "word": "it's",
+                "start": 100.36,
+                "end": 100.5
+            },
+            {
+                "word": "like",
+                "start": 100.5,
+                "end": 100.6
+            },
+            {
+                "word": "someone",
+                "start": 100.6,
+                "end": 100.84
+            },
+            {
+                "word": "dropped",
+                "start": 100.84,
+                "end": 101.12
+            },
+            {
+                "word": "an",
+                "start": 101.12,
+                "end": 101.32
+            },
+            {
+                "word": "infinitely",
+                "start": 101.32,
+                "end": 101.84
+            },
+            {
+                "word": "dense",
+                "start": 101.84,
+                "end": 102.28
+            },
+            {
+                "word": "black",
+                "start": 102.28,
+                "end": 102.56
+            },
+            {
+                "word": "hole",
+                "start": 102.56,
+                "end": 102.8
+            },
+            {
+                "word": "directly",
+                "start": 102.8,
+                "end": 103.38
+            },
+            {
+                "word": "onto",
+                "start": 103.38,
+                "end": 103.8
+            },
+            {
+                "word": "the",
+                "start": 103.8,
+                "end": 104.0
+            },
+            {
+                "word": "mathematical",
+                "start": 104.0,
+                "end": 104.42
+            },
+            {
+                "word": "grid.",
+                "start": 104.42,
+                "end": 104.84
+            },
+            {
+                "word": "That",
+                "start": 105.0,
+                "end": 105.32
+            },
+            {
+                "word": "is",
+                "start": 105.32,
+                "end": 105.44
+            },
+            {
+                "word": "a",
+                "start": 105.44,
+                "end": 105.56
+            },
+            {
+                "word": "great",
+                "start": 105.56,
+                "end": 105.78
+            },
+            {
+                "word": "way",
+                "start": 105.78,
+                "end": 105.9
+            },
+            {
+                "word": "to",
+                "start": 105.9,
+                "end": 106.02
+            },
+            {
+                "word": "picture",
+                "start": 106.02,
+                "end": 106.24
+            },
+            {
+                "word": "it.",
+                "start": 106.24,
+                "end": 106.42
+            },
+            {
+                "word": "If",
+                "start": 106.42,
+                "end": 106.88
+            },
+            {
+                "word": "you",
+                "start": 106.88,
+                "end": 107.02
+            },
+            {
+                "word": "approach",
+                "start": 107.02,
+                "end": 107.38
+            },
+            {
+                "word": "that",
+                "start": 107.38,
+                "end": 107.62
+            },
+            {
+                "word": "specific",
+                "start": 107.62,
+                "end": 108.16
+            },
+            {
+                "word": "topological",
+                "start": 108.16,
+                "end": 108.84
+            },
+            {
+                "word": "point,",
+                "start": 108.84,
+                "end": 109.22
+            },
+            {
+                "word": "if",
+                "start": 109.38,
+                "end": 109.84
+            },
+            {
+                "word": "you",
+                "start": 109.84,
+                "end": 109.98
+            },
+            {
+                "word": "attempt",
+                "start": 109.98,
+                "end": 110.26
+            },
+            {
+                "word": "that",
+                "start": 110.26,
+                "end": 110.48
+            },
+            {
+                "word": "specific",
+                "start": 110.48,
+                "end": 111.02
+            },
+            {
+                "word": "calculation,",
+                "start": 111.02,
+                "end": 111.66
+            },
+            {
+                "word": "instead",
+                "start": 112.0,
+                "end": 112.52
+            },
+            {
+                "word": "of",
+                "start": 112.52,
+                "end": 112.68
+            },
+            {
+                "word": "flying",
+                "start": 112.68,
+                "end": 113.02
+            },
+            {
+                "word": "infinitely",
+                "start": 113.02,
+                "end": 113.64
+            },
+            {
+                "word": "into",
+                "start": 113.64,
+                "end": 114.04
+            },
+            {
+                "word": "the",
+                "start": 114.04,
+                "end": 114.16
+            },
+            {
+                "word": "vastness",
+                "start": 114.16,
+                "end": 114.58
+            },
+            {
+                "word": "of",
+                "start": 114.58,
+                "end": 114.72
+            },
+            {
+                "word": "space,",
+                "start": 114.72,
+                "end": 115.08
+            },
+            {
+                "word": "the",
+                "start": 115.38,
+                "end": 115.6
+            },
+            {
+                "word": "mathematical",
+                "start": 115.6,
+                "end": 116.0
+            },
+            {
+                "word": "fabric",
+                "start": 116.0,
+                "end": 116.5
+            },
+            {
+                "word": "warps",
+                "start": 116.5,
+                "end": 116.86
+            },
+            {
+                "word": "so",
+                "start": 116.86,
+                "end": 117.24
+            },
+            {
+                "word": "violently",
+                "start": 117.24,
+                "end": 117.7
+            },
+            {
+                "word": "that",
+                "start": 117.7,
+                "end": 118.28
+            },
+            {
+                "word": "your",
+                "start": 118.28,
+                "end": 118.4
+            },
+            {
+                "word": "ship",
+                "start": 118.4,
+                "end": 118.58
+            },
+            {
+                "word": "is",
+                "start": 118.58,
+                "end": 118.72
+            },
+            {
+                "word": "crushed",
+                "start": 118.72,
+                "end": 119.12
+            },
+            {
+                "word": "into",
+                "start": 119.12,
+                "end": 119.36
+            },
+            {
+                "word": "a",
+                "start": 119.36,
+                "end": 119.54
+            },
+            {
+                "word": "single",
+                "start": 119.54,
+                "end": 119.9
+            },
+            {
+                "word": "inescapable",
+                "start": 119.9,
+                "end": 120.82
+            },
+            {
+                "word": "point.",
+                "start": 120.82,
+                "end": 121.14
+            },
+            {
+                "word": "You're",
+                "start": 121.3,
+                "end": 121.58
+            },
+            {
+                "word": "trapped.",
+                "start": 121.58,
+                "end": 121.8
+            },
+            {
+                "word": "The",
+                "start": 122.6,
+                "end": 122.92
+            },
+            {
+                "word": "boundless",
+                "start": 122.92,
+                "end": 123.3
+            },
+            {
+                "word": "growth",
+                "start": 123.3,
+                "end": 123.62
+            },
+            {
+                "word": "terminates",
+                "start": 123.62,
+                "end": 124.18
+            },
+            {
+                "word": "instantly.",
+                "start": 124.18,
+                "end": 124.64
+            },
+            {
+                "word": "The",
+                "start": 124.88,
+                "end": 125.16
+            },
+            {
+                "word": "logic",
+                "start": 125.16,
+                "end": 125.44
+            },
+            {
+                "word": "of",
+                "start": 125.44,
+                "end": 125.62
+            },
+            {
+                "word": "your",
+                "start": 125.62,
+                "end": 125.74
+            },
+            {
+                "word": "coordinates",
+                "start": 125.74,
+                "end": 126.18
+            },
+            {
+                "word": "ends.",
+                "start": 126.18,
+                "end": 126.9
+            },
+            {
+                "word": "Infinity",
+                "start": 127.24,
+                "end": 127.88
+            },
+            {
+                "word": "is",
+                "start": 127.88,
+                "end": 128.62
+            },
+            {
+                "word": "no",
+                "start": 128.62,
+                "end": 128.76
+            },
+            {
+                "word": "longer",
+                "start": 128.76,
+                "end": 129.08
+            },
+            {
+                "word": "an",
+                "start": 129.08,
+                "end": 129.24
+            },
+            {
+                "word": "open",
+                "start": 129.24,
+                "end": 129.42
+            },
+            {
+                "word": "sky",
+                "start": 129.42,
+                "end": 129.68
+            },
+            {
+                "word": "you",
+                "start": 129.68,
+                "end": 129.82
+            },
+            {
+                "word": "can",
+                "start": 129.82,
+                "end": 129.94
+            },
+            {
+                "word": "explore.",
+                "start": 129.94,
+                "end": 130.28
+            },
+            {
+                "word": "It",
+                "start": 130.4,
+                "end": 130.48
+            },
+            {
+                "word": "is",
+                "start": 130.48,
+                "end": 130.58
+            },
+            {
+                "word": "a",
+                "start": 130.58,
+                "end": 130.72
+            },
+            {
+                "word": "brick",
+                "start": 130.72,
+                "end": 131.14
+            },
+            {
+                "word": "wall",
+                "start": 131.14,
+                "end": 131.66
+            },
+            {
+                "word": "that",
+                "start": 131.66,
+                "end": 131.92
+            },
+            {
+                "word": "crushes",
+                "start": 131.92,
+                "end": 132.3
+            },
+            {
+                "word": "your",
+                "start": 132.3,
+                "end": 132.44
+            },
+            {
+                "word": "data.",
+                "start": 132.44,
+                "end": 132.7
+            },
+            {
+                "word": "It",
+                "start": 132.7,
+                "end": 133.54
+            },
+            {
+                "word": "is",
+                "start": 133.54,
+                "end": 133.7
+            },
+            {
+                "word": "a",
+                "start": 133.7,
+                "end": 133.9
+            },
+            {
+                "word": "profound",
+                "start": 133.9,
+                "end": 134.6
+            },
+            {
+                "word": "structural",
+                "start": 134.6,
+                "end": 135.28
+            },
+            {
+                "word": "failure",
+                "start": 135.28,
+                "end": 135.76
+            },
+            {
+                "word": "at",
+                "start": 135.76,
+                "end": 136.14
+            },
+            {
+                "word": "the",
+                "start": 136.14,
+                "end": 136.22
+            },
+            {
+                "word": "very",
+                "start": 136.22,
+                "end": 136.42
+            },
+            {
+                "word": "foundation",
+                "start": 136.42,
+                "end": 136.86
+            },
+            {
+                "word": "of",
+                "start": 136.86,
+                "end": 137.1
+            },
+            {
+                "word": "the",
+                "start": 137.1,
+                "end": 137.18
+            },
+            {
+                "word": "logic.",
+                "start": 137.18,
+                "end": 137.5
+            },
+            {
+                "word": "And",
+                "start": 138.12,
+                "end": 138.6
+            },
+            {
+                "word": "what",
+                "start": 138.6,
+                "end": 138.76
+            },
+            {
+                "word": "is",
+                "start": 138.76,
+                "end": 138.9
+            },
+            {
+                "word": "truly",
+                "start": 138.9,
+                "end": 139.08
+            },
+            {
+                "word": "fascinating,",
+                "start": 139.08,
+                "end": 139.62
+            },
+            {
+                "word": "and,",
+                "start": 139.82,
+                "end": 139.88
+            },
+            {
+                "word": "you",
+                "start": 139.96,
+                "end": 140.26
+            },
+            {
+                "word": "know,",
+                "start": 140.26,
+                "end": 140.3
+            },
+            {
+                "word": "perhaps",
+                "start": 140.38,
+                "end": 140.62
+            },
+            {
+                "word": "a",
+                "start": 140.62,
+                "end": 140.76
+            },
+            {
+                "word": "bit",
+                "start": 140.76,
+                "end": 140.86
+            },
+            {
+                "word": "ironic,",
+                "start": 140.86,
+                "end": 141.24
+            },
+            {
+                "word": "is",
+                "start": 141.48,
+                "end": 142.0
+            },
+            {
+                "word": "that",
+                "start": 142.0,
+                "end": 142.08
+            },
+            {
+                "word": "you",
+                "start": 142.08,
+                "end": 142.2
+            },
+            {
+                "word": "likely",
+                "start": 142.2,
+                "end": 142.5
+            },
+            {
+                "word": "experience",
+                "start": 142.5,
+                "end": 143.04
+            },
+            {
+                "word": "a",
+                "start": 143.04,
+                "end": 143.3
+            },
+            {
+                "word": "fake,",
+                "start": 143.3,
+                "end": 143.66
+            },
+            {
+                "word": "highly",
+                "start": 144.04,
+                "end": 144.38
+            },
+            {
+                "word": "engineered",
+                "start": 144.38,
+                "end": 144.78
+            },
+            {
+                "word": "version",
+                "start": 144.78,
+                "end": 145.24
+            },
+            {
+                "word": "of",
+                "start": 145.24,
+                "end": 145.52
+            },
+            {
+                "word": "this",
+                "start": 145.52,
+                "end": 145.72
+            },
+            {
+                "word": "terminal",
+                "start": 145.72,
+                "end": 146.16
+            },
+            {
+                "word": "boundary",
+                "start": 146.16,
+                "end": 146.62
+            },
+            {
+                "word": "every",
+                "start": 146.62,
+                "end": 147.32
+            },
+            {
+                "word": "single",
+                "start": 147.32,
+                "end": 147.6
+            },
+            {
+                "word": "day.",
+                "start": 147.6,
+                "end": 147.82
+            },
+            {
+                "word": "Really?",
+                "start": 148.2,
+                "end": 148.68
+            },
+            {
+                "word": "Yeah.",
+                "start": 148.92,
+                "end": 149.02
+            },
+            {
+                "word": "Where?",
+                "start": 149.3,
+                "end": 149.54
+            },
+            {
+                "word": "Right",
+                "start": 149.74,
+                "end": 150.14
+            },
+            {
+                "word": "on",
+                "start": 150.14,
+                "end": 150.32
+            },
+            {
+                "word": "the",
+                "start": 150.32,
+                "end": 150.42
+            },
+            {
+                "word": "digital",
+                "start": 150.42,
+                "end": 150.74
+            },
+            {
+                "word": "device",
+                "start": 150.74,
+                "end": 151.14
+            },
+            {
+                "word": "you're",
+                "start": 151.14,
+                "end": 151.46
+            },
+            {
+                "word": "using",
+                "start": 151.46,
+                "end": 152.02
+            },
+            {
+                "word": "to",
+                "start": 152.02,
+                "end": 152.22
+            },
+            {
+                "word": "listen",
+                "start": 152.22,
+                "end": 152.44
+            },
+            {
+                "word": "to",
+                "start": 152.44,
+                "end": 152.58
+            },
+            {
+                "word": "this",
+                "start": 152.58,
+                "end": 152.76
+            },
+            {
+                "word": "deep",
+                "start": 152.76,
+                "end": 152.94
+            },
+            {
+                "word": "dive",
+                "start": 152.94,
+                "end": 153.18
+            },
+            {
+                "word": "right",
+                "start": 153.18,
+                "end": 153.38
+            },
+            {
+                "word": "now.",
+                "start": 153.38,
+                "end": 153.6
+            },
+            {
+                "word": "Oh,",
+                "start": 154.12,
+                "end": 154.6
+            },
+            {
+                "word": "wow.",
+                "start": 154.68,
+                "end": 154.86
+            }
+        ],
+        "_caption_words_sig": "bcf312094305172f275c0af41255d76e",
+        "caption_chunks": [
+            {
+                "start": 1.73,
+                "end": 3.75,
+                "text": "clip 5, the terminal boundary.",
+                "words": [
+                    {
+                        "word": "clip",
+                        "start": 1.73,
+                        "end": 2.23
+                    },
+                    {
+                        "word": "5,",
+                        "start": 2.23,
+                        "end": 2.53
+                    },
+                    {
+                        "word": "the",
+                        "start": 2.83,
+                        "end": 3.03
+                    },
+                    {
+                        "word": "terminal",
+                        "start": 3.03,
+                        "end": 3.33
+                    },
+                    {
+                        "word": "boundary.",
+                        "start": 3.33,
+                        "end": 3.75
+                    }
+                ]
+            },
+            {
+                "start": 3.75,
+                "end": 6.09,
+                "text": "we are exploring what happens when",
+                "words": [
+                    {
+                        "word": "we",
+                        "start": 3.75,
+                        "end": 4.67
+                    },
+                    {
+                        "word": "are",
+                        "start": 4.67,
+                        "end": 4.85
+                    },
+                    {
+                        "word": "exploring",
+                        "start": 4.85,
+                        "end": 5.23
+                    },
+                    {
+                        "word": "what",
+                        "start": 5.23,
+                        "end": 5.43
+                    },
+                    {
+                        "word": "happens",
+                        "start": 5.43,
+                        "end": 5.83
+                    },
+                    {
+                        "word": "when",
+                        "start": 5.83,
+                        "end": 6.09
+                    }
+                ]
+            },
+            {
+                "start": 6.09,
+                "end": 7.89,
+                "text": "infinity ceases to be an open",
+                "words": [
+                    {
+                        "word": "infinity",
+                        "start": 6.09,
+                        "end": 6.51
+                    },
+                    {
+                        "word": "ceases",
+                        "start": 6.51,
+                        "end": 6.93
+                    },
+                    {
+                        "word": "to",
+                        "start": 6.93,
+                        "end": 7.15
+                    },
+                    {
+                        "word": "be",
+                        "start": 7.15,
+                        "end": 7.31
+                    },
+                    {
+                        "word": "an",
+                        "start": 7.31,
+                        "end": 7.55
+                    },
+                    {
+                        "word": "open",
+                        "start": 7.55,
+                        "end": 7.89
+                    }
+                ]
+            },
+            {
+                "start": 7.89,
+                "end": 10.69,
+                "text": "horizon and becomes a fixed,",
+                "words": [
+                    {
+                        "word": "horizon",
+                        "start": 7.89,
+                        "end": 8.41
+                    },
+                    {
+                        "word": "and",
+                        "start": 8.41,
+                        "end": 8.79
+                    },
+                    {
+                        "word": "becomes",
+                        "start": 8.79,
+                        "end": 9.15
+                    },
+                    {
+                        "word": "a",
+                        "start": 9.15,
+                        "end": 9.41
+                    },
+                    {
+                        "word": "fixed,",
+                        "start": 9.41,
+                        "end": 9.99
+                    }
+                ]
+            },
+            {
+                "start": 10.69,
+                "end": 16.8,
+                "text": "inescapable trap. it's a",
+                "words": [
+                    {
+                        "word": "inescapable",
+                        "start": 10.69,
+                        "end": 11.43
+                    },
+                    {
+                        "word": "trap.",
+                        "start": 11.43,
+                        "end": 11.73
+                    },
+                    {
+                        "word": "it's",
+                        "start": 16.6,
+                        "end": 16.74
+                    },
+                    {
+                        "word": "a",
+                        "start": 16.74,
+                        "end": 16.8
+                    }
+                ]
+            },
+            {
+                "start": 16.8,
+                "end": 18.4,
+                "text": "completely different paradigm.",
+                "words": [
+                    {
+                        "word": "completely",
+                        "start": 16.8,
+                        "end": 17.06
+                    },
+                    {
+                        "word": "different",
+                        "start": 17.06,
+                        "end": 17.36
+                    },
+                    {
+                        "word": "paradigm.",
+                        "start": 17.36,
+                        "end": 17.7
+                    }
+                ]
+            },
+            {
+                "start": 18.4,
+                "end": 20.56,
+                "text": "okay, we just established that in",
+                "words": [
+                    {
+                        "word": "okay,",
+                        "start": 18.4,
+                        "end": 19.04
+                    },
+                    {
+                        "word": "we",
+                        "start": 19.18,
+                        "end": 19.3
+                    },
+                    {
+                        "word": "just",
+                        "start": 19.3,
+                        "end": 19.64
+                    },
+                    {
+                        "word": "established",
+                        "start": 19.64,
+                        "end": 20.14
+                    },
+                    {
+                        "word": "that",
+                        "start": 20.14,
+                        "end": 20.4
+                    },
+                    {
+                        "word": "in",
+                        "start": 20.4,
+                        "end": 20.56
+                    }
+                ]
+            },
+            {
+                "start": 20.56,
+                "end": 21.94,
+                "text": "a flawless system,",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 20.56,
+                        "end": 20.68
+                    },
+                    {
+                        "word": "flawless",
+                        "start": 20.68,
+                        "end": 21.18
+                    },
+                    {
+                        "word": "system,",
+                        "start": 21.18,
+                        "end": 21.72
+                    }
+                ]
+            },
+            {
+                "start": 21.94,
+                "end": 23.28,
+                "text": "dividing by a number approaching",
+                "words": [
+                    {
+                        "word": "dividing",
+                        "start": 21.94,
+                        "end": 22.24
+                    },
+                    {
+                        "word": "by",
+                        "start": 22.24,
+                        "end": 22.46
+                    },
+                    {
+                        "word": "a",
+                        "start": 22.46,
+                        "end": 22.64
+                    },
+                    {
+                        "word": "number",
+                        "start": 22.64,
+                        "end": 22.84
+                    },
+                    {
+                        "word": "approaching",
+                        "start": 22.84,
+                        "end": 23.28
+                    }
+                ]
+            },
+            {
+                "start": 23.28,
+                "end": 25.06,
+                "text": "zero gives you an open horizon",
+                "words": [
+                    {
+                        "word": "zero",
+                        "start": 23.28,
+                        "end": 23.64
+                    },
+                    {
+                        "word": "gives",
+                        "start": 23.64,
+                        "end": 24.02
+                    },
+                    {
+                        "word": "you",
+                        "start": 24.02,
+                        "end": 24.18
+                    },
+                    {
+                        "word": "an",
+                        "start": 24.18,
+                        "end": 24.32
+                    },
+                    {
+                        "word": "open",
+                        "start": 24.32,
+                        "end": 24.6
+                    },
+                    {
+                        "word": "horizon",
+                        "start": 24.6,
+                        "end": 25.06
+                    }
+                ]
+            },
+            {
+                "start": 25.06,
+                "end": 26.32,
+                "text": "of boundless growth.",
+                "words": [
+                    {
+                        "word": "of",
+                        "start": 25.06,
+                        "end": 25.3
+                    },
+                    {
+                        "word": "boundless",
+                        "start": 25.3,
+                        "end": 25.72
+                    },
+                    {
+                        "word": "growth.",
+                        "start": 25.72,
+                        "end": 26.06
+                    }
+                ]
+            },
+            {
+                "start": 26.32,
+                "end": 28.82,
+                "text": "but what mechanically happens in a",
+                "words": [
+                    {
+                        "word": "but",
+                        "start": 26.32,
+                        "end": 26.96
+                    },
+                    {
+                        "word": "what",
+                        "start": 26.96,
+                        "end": 27.3
+                    },
+                    {
+                        "word": "mechanically",
+                        "start": 27.3,
+                        "end": 28.14
+                    },
+                    {
+                        "word": "happens",
+                        "start": 28.14,
+                        "end": 28.5
+                    },
+                    {
+                        "word": "in",
+                        "start": 28.5,
+                        "end": 28.74
+                    },
+                    {
+                        "word": "a",
+                        "start": 28.74,
+                        "end": 28.82
+                    }
+                ]
+            },
+            {
+                "start": 28.82,
+                "end": 30.2,
+                "text": "mathematical system that does",
+                "words": [
+                    {
+                        "word": "mathematical",
+                        "start": 28.82,
+                        "end": 29.18
+                    },
+                    {
+                        "word": "system",
+                        "start": 29.18,
+                        "end": 29.62
+                    },
+                    {
+                        "word": "that",
+                        "start": 29.62,
+                        "end": 29.84
+                    },
+                    {
+                        "word": "does",
+                        "start": 29.84,
+                        "end": 30.2
+                    }
+                ]
+            },
+            {
+                "start": 30.2,
+                "end": 31.7,
+                "text": "contain zero divisors?",
+                "words": [
+                    {
+                        "word": "contain",
+                        "start": 30.2,
+                        "end": 30.62
+                    },
+                    {
+                        "word": "zero",
+                        "start": 30.62,
+                        "end": 30.92
+                    },
+                    {
+                        "word": "divisors?",
+                        "start": 30.92,
+                        "end": 31.44
+                    }
+                ]
+            },
+            {
+                "start": 31.7,
+                "end": 33.76,
+                "text": "in those corrupted systems,",
+                "words": [
+                    {
+                        "word": "in",
+                        "start": 31.7,
+                        "end": 32.06
+                    },
+                    {
+                        "word": "those",
+                        "start": 32.06,
+                        "end": 32.26
+                    },
+                    {
+                        "word": "corrupted",
+                        "start": 32.26,
+                        "end": 32.58
+                    },
+                    {
+                        "word": "systems,",
+                        "start": 32.58,
+                        "end": 33.16
+                    }
+                ]
+            },
+            {
+                "start": 33.76,
+                "end": 35.16,
+                "text": "attempting to navigate division by",
+                "words": [
+                    {
+                        "word": "attempting",
+                        "start": 33.76,
+                        "end": 34.04
+                    },
+                    {
+                        "word": "to",
+                        "start": 34.04,
+                        "end": 34.24
+                    },
+                    {
+                        "word": "navigate",
+                        "start": 34.24,
+                        "end": 34.58
+                    },
+                    {
+                        "word": "division",
+                        "start": 34.58,
+                        "end": 34.98
+                    },
+                    {
+                        "word": "by",
+                        "start": 34.98,
+                        "end": 35.16
+                    }
+                ]
+            },
+            {
+                "start": 35.16,
+                "end": 36.76,
+                "text": "zero does not scale endlessly",
+                "words": [
+                    {
+                        "word": "zero",
+                        "start": 35.16,
+                        "end": 35.38
+                    },
+                    {
+                        "word": "does",
+                        "start": 35.38,
+                        "end": 35.56
+                    },
+                    {
+                        "word": "not",
+                        "start": 35.56,
+                        "end": 35.78
+                    },
+                    {
+                        "word": "scale",
+                        "start": 35.78,
+                        "end": 36.16
+                    },
+                    {
+                        "word": "endlessly",
+                        "start": 36.16,
+                        "end": 36.76
+                    }
+                ]
+            },
+            {
+                "start": 36.76,
+                "end": 37.96,
+                "text": "toward an open sky.",
+                "words": [
+                    {
+                        "word": "toward",
+                        "start": 36.76,
+                        "end": 37.08
+                    },
+                    {
+                        "word": "an",
+                        "start": 37.08,
+                        "end": 37.26
+                    },
+                    {
+                        "word": "open",
+                        "start": 37.26,
+                        "end": 37.42
+                    },
+                    {
+                        "word": "sky.",
+                        "start": 37.42,
+                        "end": 37.78
+                    }
+                ]
+            },
+            {
+                "start": 37.96,
+                "end": 39.46,
+                "text": "it doesn't. no.",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 37.96,
+                        "end": 38.08
+                    },
+                    {
+                        "word": "doesn't.",
+                        "start": 38.08,
+                        "end": 38.46
+                    },
+                    {
+                        "word": "no.",
+                        "start": 38.46,
+                        "end": 38.94
+                    }
+                ]
+            },
+            {
+                "start": 39.46,
+                "end": 40.62,
+                "text": "instead, it hits a massive",
+                "words": [
+                    {
+                        "word": "instead,",
+                        "start": 39.46,
+                        "end": 39.84
+                    },
+                    {
+                        "word": "it",
+                        "start": 39.98,
+                        "end": 40.04
+                    },
+                    {
+                        "word": "hits",
+                        "start": 40.04,
+                        "end": 40.2
+                    },
+                    {
+                        "word": "a",
+                        "start": 40.2,
+                        "end": 40.32
+                    },
+                    {
+                        "word": "massive",
+                        "start": 40.32,
+                        "end": 40.62
+                    }
+                ]
+            },
+            {
+                "start": 40.62,
+                "end": 43.02,
+                "text": "structural wall. it hits a known",
+                "words": [
+                    {
+                        "word": "structural",
+                        "start": 40.62,
+                        "end": 41.26
+                    },
+                    {
+                        "word": "wall.",
+                        "start": 41.26,
+                        "end": 41.8
+                    },
+                    {
+                        "word": "it",
+                        "start": 41.96,
+                        "end": 42.5
+                    },
+                    {
+                        "word": "hits",
+                        "start": 42.5,
+                        "end": 42.66
+                    },
+                    {
+                        "word": "a",
+                        "start": 42.66,
+                        "end": 42.76
+                    },
+                    {
+                        "word": "known",
+                        "start": 42.76,
+                        "end": 43.02
+                    }
+                ]
+            },
+            {
+                "start": 43.02,
+                "end": 44.4,
+                "text": "determinate state where the math",
+                "words": [
+                    {
+                        "word": "determinate",
+                        "start": 43.02,
+                        "end": 43.7
+                    },
+                    {
+                        "word": "state",
+                        "start": 43.7,
+                        "end": 43.94
+                    },
+                    {
+                        "word": "where",
+                        "start": 43.94,
+                        "end": 44.08
+                    },
+                    {
+                        "word": "the",
+                        "start": 44.08,
+                        "end": 44.2
+                    },
+                    {
+                        "word": "math",
+                        "start": 44.2,
+                        "end": 44.4
+                    }
+                ]
+            },
+            {
+                "start": 44.4,
+                "end": 46.58,
+                "text": "simply breaks. it just snaps.",
+                "words": [
+                    {
+                        "word": "simply",
+                        "start": 44.4,
+                        "end": 45.04
+                    },
+                    {
+                        "word": "breaks.",
+                        "start": 45.04,
+                        "end": 45.34
+                    },
+                    {
+                        "word": "it",
+                        "start": 45.52,
+                        "end": 45.68
+                    },
+                    {
+                        "word": "just",
+                        "start": 45.68,
+                        "end": 45.86
+                    },
+                    {
+                        "word": "snaps.",
+                        "start": 45.86,
+                        "end": 46.22
+                    }
+                ]
+            },
+            {
+                "start": 46.58,
+                "end": 48.28,
+                "text": "exactly. in a mathematical space",
+                "words": [
+                    {
+                        "word": "exactly.",
+                        "start": 46.58,
+                        "end": 46.9
+                    },
+                    {
+                        "word": "in",
+                        "start": 47.12,
+                        "end": 47.42
+                    },
+                    {
+                        "word": "a",
+                        "start": 47.42,
+                        "end": 47.5
+                    },
+                    {
+                        "word": "mathematical",
+                        "start": 47.5,
+                        "end": 47.84
+                    },
+                    {
+                        "word": "space",
+                        "start": 47.84,
+                        "end": 48.28
+                    }
+                ]
+            },
+            {
+                "start": 48.28,
+                "end": 49.96,
+                "text": "riddled with zero divisors,",
+                "words": [
+                    {
+                        "word": "riddled",
+                        "start": 48.28,
+                        "end": 48.6
+                    },
+                    {
+                        "word": "with",
+                        "start": 48.6,
+                        "end": 48.82
+                    },
+                    {
+                        "word": "zero",
+                        "start": 48.82,
+                        "end": 49.14
+                    },
+                    {
+                        "word": "divisors,",
+                        "start": 49.14,
+                        "end": 49.76
+                    }
+                ]
+            },
+            {
+                "start": 49.96,
+                "end": 51.9,
+                "text": "the zero divisor acts as a",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 49.96,
+                        "end": 50.64
+                    },
+                    {
+                        "word": "zero",
+                        "start": 50.64,
+                        "end": 50.94
+                    },
+                    {
+                        "word": "divisor",
+                        "start": 50.94,
+                        "end": 51.36
+                    },
+                    {
+                        "word": "acts",
+                        "start": 51.36,
+                        "end": 51.64
+                    },
+                    {
+                        "word": "as",
+                        "start": 51.64,
+                        "end": 51.78
+                    },
+                    {
+                        "word": "a",
+                        "start": 51.78,
+                        "end": 51.9
+                    }
+                ]
+            },
+            {
+                "start": 51.9,
+                "end": 53.56,
+                "text": "definitive fatal endpoint.",
+                "words": [
+                    {
+                        "word": "definitive",
+                        "start": 51.9,
+                        "end": 52.32
+                    },
+                    {
+                        "word": "fatal",
+                        "start": 52.32,
+                        "end": 53.16
+                    },
+                    {
+                        "word": "endpoint.",
+                        "start": 53.16,
+                        "end": 53.54
+                    }
+                ]
+            },
+            {
+                "start": 53.56,
+                "end": 55.88,
+                "text": "it is a structural singularity.",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 53.56,
+                        "end": 53.86
+                    },
+                    {
+                        "word": "is",
+                        "start": 53.86,
+                        "end": 53.98
+                    },
+                    {
+                        "word": "a",
+                        "start": 53.98,
+                        "end": 54.2
+                    },
+                    {
+                        "word": "structural",
+                        "start": 54.2,
+                        "end": 54.88
+                    },
+                    {
+                        "word": "singularity.",
+                        "start": 54.88,
+                        "end": 55.7
+                    }
+                ]
+            },
+            {
+                "start": 55.88,
+                "end": 57.28,
+                "text": "a singularity. yes.",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 55.88,
+                        "end": 56.02
+                    },
+                    {
+                        "word": "singularity.",
+                        "start": 56.02,
+                        "end": 56.66
+                    },
+                    {
+                        "word": "yes.",
+                        "start": 56.66,
+                        "end": 57.12
+                    }
+                ]
+            },
+            {
+                "start": 57.28,
+                "end": 59.14,
+                "text": "the concept of infinity in this",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 57.28,
+                        "end": 57.36
+                    },
+                    {
+                        "word": "concept",
+                        "start": 57.36,
+                        "end": 57.64
+                    },
+                    {
+                        "word": "of",
+                        "start": 57.64,
+                        "end": 58.18
+                    },
+                    {
+                        "word": "infinity",
+                        "start": 58.18,
+                        "end": 58.6
+                    },
+                    {
+                        "word": "in",
+                        "start": 58.6,
+                        "end": 58.96
+                    },
+                    {
+                        "word": "this",
+                        "start": 58.96,
+                        "end": 59.14
+                    }
+                ]
+            },
+            {
+                "start": 59.14,
+                "end": 60.96,
+                "text": "compromised system ceases to be",
+                "words": [
+                    {
+                        "word": "compromised",
+                        "start": 59.14,
+                        "end": 59.56
+                    },
+                    {
+                        "word": "system",
+                        "start": 59.56,
+                        "end": 59.98
+                    },
+                    {
+                        "word": "ceases",
+                        "start": 59.98,
+                        "end": 60.66
+                    },
+                    {
+                        "word": "to",
+                        "start": 60.66,
+                        "end": 60.84
+                    },
+                    {
+                        "word": "be",
+                        "start": 60.84,
+                        "end": 60.96
+                    }
+                ]
+            },
+            {
+                "start": 60.96,
+                "end": 63.06,
+                "text": "about boundless open growth.",
+                "words": [
+                    {
+                        "word": "about",
+                        "start": 60.96,
+                        "end": 61.22
+                    },
+                    {
+                        "word": "boundless",
+                        "start": 61.22,
+                        "end": 61.94
+                    },
+                    {
+                        "word": "open",
+                        "start": 61.94,
+                        "end": 62.3
+                    },
+                    {
+                        "word": "growth.",
+                        "start": 62.3,
+                        "end": 62.7
+                    }
+                ]
+            },
+            {
+                "start": 63.06,
+                "end": 65.02,
+                "text": "instead, it becomes a paradoxical",
+                "words": [
+                    {
+                        "word": "instead,",
+                        "start": 63.06,
+                        "end": 63.36
+                    },
+                    {
+                        "word": "it",
+                        "start": 63.62,
+                        "end": 64.0
+                    },
+                    {
+                        "word": "becomes",
+                        "start": 64.0,
+                        "end": 64.24
+                    },
+                    {
+                        "word": "a",
+                        "start": 64.24,
+                        "end": 64.34
+                    },
+                    {
+                        "word": "paradoxical",
+                        "start": 64.34,
+                        "end": 65.02
+                    }
+                ]
+            },
+            {
+                "start": 65.02,
+                "end": 67.1,
+                "text": "singularity. because of the acid",
+                "words": [
+                    {
+                        "word": "singularity.",
+                        "start": 65.02,
+                        "end": 65.74
+                    },
+                    {
+                        "word": "because",
+                        "start": 65.9,
+                        "end": 66.42
+                    },
+                    {
+                        "word": "of",
+                        "start": 66.42,
+                        "end": 66.54
+                    },
+                    {
+                        "word": "the",
+                        "start": 66.54,
+                        "end": 66.7
+                    },
+                    {
+                        "word": "acid",
+                        "start": 66.7,
+                        "end": 67.1
+                    }
+                ]
+            },
+            {
+                "start": 67.1,
+                "end": 69.14,
+                "text": "vat. right. because the system",
+                "words": [
+                    {
+                        "word": "vat.",
+                        "start": 67.1,
+                        "end": 67.42
+                    },
+                    {
+                        "word": "right.",
+                        "start": 67.64,
+                        "end": 67.86
+                    },
+                    {
+                        "word": "because",
+                        "start": 68.12,
+                        "end": 68.74
+                    },
+                    {
+                        "word": "the",
+                        "start": 68.74,
+                        "end": 68.9
+                    },
+                    {
+                        "word": "system",
+                        "start": 68.9,
+                        "end": 69.14
+                    }
+                ]
+            },
+            {
+                "start": 69.14,
+                "end": 70.92,
+                "text": "allows two non -zero elements to",
+                "words": [
+                    {
+                        "word": "allows",
+                        "start": 69.14,
+                        "end": 69.48
+                    },
+                    {
+                        "word": "two",
+                        "start": 69.48,
+                        "end": 69.84
+                    },
+                    {
+                        "word": "non",
+                        "start": 69.84,
+                        "end": 70.1
+                    },
+                    {
+                        "word": "-zero",
+                        "start": 70.1,
+                        "end": 70.34
+                    },
+                    {
+                        "word": "elements",
+                        "start": 70.34,
+                        "end": 70.76
+                    },
+                    {
+                        "word": "to",
+                        "start": 70.76,
+                        "end": 70.92
+                    }
+                ]
+            },
+            {
+                "start": 70.92,
+                "end": 72.58,
+                "text": "mysteriously multiply and create",
+                "words": [
+                    {
+                        "word": "mysteriously",
+                        "start": 70.92,
+                        "end": 71.52
+                    },
+                    {
+                        "word": "multiply",
+                        "start": 71.52,
+                        "end": 72.06
+                    },
+                    {
+                        "word": "and",
+                        "start": 72.06,
+                        "end": 72.26
+                    },
+                    {
+                        "word": "create",
+                        "start": 72.26,
+                        "end": 72.58
+                    }
+                ]
+            },
+            {
+                "start": 72.58,
+                "end": 74.92,
+                "text": "zero. attempting to perform the",
+                "words": [
+                    {
+                        "word": "zero.",
+                        "start": 72.58,
+                        "end": 73.1
+                    },
+                    {
+                        "word": "attempting",
+                        "start": 73.74,
+                        "end": 74.38
+                    },
+                    {
+                        "word": "to",
+                        "start": 74.38,
+                        "end": 74.48
+                    },
+                    {
+                        "word": "perform",
+                        "start": 74.48,
+                        "end": 74.76
+                    },
+                    {
+                        "word": "the",
+                        "start": 74.76,
+                        "end": 74.92
+                    }
+                ]
+            },
+            {
+                "start": 74.92,
+                "end": 77.02,
+                "text": "reverse, attempting to navigate",
+                "words": [
+                    {
+                        "word": "reverse,",
+                        "start": 74.92,
+                        "end": 75.36
+                    },
+                    {
+                        "word": "attempting",
+                        "start": 75.56,
+                        "end": 76.2
+                    },
+                    {
+                        "word": "to",
+                        "start": 76.2,
+                        "end": 76.42
+                    },
+                    {
+                        "word": "navigate",
+                        "start": 76.42,
+                        "end": 77.02
+                    }
+                ]
+            },
+            {
+                "start": 77.02,
+                "end": 78.18,
+                "text": "division by zero,",
+                "words": [
+                    {
+                        "word": "division",
+                        "start": 77.02,
+                        "end": 77.42
+                    },
+                    {
+                        "word": "by",
+                        "start": 77.42,
+                        "end": 77.62
+                    },
+                    {
+                        "word": "zero,",
+                        "start": 77.62,
+                        "end": 77.96
+                    }
+                ]
+            },
+            {
+                "start": 78.18,
+                "end": 79.9,
+                "text": "forces the entire mathematical",
+                "words": [
+                    {
+                        "word": "forces",
+                        "start": 78.18,
+                        "end": 78.88
+                    },
+                    {
+                        "word": "the",
+                        "start": 78.88,
+                        "end": 79.14
+                    },
+                    {
+                        "word": "entire",
+                        "start": 79.14,
+                        "end": 79.5
+                    },
+                    {
+                        "word": "mathematical",
+                        "start": 79.5,
+                        "end": 79.9
+                    }
+                ]
+            },
+            {
+                "start": 79.9,
+                "end": 81.5,
+                "text": "structure to fold in on itself.",
+                "words": [
+                    {
+                        "word": "structure",
+                        "start": 79.9,
+                        "end": 80.34
+                    },
+                    {
+                        "word": "to",
+                        "start": 80.34,
+                        "end": 80.52
+                    },
+                    {
+                        "word": "fold",
+                        "start": 80.52,
+                        "end": 80.76
+                    },
+                    {
+                        "word": "in",
+                        "start": 80.76,
+                        "end": 81.02
+                    },
+                    {
+                        "word": "on",
+                        "start": 81.02,
+                        "end": 81.18
+                    },
+                    {
+                        "word": "itself.",
+                        "start": 81.18,
+                        "end": 81.5
+                    }
+                ]
+            },
+            {
+                "start": 81.5,
+                "end": 82.78,
+                "text": "i want to create a clear",
+                "words": [
+                    {
+                        "word": "i",
+                        "start": 81.5,
+                        "end": 82.0
+                    },
+                    {
+                        "word": "want",
+                        "start": 82.0,
+                        "end": 82.14
+                    },
+                    {
+                        "word": "to",
+                        "start": 82.14,
+                        "end": 82.22
+                    },
+                    {
+                        "word": "create",
+                        "start": 82.22,
+                        "end": 82.4
+                    },
+                    {
+                        "word": "a",
+                        "start": 82.4,
+                        "end": 82.54
+                    },
+                    {
+                        "word": "clear",
+                        "start": 82.54,
+                        "end": 82.78
+                    }
+                ]
+            },
+            {
+                "start": 82.78,
+                "end": 84.54,
+                "text": "geometric metaphor for this,",
+                "words": [
+                    {
+                        "word": "geometric",
+                        "start": 82.78,
+                        "end": 83.28
+                    },
+                    {
+                        "word": "metaphor",
+                        "start": 83.28,
+                        "end": 83.64
+                    },
+                    {
+                        "word": "for",
+                        "start": 83.64,
+                        "end": 83.9
+                    },
+                    {
+                        "word": "this,",
+                        "start": 83.9,
+                        "end": 84.24
+                    }
+                ]
+            },
+            {
+                "start": 84.54,
+                "end": 85.92,
+                "text": "perfectly suited for the visual",
+                "words": [
+                    {
+                        "word": "perfectly",
+                        "start": 84.54,
+                        "end": 84.86
+                    },
+                    {
+                        "word": "suited",
+                        "start": 84.86,
+                        "end": 85.3
+                    },
+                    {
+                        "word": "for",
+                        "start": 85.3,
+                        "end": 85.52
+                    },
+                    {
+                        "word": "the",
+                        "start": 85.52,
+                        "end": 85.64
+                    },
+                    {
+                        "word": "visual",
+                        "start": 85.64,
+                        "end": 85.92
+                    }
+                ]
+            },
+            {
+                "start": 85.92,
+                "end": 87.6,
+                "text": "clips. imagine a three",
+                "words": [
+                    {
+                        "word": "clips.",
+                        "start": 85.92,
+                        "end": 86.22
+                    },
+                    {
+                        "word": "imagine",
+                        "start": 86.64,
+                        "end": 87.16
+                    },
+                    {
+                        "word": "a",
+                        "start": 87.16,
+                        "end": 87.34
+                    },
+                    {
+                        "word": "three",
+                        "start": 87.34,
+                        "end": 87.6
+                    }
+                ]
+            },
+            {
+                "start": 87.6,
+                "end": 89.04,
+                "text": "-dimensional grid representing",
+                "words": [
+                    {
+                        "word": "-dimensional",
+                        "start": 87.6,
+                        "end": 87.98
+                    },
+                    {
+                        "word": "grid",
+                        "start": 87.98,
+                        "end": 88.38
+                    },
+                    {
+                        "word": "representing",
+                        "start": 88.38,
+                        "end": 89.04
+                    }
+                ]
+            },
+            {
+                "start": 89.04,
+                "end": 90.78,
+                "text": "physical space. okay.",
+                "words": [
+                    {
+                        "word": "physical",
+                        "start": 89.04,
+                        "end": 89.58
+                    },
+                    {
+                        "word": "space.",
+                        "start": 89.58,
+                        "end": 90.22
+                    },
+                    {
+                        "word": "okay.",
+                        "start": 90.44,
+                        "end": 90.64
+                    }
+                ]
+            },
+            {
+                "start": 90.78,
+                "end": 91.76,
+                "text": "a 3d grid.",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 90.78,
+                        "end": 90.98
+                    },
+                    {
+                        "word": "3d",
+                        "start": 90.98,
+                        "end": 91.22
+                    },
+                    {
+                        "word": "grid.",
+                        "start": 91.22,
+                        "end": 91.54
+                    }
+                ]
+            },
+            {
+                "start": 91.76,
+                "end": 93.64,
+                "text": "in a flawless division algebra,",
+                "words": [
+                    {
+                        "word": "in",
+                        "start": 91.76,
+                        "end": 92.2
+                    },
+                    {
+                        "word": "a",
+                        "start": 92.2,
+                        "end": 92.36
+                    },
+                    {
+                        "word": "flawless",
+                        "start": 92.36,
+                        "end": 92.82
+                    },
+                    {
+                        "word": "division",
+                        "start": 92.82,
+                        "end": 93.24
+                    },
+                    {
+                        "word": "algebra,",
+                        "start": 93.24,
+                        "end": 93.6
+                    }
+                ]
+            },
+            {
+                "start": 93.64,
+                "end": 94.72,
+                "text": "you could fly a ship along",
+                "words": [
+                    {
+                        "word": "you",
+                        "start": 93.64,
+                        "end": 93.88
+                    },
+                    {
+                        "word": "could",
+                        "start": 93.88,
+                        "end": 94.0
+                    },
+                    {
+                        "word": "fly",
+                        "start": 94.0,
+                        "end": 94.2
+                    },
+                    {
+                        "word": "a",
+                        "start": 94.2,
+                        "end": 94.36
+                    },
+                    {
+                        "word": "ship",
+                        "start": 94.36,
+                        "end": 94.52
+                    },
+                    {
+                        "word": "along",
+                        "start": 94.52,
+                        "end": 94.72
+                    }
+                ]
+            },
+            {
+                "start": 94.72,
+                "end": 95.68,
+                "text": "this grid forever.",
+                "words": [
+                    {
+                        "word": "this",
+                        "start": 94.72,
+                        "end": 94.94
+                    },
+                    {
+                        "word": "grid",
+                        "start": 94.94,
+                        "end": 95.1
+                    },
+                    {
+                        "word": "forever.",
+                        "start": 95.1,
+                        "end": 95.46
+                    }
+                ]
+            },
+            {
+                "start": 95.68,
+                "end": 97.28,
+                "text": "your coordinates would just keep",
+                "words": [
+                    {
+                        "word": "your",
+                        "start": 95.68,
+                        "end": 96.1
+                    },
+                    {
+                        "word": "coordinates",
+                        "start": 96.1,
+                        "end": 96.48
+                    },
+                    {
+                        "word": "would",
+                        "start": 96.48,
+                        "end": 96.86
+                    },
+                    {
+                        "word": "just",
+                        "start": 96.86,
+                        "end": 97.02
+                    },
+                    {
+                        "word": "keep",
+                        "start": 97.02,
+                        "end": 97.28
+                    }
+                ]
+            },
+            {
+                "start": 97.28,
+                "end": 99.02,
+                "text": "scaling infinitely outwards.",
+                "words": [
+                    {
+                        "word": "scaling",
+                        "start": 97.28,
+                        "end": 97.62
+                    },
+                    {
+                        "word": "infinitely",
+                        "start": 97.62,
+                        "end": 98.12
+                    },
+                    {
+                        "word": "outwards.",
+                        "start": 98.12,
+                        "end": 98.68
+                    }
+                ]
+            },
+            {
+                "start": 99.02,
+                "end": 100.98,
+                "text": "but in a system infected with",
+                "words": [
+                    {
+                        "word": "but",
+                        "start": 99.02,
+                        "end": 99.54
+                    },
+                    {
+                        "word": "in",
+                        "start": 99.54,
+                        "end": 99.68
+                    },
+                    {
+                        "word": "a",
+                        "start": 99.68,
+                        "end": 99.8
+                    },
+                    {
+                        "word": "system",
+                        "start": 99.8,
+                        "end": 100.14
+                    },
+                    {
+                        "word": "infected",
+                        "start": 100.14,
+                        "end": 100.66
+                    },
+                    {
+                        "word": "with",
+                        "start": 100.66,
+                        "end": 100.98
+                    }
+                ]
+            },
+            {
+                "start": 100.98,
+                "end": 102.54,
+                "text": "zero divisors, it's like someone",
+                "words": [
+                    {
+                        "word": "zero",
+                        "start": 100.98,
+                        "end": 101.38
+                    },
+                    {
+                        "word": "divisors,",
+                        "start": 101.38,
+                        "end": 101.9
+                    },
+                    {
+                        "word": "it's",
+                        "start": 102.06,
+                        "end": 102.2
+                    },
+                    {
+                        "word": "like",
+                        "start": 102.2,
+                        "end": 102.3
+                    },
+                    {
+                        "word": "someone",
+                        "start": 102.3,
+                        "end": 102.54
+                    }
+                ]
+            },
+            {
+                "start": 102.54,
+                "end": 104.26,
+                "text": "dropped an infinitely dense black",
+                "words": [
+                    {
+                        "word": "dropped",
+                        "start": 102.54,
+                        "end": 102.82
+                    },
+                    {
+                        "word": "an",
+                        "start": 102.82,
+                        "end": 103.02
+                    },
+                    {
+                        "word": "infinitely",
+                        "start": 103.02,
+                        "end": 103.54
+                    },
+                    {
+                        "word": "dense",
+                        "start": 103.54,
+                        "end": 103.98
+                    },
+                    {
+                        "word": "black",
+                        "start": 103.98,
+                        "end": 104.26
+                    }
+                ]
+            },
+            {
+                "start": 104.26,
+                "end": 105.7,
+                "text": "hole directly onto the",
+                "words": [
+                    {
+                        "word": "hole",
+                        "start": 104.26,
+                        "end": 104.5
+                    },
+                    {
+                        "word": "directly",
+                        "start": 104.5,
+                        "end": 105.08
+                    },
+                    {
+                        "word": "onto",
+                        "start": 105.08,
+                        "end": 105.5
+                    },
+                    {
+                        "word": "the",
+                        "start": 105.5,
+                        "end": 105.7
+                    }
+                ]
+            },
+            {
+                "start": 105.7,
+                "end": 107.48,
+                "text": "mathematical grid. that is a great",
+                "words": [
+                    {
+                        "word": "mathematical",
+                        "start": 105.7,
+                        "end": 106.12
+                    },
+                    {
+                        "word": "grid.",
+                        "start": 106.12,
+                        "end": 106.54
+                    },
+                    {
+                        "word": "that",
+                        "start": 106.7,
+                        "end": 107.02
+                    },
+                    {
+                        "word": "is",
+                        "start": 107.02,
+                        "end": 107.14
+                    },
+                    {
+                        "word": "a",
+                        "start": 107.14,
+                        "end": 107.26
+                    },
+                    {
+                        "word": "great",
+                        "start": 107.26,
+                        "end": 107.48
+                    }
+                ]
+            },
+            {
+                "start": 107.48,
+                "end": 108.12,
+                "text": "way to picture it.",
+                "words": [
+                    {
+                        "word": "way",
+                        "start": 107.48,
+                        "end": 107.6
+                    },
+                    {
+                        "word": "to",
+                        "start": 107.6,
+                        "end": 107.72
+                    },
+                    {
+                        "word": "picture",
+                        "start": 107.72,
+                        "end": 107.94
+                    },
+                    {
+                        "word": "it.",
+                        "start": 107.94,
+                        "end": 108.12
+                    }
+                ]
+            },
+            {
+                "start": 108.12,
+                "end": 109.86,
+                "text": "if you approach that specific",
+                "words": [
+                    {
+                        "word": "if",
+                        "start": 108.12,
+                        "end": 108.58
+                    },
+                    {
+                        "word": "you",
+                        "start": 108.58,
+                        "end": 108.72
+                    },
+                    {
+                        "word": "approach",
+                        "start": 108.72,
+                        "end": 109.08
+                    },
+                    {
+                        "word": "that",
+                        "start": 109.08,
+                        "end": 109.32
+                    },
+                    {
+                        "word": "specific",
+                        "start": 109.32,
+                        "end": 109.86
+                    }
+                ]
+            },
+            {
+                "start": 109.86,
+                "end": 111.96,
+                "text": "topological point, if you attempt",
+                "words": [
+                    {
+                        "word": "topological",
+                        "start": 109.86,
+                        "end": 110.54
+                    },
+                    {
+                        "word": "point,",
+                        "start": 110.54,
+                        "end": 110.92
+                    },
+                    {
+                        "word": "if",
+                        "start": 111.08,
+                        "end": 111.54
+                    },
+                    {
+                        "word": "you",
+                        "start": 111.54,
+                        "end": 111.68
+                    },
+                    {
+                        "word": "attempt",
+                        "start": 111.68,
+                        "end": 111.96
+                    }
+                ]
+            },
+            {
+                "start": 111.96,
+                "end": 113.7,
+                "text": "that specific calculation,",
+                "words": [
+                    {
+                        "word": "that",
+                        "start": 111.96,
+                        "end": 112.18
+                    },
+                    {
+                        "word": "specific",
+                        "start": 112.18,
+                        "end": 112.72
+                    },
+                    {
+                        "word": "calculation,",
+                        "start": 112.72,
+                        "end": 113.36
+                    }
+                ]
+            },
+            {
+                "start": 113.7,
+                "end": 115.74,
+                "text": "instead of flying infinitely into",
+                "words": [
+                    {
+                        "word": "instead",
+                        "start": 113.7,
+                        "end": 114.22
+                    },
+                    {
+                        "word": "of",
+                        "start": 114.22,
+                        "end": 114.38
+                    },
+                    {
+                        "word": "flying",
+                        "start": 114.38,
+                        "end": 114.72
+                    },
+                    {
+                        "word": "infinitely",
+                        "start": 114.72,
+                        "end": 115.34
+                    },
+                    {
+                        "word": "into",
+                        "start": 115.34,
+                        "end": 115.74
+                    }
+                ]
+            },
+            {
+                "start": 115.74,
+                "end": 117.08,
+                "text": "the vastness of space,",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 115.74,
+                        "end": 115.86
+                    },
+                    {
+                        "word": "vastness",
+                        "start": 115.86,
+                        "end": 116.28
+                    },
+                    {
+                        "word": "of",
+                        "start": 116.28,
+                        "end": 116.42
+                    },
+                    {
+                        "word": "space,",
+                        "start": 116.42,
+                        "end": 116.78
+                    }
+                ]
+            },
+            {
+                "start": 117.08,
+                "end": 118.94,
+                "text": "the mathematical fabric warps so",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 117.08,
+                        "end": 117.3
+                    },
+                    {
+                        "word": "mathematical",
+                        "start": 117.3,
+                        "end": 117.7
+                    },
+                    {
+                        "word": "fabric",
+                        "start": 117.7,
+                        "end": 118.2
+                    },
+                    {
+                        "word": "warps",
+                        "start": 118.2,
+                        "end": 118.56
+                    },
+                    {
+                        "word": "so",
+                        "start": 118.56,
+                        "end": 118.94
+                    }
+                ]
+            },
+            {
+                "start": 118.94,
+                "end": 120.42,
+                "text": "violently that your ship is",
+                "words": [
+                    {
+                        "word": "violently",
+                        "start": 118.94,
+                        "end": 119.4
+                    },
+                    {
+                        "word": "that",
+                        "start": 119.4,
+                        "end": 119.98
+                    },
+                    {
+                        "word": "your",
+                        "start": 119.98,
+                        "end": 120.1
+                    },
+                    {
+                        "word": "ship",
+                        "start": 120.1,
+                        "end": 120.28
+                    },
+                    {
+                        "word": "is",
+                        "start": 120.28,
+                        "end": 120.42
+                    }
+                ]
+            },
+            {
+                "start": 120.42,
+                "end": 122.52,
+                "text": "crushed into a single inescapable",
+                "words": [
+                    {
+                        "word": "crushed",
+                        "start": 120.42,
+                        "end": 120.82
+                    },
+                    {
+                        "word": "into",
+                        "start": 120.82,
+                        "end": 121.06
+                    },
+                    {
+                        "word": "a",
+                        "start": 121.06,
+                        "end": 121.24
+                    },
+                    {
+                        "word": "single",
+                        "start": 121.24,
+                        "end": 121.6
+                    },
+                    {
+                        "word": "inescapable",
+                        "start": 121.6,
+                        "end": 122.52
+                    }
+                ]
+            },
+            {
+                "start": 122.52,
+                "end": 124.3,
+                "text": "point. you're trapped.",
+                "words": [
+                    {
+                        "word": "point.",
+                        "start": 122.52,
+                        "end": 122.84
+                    },
+                    {
+                        "word": "you're",
+                        "start": 123.0,
+                        "end": 123.28
+                    },
+                    {
+                        "word": "trapped.",
+                        "start": 123.28,
+                        "end": 123.5
+                    }
+                ]
+            },
+            {
+                "start": 124.3,
+                "end": 125.88,
+                "text": "the boundless growth terminates",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 124.3,
+                        "end": 124.62
+                    },
+                    {
+                        "word": "boundless",
+                        "start": 124.62,
+                        "end": 125.0
+                    },
+                    {
+                        "word": "growth",
+                        "start": 125.0,
+                        "end": 125.32
+                    },
+                    {
+                        "word": "terminates",
+                        "start": 125.32,
+                        "end": 125.88
+                    }
+                ]
+            },
+            {
+                "start": 125.88,
+                "end": 127.44,
+                "text": "instantly. the logic of your",
+                "words": [
+                    {
+                        "word": "instantly.",
+                        "start": 125.88,
+                        "end": 126.34
+                    },
+                    {
+                        "word": "the",
+                        "start": 126.58,
+                        "end": 126.86
+                    },
+                    {
+                        "word": "logic",
+                        "start": 126.86,
+                        "end": 127.14
+                    },
+                    {
+                        "word": "of",
+                        "start": 127.14,
+                        "end": 127.32
+                    },
+                    {
+                        "word": "your",
+                        "start": 127.32,
+                        "end": 127.44
+                    }
+                ]
+            },
+            {
+                "start": 127.44,
+                "end": 130.46,
+                "text": "coordinates ends. infinity is no",
+                "words": [
+                    {
+                        "word": "coordinates",
+                        "start": 127.44,
+                        "end": 127.88
+                    },
+                    {
+                        "word": "ends.",
+                        "start": 127.88,
+                        "end": 128.6
+                    },
+                    {
+                        "word": "infinity",
+                        "start": 128.94,
+                        "end": 129.58
+                    },
+                    {
+                        "word": "is",
+                        "start": 129.58,
+                        "end": 130.32
+                    },
+                    {
+                        "word": "no",
+                        "start": 130.32,
+                        "end": 130.46
+                    }
+                ]
+            },
+            {
+                "start": 130.46,
+                "end": 131.64,
+                "text": "longer an open sky you can",
+                "words": [
+                    {
+                        "word": "longer",
+                        "start": 130.46,
+                        "end": 130.78
+                    },
+                    {
+                        "word": "an",
+                        "start": 130.78,
+                        "end": 130.94
+                    },
+                    {
+                        "word": "open",
+                        "start": 130.94,
+                        "end": 131.12
+                    },
+                    {
+                        "word": "sky",
+                        "start": 131.12,
+                        "end": 131.38
+                    },
+                    {
+                        "word": "you",
+                        "start": 131.38,
+                        "end": 131.52
+                    },
+                    {
+                        "word": "can",
+                        "start": 131.52,
+                        "end": 131.64
+                    }
+                ]
+            },
+            {
+                "start": 131.64,
+                "end": 133.36,
+                "text": "explore. it is a brick wall",
+                "words": [
+                    {
+                        "word": "explore.",
+                        "start": 131.64,
+                        "end": 131.98
+                    },
+                    {
+                        "word": "it",
+                        "start": 132.1,
+                        "end": 132.18
+                    },
+                    {
+                        "word": "is",
+                        "start": 132.18,
+                        "end": 132.28
+                    },
+                    {
+                        "word": "a",
+                        "start": 132.28,
+                        "end": 132.42
+                    },
+                    {
+                        "word": "brick",
+                        "start": 132.42,
+                        "end": 132.84
+                    },
+                    {
+                        "word": "wall",
+                        "start": 132.84,
+                        "end": 133.36
+                    }
+                ]
+            },
+            {
+                "start": 133.36,
+                "end": 134.4,
+                "text": "that crushes your data.",
+                "words": [
+                    {
+                        "word": "that",
+                        "start": 133.36,
+                        "end": 133.62
+                    },
+                    {
+                        "word": "crushes",
+                        "start": 133.62,
+                        "end": 134.0
+                    },
+                    {
+                        "word": "your",
+                        "start": 134.0,
+                        "end": 134.14
+                    },
+                    {
+                        "word": "data.",
+                        "start": 134.14,
+                        "end": 134.4
+                    }
+                ]
+            },
+            {
+                "start": 134.4,
+                "end": 136.98,
+                "text": "it is a profound structural",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 134.4,
+                        "end": 135.24
+                    },
+                    {
+                        "word": "is",
+                        "start": 135.24,
+                        "end": 135.4
+                    },
+                    {
+                        "word": "a",
+                        "start": 135.4,
+                        "end": 135.6
+                    },
+                    {
+                        "word": "profound",
+                        "start": 135.6,
+                        "end": 136.3
+                    },
+                    {
+                        "word": "structural",
+                        "start": 136.3,
+                        "end": 136.98
+                    }
+                ]
+            },
+            {
+                "start": 136.98,
+                "end": 138.8,
+                "text": "failure at the very foundation of",
+                "words": [
+                    {
+                        "word": "failure",
+                        "start": 136.98,
+                        "end": 137.46
+                    },
+                    {
+                        "word": "at",
+                        "start": 137.46,
+                        "end": 137.84
+                    },
+                    {
+                        "word": "the",
+                        "start": 137.84,
+                        "end": 137.92
+                    },
+                    {
+                        "word": "very",
+                        "start": 137.92,
+                        "end": 138.12
+                    },
+                    {
+                        "word": "foundation",
+                        "start": 138.12,
+                        "end": 138.56
+                    },
+                    {
+                        "word": "of",
+                        "start": 138.56,
+                        "end": 138.8
+                    }
+                ]
+            },
+            {
+                "start": 138.8,
+                "end": 140.78,
+                "text": "the logic. and what is truly",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 138.8,
+                        "end": 138.88
+                    },
+                    {
+                        "word": "logic.",
+                        "start": 138.88,
+                        "end": 139.2
+                    },
+                    {
+                        "word": "and",
+                        "start": 139.82,
+                        "end": 140.3
+                    },
+                    {
+                        "word": "what",
+                        "start": 140.3,
+                        "end": 140.46
+                    },
+                    {
+                        "word": "is",
+                        "start": 140.46,
+                        "end": 140.6
+                    },
+                    {
+                        "word": "truly",
+                        "start": 140.6,
+                        "end": 140.78
+                    }
+                ]
+            },
+            {
+                "start": 140.78,
+                "end": 142.08,
+                "text": "fascinating, and, you know,",
+                "words": [
+                    {
+                        "word": "fascinating,",
+                        "start": 140.78,
+                        "end": 141.32
+                    },
+                    {
+                        "word": "and,",
+                        "start": 141.52,
+                        "end": 141.58
+                    },
+                    {
+                        "word": "you",
+                        "start": 141.66,
+                        "end": 141.96
+                    },
+                    {
+                        "word": "know,",
+                        "start": 141.96,
+                        "end": 142.0
+                    }
+                ]
+            },
+            {
+                "start": 142.08,
+                "end": 143.18,
+                "text": "perhaps a bit ironic,",
+                "words": [
+                    {
+                        "word": "perhaps",
+                        "start": 142.08,
+                        "end": 142.32
+                    },
+                    {
+                        "word": "a",
+                        "start": 142.32,
+                        "end": 142.46
+                    },
+                    {
+                        "word": "bit",
+                        "start": 142.46,
+                        "end": 142.56
+                    },
+                    {
+                        "word": "ironic,",
+                        "start": 142.56,
+                        "end": 142.94
+                    }
+                ]
+            },
+            {
+                "start": 143.18,
+                "end": 145.0,
+                "text": "is that you likely experience a",
+                "words": [
+                    {
+                        "word": "is",
+                        "start": 143.18,
+                        "end": 143.7
+                    },
+                    {
+                        "word": "that",
+                        "start": 143.7,
+                        "end": 143.78
+                    },
+                    {
+                        "word": "you",
+                        "start": 143.78,
+                        "end": 143.9
+                    },
+                    {
+                        "word": "likely",
+                        "start": 143.9,
+                        "end": 144.2
+                    },
+                    {
+                        "word": "experience",
+                        "start": 144.2,
+                        "end": 144.74
+                    },
+                    {
+                        "word": "a",
+                        "start": 144.74,
+                        "end": 145.0
+                    }
+                ]
+            },
+            {
+                "start": 145.0,
+                "end": 147.22,
+                "text": "fake, highly engineered version of",
+                "words": [
+                    {
+                        "word": "fake,",
+                        "start": 145.0,
+                        "end": 145.36
+                    },
+                    {
+                        "word": "highly",
+                        "start": 145.74,
+                        "end": 146.08
+                    },
+                    {
+                        "word": "engineered",
+                        "start": 146.08,
+                        "end": 146.48
+                    },
+                    {
+                        "word": "version",
+                        "start": 146.48,
+                        "end": 146.94
+                    },
+                    {
+                        "word": "of",
+                        "start": 146.94,
+                        "end": 147.22
+                    }
+                ]
+            },
+            {
+                "start": 147.22,
+                "end": 149.02,
+                "text": "this terminal boundary every",
+                "words": [
+                    {
+                        "word": "this",
+                        "start": 147.22,
+                        "end": 147.42
+                    },
+                    {
+                        "word": "terminal",
+                        "start": 147.42,
+                        "end": 147.86
+                    },
+                    {
+                        "word": "boundary",
+                        "start": 147.86,
+                        "end": 148.32
+                    },
+                    {
+                        "word": "every",
+                        "start": 148.32,
+                        "end": 149.02
+                    }
+                ]
+            },
+            {
+                "start": 149.02,
+                "end": 150.62,
+                "text": "single day. really?",
+                "words": [
+                    {
+                        "word": "single",
+                        "start": 149.02,
+                        "end": 149.3
+                    },
+                    {
+                        "word": "day.",
+                        "start": 149.3,
+                        "end": 149.52
+                    },
+                    {
+                        "word": "really?",
+                        "start": 149.9,
+                        "end": 150.38
+                    }
+                ]
+            },
+            {
+                "start": 150.62,
+                "end": 152.44,
+                "text": "yeah. where? right on the digital",
+                "words": [
+                    {
+                        "word": "yeah.",
+                        "start": 150.62,
+                        "end": 150.72
+                    },
+                    {
+                        "word": "where?",
+                        "start": 151.0,
+                        "end": 151.24
+                    },
+                    {
+                        "word": "right",
+                        "start": 151.44,
+                        "end": 151.84
+                    },
+                    {
+                        "word": "on",
+                        "start": 151.84,
+                        "end": 152.02
+                    },
+                    {
+                        "word": "the",
+                        "start": 152.02,
+                        "end": 152.12
+                    },
+                    {
+                        "word": "digital",
+                        "start": 152.12,
+                        "end": 152.44
+                    }
+                ]
+            },
+            {
+                "start": 152.44,
+                "end": 154.28,
+                "text": "device you're using to listen to",
+                "words": [
+                    {
+                        "word": "device",
+                        "start": 152.44,
+                        "end": 152.84
+                    },
+                    {
+                        "word": "you're",
+                        "start": 152.84,
+                        "end": 153.16
+                    },
+                    {
+                        "word": "using",
+                        "start": 153.16,
+                        "end": 153.72
+                    },
+                    {
+                        "word": "to",
+                        "start": 153.72,
+                        "end": 153.92
+                    },
+                    {
+                        "word": "listen",
+                        "start": 153.92,
+                        "end": 154.14
+                    },
+                    {
+                        "word": "to",
+                        "start": 154.14,
+                        "end": 154.28
+                    }
+                ]
+            },
+            {
+                "start": 154.28,
+                "end": 156.71,
+                "text": "this deep dive right now. oh, wow.",
+                "words": [
+                    {
+                        "word": "this",
+                        "start": 154.28,
+                        "end": 154.46
+                    },
+                    {
+                        "word": "deep",
+                        "start": 154.46,
+                        "end": 154.64
+                    },
+                    {
+                        "word": "dive",
+                        "start": 154.64,
+                        "end": 154.88
+                    },
+                    {
+                        "word": "right",
+                        "start": 154.88,
+                        "end": 155.08
+                    },
+                    {
+                        "word": "now.",
+                        "start": 155.08,
+                        "end": 155.3
+                    },
+                    {
+                        "word": "oh,",
+                        "start": 155.82,
+                        "end": 156.3
+                    },
+                    {
+                        "word": "wow.",
+                        "start": 156.38,
+                        "end": 156.56
+                    }
+                ]
+            }
+        ],
+        "_caption_sig": "8e846866c6ae72cff2a3bd363bb4fdfc",
+        "rendered_duration": 166.46,
+        "audio_duration": 160.74,
+        "intro_offset": 1.7,
+        "outro_duration": 5.0,
+        "source_start": 901.67,
+        "source_end": 1052.05,
+        "_audio_sig": "bcf312094305172f275c0af41255d76e",
+        "_compiled_sig": "4b967959031a1e0aa0bd105601b5d8e2",
+        "published": true,
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-5.mp4"
     },
     {
         "num": 6,
