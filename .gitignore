@@ -41,6 +41,7 @@ ingest/*settings*.json
 # Ingestion Layer (Pillar 2) Temporary Buffers & Payloads
 ingest/payloads/
 ingest/scratch/
+ddma/scratch/
 ingest/backups/
 ingest/temp/
 ingest/__pycache__/
