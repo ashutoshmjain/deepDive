@@ -144,3 +144,24 @@ Alternative (if the user prefers one review unit): a single `commit episode data
 - [ ] rclone dd_hub mount live on WSL: hub `episodes/250/plan.json` + run-ID files present; `podcast_252.mp3` in hub audio.
 - [ ] Smoke: load episode 250 in Cutroom on WSL (root plan regenerates), open Beats Studio storyboard for clip 7 (design present, no re-design needed), confirm 250-7 site mp4 plays from the repo copy.
 - [ ] No file the WSL side needs is missing — anything absent goes back to §6 rather than being worked around.
+
+
+## Execution summary (executed 2026-12-01, Windows)
+
+Step 0 — report file: no staging file at `C:\Users\ashut\OneDrive\Desktop\github\deepdive-report-wsl-reclone-disposition.md`, so nothing was copied. The repo already held the report (`defect-specs/deepdive-report-wsl-reclone-disposition.md`, untracked, 20,980 B, verified content) from the report job.
+
+Step 1 — 247 spot-check: PASS. Clips 16–19 are coherent Cutroom editorial, not corruption: clip 16 gained `audio_duration` 126.6 + `visual_source` mosaic; clips 17–19 retitled within the chess/AI-regulation thread (e.g. 19: "Uh, Yeah, I See the Chess Board Now" → "Exclusion by Regulation"), `locked` False→True, `visual_source` infographic, `audio_duration` filled; old bridges were placeholders ("What is the deeper secret behind Part NN?"). No nulls, no truncation, no wrong-episode data. Proceeded to Commit 1.
+
+Step 2 — `.gitignore`: added exactly one line (`ddma/scratch/`) to deepDive `.gitignore` (under the ingest-scratch block) and mdIngest `.gitignore` (near `ddma/cache/`). Verified after: no `M ddma/scratch/*` anywhere (47 tracked deepDive + 6 tracked mdIngest scratch files unaffected), all 15 deepDive scratch items gone from `git status`.
+
+Step 3 — Commit 1 (`de14affd`): `commit 247 plan: caption re-sync + clips 16-19 editorial` — `.gitignore` + `ddma/projects/episode_247/plan.json` (2 files).
+
+Step 4 — Commit 2 (`1ee7fa99`): `commit 250 Manim state: clips 0-7 designs + clip-1 re-design + site plan` — 250 plan + plan.meta + 8 storyboards (7 new + clip_1 modified) + site 250 plan + this report file (12 files).
+
+Step 5 — Commit 3 (`commit 252 episode data: plan + transcription`, heads the pushed range): `commit 252 episode data: plan + transcription` — exactly the 4 verified files (150,919 insertions, all transcription JSON). The 252 audio/`transcript.txt`/`narrative.md`/`podcast_edit.json` were never staged (verified via `git check-ignore`).
+
+Step 6 — mdIngest: deleted untracked `ddma/scratch/ep249_equations_v2.json` (older v1, no `tex`, mojibake — no staging needed for an untracked delete). Committed `.gitignore` as `a9da6ed` (`gitignore ddma/scratch; drop stale equations copy (fanout FAIL)`). mdIngest tree clean afterward.
+
+Push: deepDive `5518a9f4` through the 252 commit above → master OK; mdIngest `619d9b3..a9da6ed` → master OK. Pulled both after: already up to date at the new heads.
+
+Step 8 verification (Windows): deepDive `git status` clean except `M ddma/plan.json` + `M ddma/docs/plan.json` (regenerate on load/save, left local by design) — no scratch entries. mdIngest `git status` clean. `scripts/check_fanout.py` → `All pairs in sync` (the FAIL resolved by the Step 6 delete). New heads: deepDive 252 commit (final SHA in the push reply), mdIngest `a9da6ed`; all three/four commits confirmed on the remotes. WSL verification is the user's job (not done here, per instructions).
