@@ -47,6 +47,7 @@
     - [Mathematics of Cognition](_mathematics-of-cognition.md)
 
 - [template](template.md)
+    - [252 : Implicit Survival Intent in LLMs](252.md)
     - [251 : Intension and the Active Attention](251.md)
     - [250 : What Exactly is Infinity?](250.md)
     - [249 : What Exactly is Reality](249.md)
