@@ -1,0 +1,272 @@
+{
+  "_rule_engine": {
+    "standard": "H2 fresh-cast: title plus one artifact, stages at sentence boundaries",
+    "theme": "Pure Monochrome Shining White on Black",
+    "no_archetypes": true
+  },
+  "clip_num": 3,
+  "clip_title": "Cancellation Law",
+  "total_duration": 169.94,
+  "design": {
+    "kind": "formula",
+    "title": "Cancellation Law",
+    "equation_text": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+    "equation_norm": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+    "equation_section": "2.2 The Zero Divisor Anomaly",
+    "reuse_of": null,
+    "anchor": null,
+    "diagram": null,
+    "reports": [
+      "kind-forced: formula",
+      "equation-picked: catalog 1"
+    ],
+    "reason": "equation-picked: catalog 1",
+    "equation_ref": 1,
+    "directive_report": "kind-forced: formula; equation-picked: catalog 1",
+    "equation_tex": "A = \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}, \\quad B = \\begin{pmatrix} 1 & 1 \\\\ -1 & -1 \\end{pmatrix}"
+  },
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 5.38,
+      "kind": "title",
+      "title": "Cancellation Law",
+      "text": "Cancellation Law",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-title",
+      "footer_label": "TITLE",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 5.38,
+      "end": 43.75,
+      "kind": "formula",
+      "title": "Cancellation Law",
+      "text": "This is where things get genuinely unnerving. we think about normal logic, the kind of logic we use to navigate our everyday lives and the kind physicists use to track particles, it relies on something fundamentally impo",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 43.75,
+      "end": 74.96,
+      "kind": "formula",
+      "title": "Cancellation Law",
+      "text": "You just divide by five. Exactly. You simply divide by five and you know with absolute certainty that my starting number was four. The operation is entirely reversible. What's fascinating here is that zero divisors compl",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 74.96,
+      "end": 99.18,
+      "kind": "formula",
+      "title": "Cancellation Law",
+      "text": "Right. Think about the implications. If I show you a mathematical zero and I tell you it was created in a system that contains zero divisors, you have absolutely no way of knowing which two non -zero entities collided to",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 99.18,
+      "end": 127.61,
+      "kind": "formula",
+      "title": "Cancellation Law",
+      "text": "We talked about a paper shredder earlier, but let's, you know, refine that a bit. Go for it. A standard paper shredder cuts a document in two tiny strips. It destroys the readability, but technically, if you had enough t",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 127.61,
+      "end": 169.94,
+      "kind": "formula",
+      "title": "Cancellation Law",
+      "text": "It is like dropping the document into a vat of powerful acid. The chemical bonds dissolve. The paper turns into a generic slurry. You can analyze that slurry all day long, but you can never, ever reconstruct the specific",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6
+      }
+    }
+  ],
+  "stages": [
+    {
+      "start": 0.0,
+      "end": 5.38,
+      "kind": "title",
+      "title": "Cancellation Law",
+      "text": "Cancellation Law",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-title",
+      "footer_label": "TITLE",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 5.38,
+      "end": 43.75,
+      "kind": "formula",
+      "title": "Cancellation Law",
+      "text": "This is where things get genuinely unnerving. we think about normal logic, the kind of logic we use to navigate our everyday lives and the kind physicists use to track particles, it relies on something fundamentally impo",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 43.75,
+      "end": 74.96,
+      "kind": "formula",
+      "title": "Cancellation Law",
+      "text": "You just divide by five. Exactly. You simply divide by five and you know with absolute certainty that my starting number was four. The operation is entirely reversible. What's fascinating here is that zero divisors compl",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 74.96,
+      "end": 99.18,
+      "kind": "formula",
+      "title": "Cancellation Law",
+      "text": "Right. Think about the implications. If I show you a mathematical zero and I tell you it was created in a system that contains zero divisors, you have absolutely no way of knowing which two non -zero entities collided to",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 99.18,
+      "end": 127.61,
+      "kind": "formula",
+      "title": "Cancellation Law",
+      "text": "We talked about a paper shredder earlier, but let's, you know, refine that a bit. Go for it. A standard paper shredder cuts a document in two tiny strips. It destroys the readability, but technically, if you had enough t",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 127.61,
+      "end": 169.94,
+      "kind": "formula",
+      "title": "Cancellation Law",
+      "text": "It is like dropping the document into a vat of powerful acid. The chemical bonds dissolve. The paper turns into a generic slurry. You can analyze that slurry all day long, but you can never, ever reconstruct the specific",
+      "labels": [
+        "CANCELLATION LAW"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "_rule_engine": {
+    "standard": "H2 fresh-cast: title plus one artifact, stages at sentence boundaries",
+    "theme": "Pure Monochrome Shining White on Black",
+    "no_archetypes": true
+  },
+  "clip_num": 7,
+  "clip_title": "Hitting The Hardware Limits.",
+  "total_duration": 166.65,
+  "design": {
+    "kind": "diagram",
+    "title": "Hitting The Hardware Limits.",
+    "equation_text": null,
+    "equation_norm": null,
+    "equation_section": "",
+    "reuse_of": null,
+    "anchor": null,
+    "diagram": "groundzero",
+    "stage_text": false,
+    "reports": [
+      "kind-forced: diagram",
+      "diagram-picked: groundzero",
+      "diagram-text: override"
+    ],
+    "reason": "kind-forced: diagram (groundzero)",
+    "diagram_text": "How do computers handle Infinity ?",
+    "directive_report": "kind-forced: diagram; diagram-picked: groundzero; diagram-text: override"
+  },
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 4.54,
+      "kind": "title",
+      "title": "Hitting The Hardware Limits.",
+      "text": "Hitting The Hardware Limits.",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-title",
+      "footer_label": "TITLE",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 4.54,
+      "end": 34.02,
+      "kind": "diagram",
+      "title": "Hitting The Hardware Limits.",
+      "text": "How do computers handle Infinity ?",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 34.02,
+      "end": 73.69,
+      "kind": "diagram",
+      "title": "Hitting The Hardware Limits.",
+      "text": "How do computers handle Infinity ?",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 73.69,
+      "end": 112.47,
+      "kind": "diagram",
+      "title": "Hitting The Hardware Limits.",
+      "text": "How do computers handle Infinity ?",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 112.47,
+      "end": 134.9,
+      "kind": "diagram",
+      "title": "Hitting The Hardware Limits.",
+      "text": "How do computers handle Infinity ?",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 134.9,
+      "end": 166.65,
+      "kind": "diagram",
+      "title": "Hitting The Hardware Limits.",
+      "text": "How do computers handle Infinity ?",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6
+      }
+    }
+  ],
+  "stages": [
+    {
+      "start": 0.0,
+      "end": 4.54,
+      "kind": "title",
+      "title": "Hitting The Hardware Limits.",
+      "text": "Hitting The Hardware Limits.",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-title",
+      "footer_label": "TITLE",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 4.54,
+      "end": 34.02,
+      "kind": "diagram",
+      "title": "Hitting The Hardware Limits.",
+      "text": "How do computers handle Infinity ?",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 34.02,
+      "end": 73.69,
+      "kind": "diagram",
+      "title": "Hitting The Hardware Limits.",
+      "text": "How do computers handle Infinity ?",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 73.69,
+      "end": 112.47,
+      "kind": "diagram",
+      "title": "Hitting The Hardware Limits.",
+      "text": "How do computers handle Infinity ?",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 112.47,
+      "end": 134.9,
+      "kind": "diagram",
+      "title": "Hitting The Hardware Limits.",
+      "text": "How do computers handle Infinity ?",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 134.9,
+      "end": 166.65,
+      "kind": "diagram",
+      "title": "Hitting The Hardware Limits.",
+      "text": "How do computers handle Infinity ?",
+      "labels": [
+        "HITTING THE HARDWARE LIM"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "groundzero",
+        "diagram_text": "How do computers handle Infinity ?",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "_rule_engine": {
+    "standard": "H2 fresh-cast: title plus one artifact, stages at sentence boundaries",
+    "theme": "Pure Monochrome Shining White on Black",
+    "no_archetypes": true
+  },
+  "clip_num": 2,
+  "clip_title": "Logic Bomb",
+  "total_duration": 165.25,
+  "design": {
+    "kind": "formula",
+    "title": "Logic Bomb",
+    "equation_text": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+    "equation_norm": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+    "equation_section": "2.2 The Zero Divisor Anomaly",
+    "reuse_of": "3",
+    "anchor": null,
+    "diagram": null,
+    "stage_text": false,
+    "reports": [
+      "kind-forced: formula",
+      "equation-picked: catalog 1",
+      "formula-reuse: same equation as clip 3 (reported, never silent)"
+    ],
+    "reason": "equation-picked: catalog 1",
+    "equation_ref": 1,
+    "directive_report": "kind-forced: formula; equation-picked: catalog 1",
+    "equation_tex": "A = \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}, \\quad B = \\begin{pmatrix} 1 & 1 \\\\ -1 & -1 \\end{pmatrix}"
+  },
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 5.87,
+      "kind": "title",
+      "title": "Logic Bomb",
+      "text": "Logic Bomb",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-title",
+      "footer_label": "TITLE",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 5.87,
+      "end": 25.54,
+      "kind": "formula",
+      "title": "Logic Bomb",
+      "text": "Now,  the  name  itself  is  a  bit  of  a  misnomer. Yeah,  it  sounds  like  division. Right. It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 25.54,
+      "end": 56.45,
+      "kind": "formula",
+      "title": "Logic Bomb",
+      "text": "A  zero  divisor  exists  when  two  completely  distinct,  non -zero  entities,  two  mathematical  objects  that  have  actual  substance  value  and  magnitude. When  they  interact  with  one  another  and  their  co",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 56.45,
+      "end": 88.36,
+      "kind": "formula",
+      "title": "Logic Bomb",
+      "text": "So,  we  are  not  just  multiplying  the  number  three  by  the  number  four. We  are  multiplying  an  entire  grid  of  data  by  another  entire  grid  of  data. Exactly. Okay. When  you  multiply  two  matrices,  ",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 88.36,
+      "end": 120.21,
+      "kind": "formula",
+      "title": "Logic Bomb",
+      "text": "Definitely. Because  what  happens  in  certain  complex  dimensional  algebras  is  that  the  positive  values  in  one  part  of  the  interaction  exactly  mirror  and  cancel  out  the  negative  values  in  another",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 120.21,
+      "end": 165.25,
+      "kind": "formula",
+      "title": "Logic Bomb",
+      "text": "The  information  that  went  into  the  interaction  has  been  utterly  annihilated. It  is  about  complex  data  perfectly  neutralizing  itself. It's  like  a  cryptographic  key  that,  when  applied  to  a  lock, ",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6
+      }
+    }
+  ],
+  "stages": [
+    {
+      "start": 0.0,
+      "end": 5.87,
+      "kind": "title",
+      "title": "Logic Bomb",
+      "text": "Logic Bomb",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-title",
+      "footer_label": "TITLE",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 5.87,
+      "end": 25.54,
+      "kind": "formula",
+      "title": "Logic Bomb",
+      "text": "Now,  the  name  itself  is  a  bit  of  a  misnomer. Yeah,  it  sounds  like  division. Right. It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 25.54,
+      "end": 56.45,
+      "kind": "formula",
+      "title": "Logic Bomb",
+      "text": "A  zero  divisor  exists  when  two  completely  distinct,  non -zero  entities,  two  mathematical  objects  that  have  actual  substance  value  and  magnitude. When  they  interact  with  one  another  and  their  co",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 56.45,
+      "end": 88.36,
+      "kind": "formula",
+      "title": "Logic Bomb",
+      "text": "So,  we  are  not  just  multiplying  the  number  three  by  the  number  four. We  are  multiplying  an  entire  grid  of  data  by  another  entire  grid  of  data. Exactly. Okay. When  you  multiply  two  matrices,  ",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 88.36,
+      "end": 120.21,
+      "kind": "formula",
+      "title": "Logic Bomb",
+      "text": "Definitely. Because  what  happens  in  certain  complex  dimensional  algebras  is  that  the  positive  values  in  one  part  of  the  interaction  exactly  mirror  and  cancel  out  the  negative  values  in  another",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 120.21,
+      "end": 165.25,
+      "kind": "formula",
+      "title": "Logic Bomb",
+      "text": "The  information  that  went  into  the  interaction  has  been  utterly  annihilated. It  is  about  complex  data  perfectly  neutralizing  itself. It's  like  a  cryptographic  key  that,  when  applied  to  a  lock, ",
+      "labels": [
+        "LOGIC BOMB"
+      ],
+      "archetype": "fresh-formula",
+      "footer_label": "FORMULA",
+      "visual": {
+        "type": "formula",
+        "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+        "section": "2.2 The Zero Divisor Anomaly",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6
+      }
+    }
+  ]
+}

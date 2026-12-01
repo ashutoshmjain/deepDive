@@ -1,0 +1,261 @@
+{
+  "_rule_engine": {
+    "standard": "H2 fresh-cast: title plus one artifact, stages at sentence boundaries",
+    "theme": "Pure Monochrome Shining White on Black",
+    "no_archetypes": true
+  },
+  "clip_num": 6,
+  "clip_title": "Computers don't get infinity !",
+  "total_duration": 159.36,
+  "design": {
+    "kind": "diagram",
+    "title": "Computers don't get infinity !",
+    "equation_text": null,
+    "equation_norm": null,
+    "equation_section": "",
+    "reuse_of": null,
+    "anchor": null,
+    "diagram": "numberline",
+    "stage_text": false,
+    "reports": [
+      "kind-forced: diagram",
+      "diagram-picked: numberline",
+      "diagram-text: transcript"
+    ],
+    "reason": "kind-forced: diagram (numberline)",
+    "diagram_text": null,
+    "directive_report": "kind-forced: diagram; diagram-picked: numberline; diagram-text: transcript"
+  },
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "kind": "title",
+      "title": "Computers don't get infinity !",
+      "text": "Computers don't get infinity !",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-title",
+      "footer_label": "TITLE",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 3.0,
+      "end": 35.58,
+      "kind": "diagram",
+      "title": "Computers don't get infinity !",
+      "text": "We are going to reveal exactly why modern computers don't actually understand infinity at all. This is going to be good. To understand the limits of technology, we need to carefully differentiate between the true one -di",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 35.58,
+      "end": 61.26,
+      "kind": "diagram",
+      "title": "Computers don't get infinity !",
+      "text": "It is structurally flawless. It fully supports that absolute boundless infinity we just discussed. You can zoom in between the numbers one and two forever, finding infinite fractions, and you can scale outwards forever. ",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 61.26,
+      "end": 92.1,
+      "kind": "diagram",
+      "title": "Computers don't get infinity !",
+      "text": "Though purposefully, architecturally, avoid looking at the infinite. I want to unpack this idea of discrete versus continuous. But before we dive deeper into exactly how computers manage to avoid the infinite, I want to ",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 92.1,
+      "end": 131.4,
+      "kind": "diagram",
+      "title": "Computers don't get infinity !",
+      "text": "It really is. Check it out. You can actually ask questions to the AI specifically about the source materials we used for this research. And let us know what you think. It is an incredible way to interact with the raw dat",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 131.4,
+      "end": 159.36,
+      "kind": "diagram",
+      "title": "Computers don't get infinity !",
+      "text": "It just doesn't have the space. It cannot zoom in infinitely between numbers, and it cannot scale outwardly to infinity. It is trapped in a bounded, highly restricted subset of logic. So, if a computer is physically cons",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6
+      }
+    }
+  ],
+  "stages": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "kind": "title",
+      "title": "Computers don't get infinity !",
+      "text": "Computers don't get infinity !",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-title",
+      "footer_label": "TITLE",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 3.0,
+      "end": 35.58,
+      "kind": "diagram",
+      "title": "Computers don't get infinity !",
+      "text": "We are going to reveal exactly why modern computers don't actually understand infinity at all. This is going to be good. To understand the limits of technology, we need to carefully differentiate between the true one -di",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 35.58,
+      "end": 61.26,
+      "kind": "diagram",
+      "title": "Computers don't get infinity !",
+      "text": "It is structurally flawless. It fully supports that absolute boundless infinity we just discussed. You can zoom in between the numbers one and two forever, finding infinite fractions, and you can scale outwards forever. ",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 61.26,
+      "end": 92.1,
+      "kind": "diagram",
+      "title": "Computers don't get infinity !",
+      "text": "Though purposefully, architecturally, avoid looking at the infinite. I want to unpack this idea of discrete versus continuous. But before we dive deeper into exactly how computers manage to avoid the infinite, I want to ",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 92.1,
+      "end": 131.4,
+      "kind": "diagram",
+      "title": "Computers don't get infinity !",
+      "text": "It really is. Check it out. You can actually ask questions to the AI specifically about the source materials we used for this research. And let us know what you think. It is an incredible way to interact with the raw dat",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 131.4,
+      "end": 159.36,
+      "kind": "diagram",
+      "title": "Computers don't get infinity !",
+      "text": "It just doesn't have the space. It cannot zoom in infinitely between numbers, and it cannot scale outwardly to infinity. It is trapped in a bounded, highly restricted subset of logic. So, if a computer is physically cons",
+      "labels": [
+        "COMPUTERS DON'T GET INFI"
+      ],
+      "archetype": "fresh-diagram",
+      "footer_label": "DIAGRAM",
+      "visual": {
+        "type": "diagram",
+        "diagram": "numberline",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6
+      }
+    }
+  ]
+}

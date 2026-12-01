@@ -1,0 +1,273 @@
+{
+  "_rule_engine": {
+    "standard": "H2 fresh-cast: title plus one artifact, stages at sentence boundaries",
+    "theme": "Pure Monochrome Shining White on Black",
+    "no_archetypes": true
+  },
+  "clip_num": 0,
+  "clip_title": "What Exactly is Infinity?",
+  "total_duration": 150.99,
+  "design": {
+    "kind": "anchor",
+    "title": "What Exactly is Infinity?",
+    "equation_text": null,
+    "equation_norm": null,
+    "equation_section": "",
+    "reuse_of": null,
+    "anchor": {
+      "label": "WHAT EXACTLY IS INFINITY",
+      "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !"
+    },
+    "diagram": null,
+    "reports": [
+      "kind-forced: anchor",
+      "anchor-label: WHAT EXACTLY IS INFINITY"
+    ],
+    "reason": "kind-forced: anchor",
+    "directive_report": "kind-forced: anchor; anchor-label: WHAT EXACTLY IS INFINITY"
+  },
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 10.08,
+      "kind": "title",
+      "title": "What Exactly is Infinity?",
+      "text": "What Exactly is Infinity?",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-title",
+      "footer_label": "TITLE",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 10.08,
+      "end": 42.0,
+      "kind": "anchor",
+      "title": "What Exactly is Infinity?",
+      "text": "It sounds completely impossible. Right. It  sounds  broken. But  welcome  to  your  custom  deep  dive. We  are  embarking  on  a  truly,  you  know,  exceptional  journey  today  tailored  specifically  for  you. Absolu",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-anchor",
+      "footer_label": "ANCHOR",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 42.0,
+      "end": 72.45,
+      "kind": "anchor",
+      "title": "What Exactly is Infinity?",
+      "text": "Exactly. And  what  happens  when  those  foundational  rules  just  completely  shatter? But  before  we  get  into  the  absolute  depths  of  this,  I  need  to  put  a  quick  disclaimer  out  there. Oh,  right. Of  ",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-anchor",
+      "footer_label": "ANCHOR",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 72.45,
+      "end": 97.23,
+      "kind": "anchor",
+      "title": "What Exactly is Infinity?",
+      "text": "But  let's  get  back  to  the  core  of  this. It  is  essential  to  lay  the  groundwork  right  at  the  start. Right. If  we  are  talking  about  reality,  the  anchor  line  for  our  entire  exploration  today  i",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-anchor",
+      "footer_label": "ANCHOR",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 97.23,
+      "end": 137.99,
+      "kind": "anchor",
+      "title": "What Exactly is Infinity?",
+      "text": "It  fundamentally,  you  know,  just  collapses. And  because  of  the  sheer  density  and  honestly  the  incredible  visual  potential  of  this  topic,  we're  doing  something  a  little  special  today. We  are  br",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-anchor",
+      "footer_label": "ANCHOR",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 137.99,
+      "end": 150.99,
+      "kind": "anchor",
+      "title": "What Exactly is Infinity?",
+      "text": "Because,  I  mean,  we  won't  be  reading  equations  to  you  today. No. Nobody  wants  to  hear  that  in  a  Deep  Dive. Instead,  we  are  going  to  describe  the  mechanical  essence  of  the  math. Let's  just  j",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-anchor",
+      "footer_label": "ANCHOR",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6
+      }
+    }
+  ],
+  "stages": [
+    {
+      "start": 0.0,
+      "end": 10.08,
+      "kind": "title",
+      "title": "What Exactly is Infinity?",
+      "text": "What Exactly is Infinity?",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-title",
+      "footer_label": "TITLE",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 10.08,
+      "end": 42.0,
+      "kind": "anchor",
+      "title": "What Exactly is Infinity?",
+      "text": "It sounds completely impossible. Right. It  sounds  broken. But  welcome  to  your  custom  deep  dive. We  are  embarking  on  a  truly,  you  know,  exceptional  journey  today  tailored  specifically  for  you. Absolu",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-anchor",
+      "footer_label": "ANCHOR",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 42.0,
+      "end": 72.45,
+      "kind": "anchor",
+      "title": "What Exactly is Infinity?",
+      "text": "Exactly. And  what  happens  when  those  foundational  rules  just  completely  shatter? But  before  we  get  into  the  absolute  depths  of  this,  I  need  to  put  a  quick  disclaimer  out  there. Oh,  right. Of  ",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-anchor",
+      "footer_label": "ANCHOR",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 72.45,
+      "end": 97.23,
+      "kind": "anchor",
+      "title": "What Exactly is Infinity?",
+      "text": "But  let's  get  back  to  the  core  of  this. It  is  essential  to  lay  the  groundwork  right  at  the  start. Right. If  we  are  talking  about  reality,  the  anchor  line  for  our  entire  exploration  today  i",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-anchor",
+      "footer_label": "ANCHOR",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 97.23,
+      "end": 137.99,
+      "kind": "anchor",
+      "title": "What Exactly is Infinity?",
+      "text": "It  fundamentally,  you  know,  just  collapses. And  because  of  the  sheer  density  and  honestly  the  incredible  visual  potential  of  this  topic,  we're  doing  something  a  little  special  today. We  are  br",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-anchor",
+      "footer_label": "ANCHOR",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6
+      }
+    },
+    {
+      "start": 137.99,
+      "end": 150.99,
+      "kind": "anchor",
+      "title": "What Exactly is Infinity?",
+      "text": "Because,  I  mean,  we  won't  be  reading  equations  to  you  today. No. Nobody  wants  to  hear  that  in  a  Deep  Dive. Instead,  we  are  going  to  describe  the  mechanical  essence  of  the  math. Let's  just  j",
+      "labels": [
+        "WHAT EXACTLY IS INFINITY"
+      ],
+      "archetype": "fresh-anchor",
+      "footer_label": "ANCHOR",
+      "visual": {
+        "type": "anchor",
+        "label": "WHAT EXACTLY IS INFINITY",
+        "hook": "In a 16 D universe, the number 1, multiplied by the number 1, equals exactly 0 !",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6
+      }
+    }
+  ]
+}
