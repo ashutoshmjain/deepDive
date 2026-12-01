@@ -14122,7 +14122,7 @@
         "source_start": 341.63,
         "source_end": 576.62,
         "_audio_sig": "8fa878bc8b4886f7cd6e3bdbf8b3cdcd",
-        "_compiled_sig": "d514b542f965f8943f12e62ee069dfd9",
+        "_compiled_sig": "73403379cdb92e77a393dadd2810528b",
         "published": true,
         "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-2.mp4",
         "infographic_scenes": [
@@ -14138,9 +14138,9 @@
                 "archetype": "fresh-title",
                 "footer_label": "TITLE",
                 "visual": {
-                    "type": "diagram",
-                    "diagram": "tunnel",
-                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
                     "progress": 0.0,
                     "stage_index": 0,
                     "stage_count": 6
@@ -14149,18 +14149,18 @@
             {
                 "start": 5.87,
                 "end": 25.54,
-                "kind": "diagram",
+                "kind": "formula",
                 "title": "Logic Bomb",
-                "text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                "text": "Now,  the  name  itself  is  a  bit  of  a  misnomer. Yeah,  it  sounds  like  division. Right. It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
                 "labels": [
                     "LOGIC BOMB"
                 ],
-                "archetype": "fresh-diagram",
-                "footer_label": "DIAGRAM",
+                "archetype": "fresh-formula",
+                "footer_label": "FORMULA",
                 "visual": {
-                    "type": "diagram",
-                    "diagram": "tunnel",
-                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
                     "progress": 0.2,
                     "stage_index": 1,
                     "stage_count": 6
@@ -14169,18 +14169,18 @@
             {
                 "start": 25.54,
                 "end": 56.45,
-                "kind": "diagram",
+                "kind": "formula",
                 "title": "Logic Bomb",
-                "text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                "text": "A  zero  divisor  exists  when  two  completely  distinct,  non -zero  entities,  two  mathematical  objects  that  have  actual  substance  value  and  magnitude. When  they  interact  with  one  another  and  their  co",
                 "labels": [
                     "LOGIC BOMB"
                 ],
-                "archetype": "fresh-diagram",
-                "footer_label": "DIAGRAM",
+                "archetype": "fresh-formula",
+                "footer_label": "FORMULA",
                 "visual": {
-                    "type": "diagram",
-                    "diagram": "tunnel",
-                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
                     "progress": 0.4,
                     "stage_index": 2,
                     "stage_count": 6
@@ -14189,18 +14189,18 @@
             {
                 "start": 56.45,
                 "end": 88.36,
-                "kind": "diagram",
+                "kind": "formula",
                 "title": "Logic Bomb",
-                "text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                "text": "So,  we  are  not  just  multiplying  the  number  three  by  the  number  four. We  are  multiplying  an  entire  grid  of  data  by  another  entire  grid  of  data. Exactly. Okay. When  you  multiply  two  matrices,  ",
                 "labels": [
                     "LOGIC BOMB"
                 ],
-                "archetype": "fresh-diagram",
-                "footer_label": "DIAGRAM",
+                "archetype": "fresh-formula",
+                "footer_label": "FORMULA",
                 "visual": {
-                    "type": "diagram",
-                    "diagram": "tunnel",
-                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
                     "progress": 0.6,
                     "stage_index": 3,
                     "stage_count": 6
@@ -14209,18 +14209,18 @@
             {
                 "start": 88.36,
                 "end": 120.21,
-                "kind": "diagram",
+                "kind": "formula",
                 "title": "Logic Bomb",
-                "text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                "text": "Definitely. Because  what  happens  in  certain  complex  dimensional  algebras  is  that  the  positive  values  in  one  part  of  the  interaction  exactly  mirror  and  cancel  out  the  negative  values  in  another",
                 "labels": [
                     "LOGIC BOMB"
                 ],
-                "archetype": "fresh-diagram",
-                "footer_label": "DIAGRAM",
+                "archetype": "fresh-formula",
+                "footer_label": "FORMULA",
                 "visual": {
-                    "type": "diagram",
-                    "diagram": "tunnel",
-                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
                     "progress": 0.8,
                     "stage_index": 4,
                     "stage_count": 6
@@ -14229,18 +14229,18 @@
             {
                 "start": 120.21,
                 "end": 165.25,
-                "kind": "diagram",
+                "kind": "formula",
                 "title": "Logic Bomb",
-                "text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                "text": "The  information  that  went  into  the  interaction  has  been  utterly  annihilated. It  is  about  complex  data  perfectly  neutralizing  itself. It's  like  a  cryptographic  key  that,  when  applied  to  a  lock, ",
                 "labels": [
                     "LOGIC BOMB"
                 ],
-                "archetype": "fresh-diagram",
-                "footer_label": "DIAGRAM",
+                "archetype": "fresh-formula",
+                "footer_label": "FORMULA",
                 "visual": {
-                    "type": "diagram",
-                    "diagram": "tunnel",
-                    "diagram_text": "It  might  sound  like  it  has  to  do  with  the  act  of  dividing  a  number  by  zero,  but  it  is  actually  fundamen",
+                    "type": "formula",
+                    "full": "A = ( 1 1 1 1 ) , B = ( 1 \u2212 1 1 \u2212 1 )",
+                    "section": "2.2 The Zero Divisor Anomaly",
                     "progress": 1.0,
                     "stage_index": 5,
                     "stage_count": 6
@@ -34427,13 +34427,130 @@
         "source_start": 1052.09,
         "source_end": 1201.09,
         "_audio_sig": "a02dff6e3deab6a69949afc24dd12d49",
-        "_compiled_sig": "b17c3fc697e6b83cde96128fdf34c1c3",
+        "_compiled_sig": "bab787f75e68eea7d01f42a9731725f4",
         "published": true,
-        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-6.mp4"
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-6.mp4",
+        "infographic_scenes": [
+            {
+                "start": 0.0,
+                "end": 3.0,
+                "kind": "title",
+                "title": "Computers don't get infinity !",
+                "text": "Computers don't get infinity !",
+                "labels": [
+                    "COMPUTERS DON'T GET INFI"
+                ],
+                "archetype": "fresh-title",
+                "footer_label": "TITLE",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "numberline",
+                    "progress": 0.0,
+                    "stage_index": 0,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 3.0,
+                "end": 35.58,
+                "kind": "diagram",
+                "title": "Computers don't get infinity !",
+                "text": "We are going to reveal exactly why modern computers don't actually understand infinity at all. This is going to be good. To understand the limits of technology, we need to carefully differentiate between the true one -di",
+                "labels": [
+                    "COMPUTERS DON'T GET INFI"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "numberline",
+                    "progress": 0.2,
+                    "stage_index": 1,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 35.58,
+                "end": 61.26,
+                "kind": "diagram",
+                "title": "Computers don't get infinity !",
+                "text": "It is structurally flawless. It fully supports that absolute boundless infinity we just discussed. You can zoom in between the numbers one and two forever, finding infinite fractions, and you can scale outwards forever. ",
+                "labels": [
+                    "COMPUTERS DON'T GET INFI"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "numberline",
+                    "progress": 0.4,
+                    "stage_index": 2,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 61.26,
+                "end": 92.1,
+                "kind": "diagram",
+                "title": "Computers don't get infinity !",
+                "text": "Though purposefully, architecturally, avoid looking at the infinite. I want to unpack this idea of discrete versus continuous. But before we dive deeper into exactly how computers manage to avoid the infinite, I want to ",
+                "labels": [
+                    "COMPUTERS DON'T GET INFI"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "numberline",
+                    "progress": 0.6,
+                    "stage_index": 3,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 92.1,
+                "end": 131.4,
+                "kind": "diagram",
+                "title": "Computers don't get infinity !",
+                "text": "It really is. Check it out. You can actually ask questions to the AI specifically about the source materials we used for this research. And let us know what you think. It is an incredible way to interact with the raw dat",
+                "labels": [
+                    "COMPUTERS DON'T GET INFI"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "numberline",
+                    "progress": 0.8,
+                    "stage_index": 4,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 131.4,
+                "end": 159.36,
+                "kind": "diagram",
+                "title": "Computers don't get infinity !",
+                "text": "It just doesn't have the space. It cannot zoom in infinitely between numbers, and it cannot scale outwardly to infinity. It is trapped in a bounded, highly restricted subset of logic. So, if a computer is physically cons",
+                "labels": [
+                    "COMPUTERS DON'T GET INFI"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "numberline",
+                    "progress": 1.0,
+                    "stage_index": 5,
+                    "stage_count": 6
+                }
+            }
+        ],
+        "infographic_ready": true
     },
     {
         "num": 7,
-        "title": "Hitting The Hardware",
+        "title": "Hitting The Hardware Limits.",
         "start": 1201.13,
         "end": 1382.12,
         "duration": 180.99,
@@ -34443,10 +34560,10 @@
         "segments": [
             {
                 "type": "audio",
-                "start": 1201.13,
-                "end": 1209.62,
-                "duration": 8.49,
-                "text": "Clip 7. Hitting the hardware wall. Well, let's discuss the absolute panic response of a silicon microchip. The panic response, yes."
+                "start": 1209.68,
+                "end": 1233.94,
+                "duration": 24.26,
+                "text": "When  we  talk  about  computers  doing  complex  math,  they  don't  just  guess.  They  are  strictly  governed  by  a  universal  architecture  called  the  IEEE  754  floating  point  standard.  The  rulebook  for  decimal  numbers.  Exactly.  It's  the  global  standard.  The  crucial  underlying  mechanic  to  remember  is  that  computers  only  have  a  finite  number  of  bits  to  store  a  number,  usually  32  bits  or  64  bits.  Which  sounds  like  a  lot,  but  it  isn't.  Right."
             },
             {
                 "type": "music",
@@ -34461,10 +34578,10 @@
             },
             {
                 "type": "audio",
-                "start": 1209.67,
-                "end": 1382.12,
-                "duration": 172.45,
-                "text": "When we talk about computers doing complex math, they don't just guess. They are strictly governed by a universal architecture called the IEEE 754 floating point standard. The rulebook for decimal numbers. Exactly. It's the global standard. The crucial underlying mechanic to remember is that computers only have a finite number of bits to store a number, usually 32 bits or 64 bits. Which sounds like a lot, but it isn't. Right. Because of this strict physical limitation, they literally, physically cannot store a value of absolute infinity. If you think about it, there aren't enough atoms in the observable universe to build a hard drive capable of storing a truly infinite sequence of numbers. Not even close. Therefore, when you write a piece of code or use a calculator app and you tell the classical computer to divide a non -zero number by zero, the processor hits a hard, physical, and structural wall. And it's a wall. It physically cannot scale the number boundlessly within its 64 -bit register. The core of the processor, known as the Arithmetic Logic Unit, or the ALU, is the part that actually crunches the numbers using logic gates. The ALU. Got it. When it receives the command to divide by zero, the ALU recognizes immediately that it is being asked to do the mathematically impossible within its finite constraints. So what does it do? To prevent the entire operating system from violently crashing, the ALU physically triggers a different circuit, known as an exception flag. It essentially hits an emergency panic button. Let me make sure I have this straight. When I am coding in Python or JavaScript and I accidentally divide by zero, the screen usually spits out NAN, which stands for not a number. Yes. Or sometimes it actually prints the word infinity. Are you saying that isn't the computer actually doing the complex math of infinity? Not at all. It is entirely a facade. A facade. The NAN, or infinity, output you see on a monitor isn't real mathematics. It is a sterile, pre -programmed bit pattern. It is an artificial, hard -coded patch placed over a catastrophic logical rupture. So it's just a band -aid. Exactly. The computer isn't calculating the boundless horizon of infinity. It is just slapping a digital warning label on the screen because its one -dimensional finite logic grid has completely failed to process the mathematical reality. That is wild. It is a carefully engineered illusion of infinity designed by human programmers solely to keep the machine running when the math breaks down. Just to prevent a total crash. Right. Now, you might think, why don't we just invent better math to solve this? Yeah, why not? Well, theoretical mathematicians have tried exactly that. They have tried to force a real algebraic solution to this computational null point. But, as we will see, the mathematical cure is infinitely worse than the disease. Oh, boy."
+                "start": 1234.42,
+                "end": 1366.38,
+                "duration": 131.96,
+                "text": "Because  of  this  strict  physical  limitation,  they  literally,  physically  cannot  store  a  value  of  absolute  infinity.  If  you  think  about  it,  there  aren't  enough  atoms  in  the  observable  universe  to  build  a  hard  drive  capable  of  storing  a  truly  infinite  sequence  of  numbers.  Not  even  close.  Therefore,  when  you  write  a  piece  of  code  or  use  a  calculator  app  and  you  tell  the  classical  computer  to  divide  a  non -zero  number  by  zero,  the  processor  hits  a  hard,  physical,  and  structural  wall.  And  it's  a  wall.  It  physically  cannot  scale  the  number  boundlessly  within  its  64 -bit  register.  The  core  of  the  processor,  known  as  the  Arithmetic  Logic  Unit,  or  the  ALU,  is  the  part  that  actually  crunches  the  numbers  using  logic  gates.  The  ALU.  Got  it.  When  it  receives  the  command  to  divide  by  zero,  the  ALU  recognizes  immediately  that  it  is  being  asked  to  do  the  mathematically  impossible  within  its  finite  constraints.  So  what  does  it  do?  To  prevent  the  entire  operating  system  from  violently  crashing,  the  ALU  physically  triggers  a  different  circuit,  known  as  an  exception  flag.  It  essentially  hits  an  emergency  panic  button.  Let  me  make  sure  I  have  this  straight.  When  I  am  coding  in  Python  or  JavaScript  and  I  accidentally  divide  by  zero,  the  screen  usually  spits  out  NAN,  which  stands  for  not  a  number.  Yes.  Or  sometimes  it  actually  prints  the  word  infinity.  Are  you  saying  that  isn't  the  computer  actually  doing  the  complex  math  of  infinity?  Not  at  all.  It  is  entirely  a  facade.  A  facade.  The  NAN,  or  infinity,  output  you  see  on  a  monitor  isn't  real  mathematics.  It  is  a  sterile,  pre -programmed  bit  pattern.  It  is  an  artificial,  hard -coded  patch  placed  over  a  catastrophic  logical  rupture.  So  it's  just  a  band -aid.  Exactly.  The  computer  isn't  calculating  the  boundless  horizon  of  infinity.  It  is  just  slapping  a  digital  warning  label  on  the  screen  because  its  one -dimensional  finite  logic  grid  has  completely  failed  to  process  the  mathematical  reality.  That  is  wild.  It  is  a  carefully  engineered  illusion  of  infinity  designed  by  human  programmers  solely  to  keep  the  machine  running  when  the  math  breaks  down.  Just  to  prevent  a  total  crash.  Right.  Now,  you  might  think,  why  don't  we  just  invent  better  math  to  solve  this?"
             },
             {
                 "type": "music",
@@ -34478,8 +34595,5159 @@
                 "music_file": "music/deepDive-conclusion.mp3"
             }
         ],
-        "locked": false,
-        "visual_source": "mosaic"
+        "locked": true,
+        "visual_source": "mosaic",
+        "mosaic_run_id": "6a8101df-2323-49f8-be0f-64b52d0aaf64",
+        "_caption_words": [
+            {
+                "word": "When",
+                "start": 0.0,
+                "end": 0.44
+            },
+            {
+                "word": "we",
+                "start": 0.44,
+                "end": 0.56
+            },
+            {
+                "word": "talk",
+                "start": 0.56,
+                "end": 0.74
+            },
+            {
+                "word": "about",
+                "start": 0.74,
+                "end": 0.92
+            },
+            {
+                "word": "computers",
+                "start": 0.92,
+                "end": 1.32
+            },
+            {
+                "word": "doing",
+                "start": 1.32,
+                "end": 1.58
+            },
+            {
+                "word": "complex",
+                "start": 1.58,
+                "end": 1.98
+            },
+            {
+                "word": "math,",
+                "start": 1.98,
+                "end": 2.22
+            },
+            {
+                "word": "they",
+                "start": 2.24,
+                "end": 2.4
+            },
+            {
+                "word": "don't",
+                "start": 2.4,
+                "end": 2.52
+            },
+            {
+                "word": "just",
+                "start": 2.52,
+                "end": 2.72
+            },
+            {
+                "word": "guess.",
+                "start": 2.72,
+                "end": 3.28
+            },
+            {
+                "word": "They",
+                "start": 3.54,
+                "end": 3.94
+            },
+            {
+                "word": "are",
+                "start": 3.94,
+                "end": 4.2
+            },
+            {
+                "word": "strictly",
+                "start": 4.2,
+                "end": 4.58
+            },
+            {
+                "word": "governed",
+                "start": 4.58,
+                "end": 4.96
+            },
+            {
+                "word": "by",
+                "start": 4.96,
+                "end": 5.22
+            },
+            {
+                "word": "a",
+                "start": 5.22,
+                "end": 5.36
+            },
+            {
+                "word": "universal",
+                "start": 5.36,
+                "end": 5.8
+            },
+            {
+                "word": "architecture",
+                "start": 5.8,
+                "end": 6.28
+            },
+            {
+                "word": "called",
+                "start": 6.28,
+                "end": 6.6
+            },
+            {
+                "word": "the",
+                "start": 6.6,
+                "end": 6.78
+            },
+            {
+                "word": "IEEE",
+                "start": 6.78,
+                "end": 7.94
+            },
+            {
+                "word": "754",
+                "start": 7.94,
+                "end": 8.82
+            },
+            {
+                "word": "floating",
+                "start": 8.82,
+                "end": 9.18
+            },
+            {
+                "word": "point",
+                "start": 9.18,
+                "end": 9.4
+            },
+            {
+                "word": "standard.",
+                "start": 9.4,
+                "end": 9.76
+            },
+            {
+                "word": "The",
+                "start": 10.12,
+                "end": 10.52
+            },
+            {
+                "word": "rulebook",
+                "start": 10.52,
+                "end": 10.9
+            },
+            {
+                "word": "for",
+                "start": 10.9,
+                "end": 11.1
+            },
+            {
+                "word": "decimal",
+                "start": 11.1,
+                "end": 11.42
+            },
+            {
+                "word": "numbers.",
+                "start": 11.42,
+                "end": 11.82
+            },
+            {
+                "word": "Exactly.",
+                "start": 12.02,
+                "end": 12.54
+            },
+            {
+                "word": "It's",
+                "start": 12.56,
+                "end": 12.84
+            },
+            {
+                "word": "the",
+                "start": 12.84,
+                "end": 12.92
+            },
+            {
+                "word": "global",
+                "start": 12.92,
+                "end": 13.16
+            },
+            {
+                "word": "standard.",
+                "start": 13.16,
+                "end": 13.48
+            },
+            {
+                "word": "The",
+                "start": 13.48,
+                "end": 14.46
+            },
+            {
+                "word": "crucial",
+                "start": 14.46,
+                "end": 14.82
+            },
+            {
+                "word": "underlying",
+                "start": 14.82,
+                "end": 15.4
+            },
+            {
+                "word": "mechanic",
+                "start": 15.4,
+                "end": 15.94
+            },
+            {
+                "word": "to",
+                "start": 15.94,
+                "end": 16.14
+            },
+            {
+                "word": "remember",
+                "start": 16.14,
+                "end": 16.42
+            },
+            {
+                "word": "is",
+                "start": 16.42,
+                "end": 16.62
+            },
+            {
+                "word": "that",
+                "start": 16.62,
+                "end": 16.74
+            },
+            {
+                "word": "computers",
+                "start": 16.74,
+                "end": 17.16
+            },
+            {
+                "word": "only",
+                "start": 17.16,
+                "end": 17.54
+            },
+            {
+                "word": "have",
+                "start": 17.54,
+                "end": 17.74
+            },
+            {
+                "word": "a",
+                "start": 17.74,
+                "end": 17.86
+            },
+            {
+                "word": "finite",
+                "start": 17.86,
+                "end": 18.16
+            },
+            {
+                "word": "number",
+                "start": 18.16,
+                "end": 18.52
+            },
+            {
+                "word": "of",
+                "start": 18.52,
+                "end": 18.72
+            },
+            {
+                "word": "bits",
+                "start": 18.72,
+                "end": 19.22
+            },
+            {
+                "word": "to",
+                "start": 19.22,
+                "end": 19.64
+            },
+            {
+                "word": "store",
+                "start": 19.64,
+                "end": 19.86
+            },
+            {
+                "word": "a",
+                "start": 19.86,
+                "end": 19.96
+            },
+            {
+                "word": "number,",
+                "start": 19.96,
+                "end": 20.16
+            },
+            {
+                "word": "usually",
+                "start": 20.3,
+                "end": 20.54
+            },
+            {
+                "word": "32",
+                "start": 20.54,
+                "end": 21.08
+            },
+            {
+                "word": "bits",
+                "start": 21.08,
+                "end": 21.32
+            },
+            {
+                "word": "or",
+                "start": 21.32,
+                "end": 21.44
+            },
+            {
+                "word": "64",
+                "start": 21.44,
+                "end": 21.78
+            },
+            {
+                "word": "bits.",
+                "start": 21.78,
+                "end": 22.14
+            },
+            {
+                "word": "Which",
+                "start": 22.28,
+                "end": 22.5
+            },
+            {
+                "word": "sounds",
+                "start": 22.5,
+                "end": 22.76
+            },
+            {
+                "word": "like",
+                "start": 22.76,
+                "end": 22.94
+            },
+            {
+                "word": "a",
+                "start": 22.94,
+                "end": 23.04
+            },
+            {
+                "word": "lot,",
+                "start": 23.04,
+                "end": 23.14
+            },
+            {
+                "word": "but",
+                "start": 23.2,
+                "end": 23.28
+            },
+            {
+                "word": "it",
+                "start": 23.28,
+                "end": 23.42
+            },
+            {
+                "word": "isn't.",
+                "start": 23.42,
+                "end": 23.74
+            },
+            {
+                "word": "Right.",
+                "start": 24.08,
+                "end": 24.26
+            },
+            {
+                "word": "Because",
+                "start": 28.96,
+                "end": 29.4
+            },
+            {
+                "word": "of",
+                "start": 29.4,
+                "end": 29.52
+            },
+            {
+                "word": "this",
+                "start": 29.52,
+                "end": 29.66
+            },
+            {
+                "word": "strict",
+                "start": 29.66,
+                "end": 29.98
+            },
+            {
+                "word": "physical",
+                "start": 29.98,
+                "end": 30.5
+            },
+            {
+                "word": "limitation,",
+                "start": 30.5,
+                "end": 30.9
+            },
+            {
+                "word": "they",
+                "start": 30.94,
+                "end": 31.22
+            },
+            {
+                "word": "literally,",
+                "start": 31.22,
+                "end": 31.82
+            },
+            {
+                "word": "physically",
+                "start": 32.2,
+                "end": 32.48
+            },
+            {
+                "word": "cannot",
+                "start": 32.48,
+                "end": 33.0
+            },
+            {
+                "word": "store",
+                "start": 33.0,
+                "end": 33.38
+            },
+            {
+                "word": "a",
+                "start": 33.38,
+                "end": 33.54
+            },
+            {
+                "word": "value",
+                "start": 33.54,
+                "end": 33.82
+            },
+            {
+                "word": "of",
+                "start": 33.82,
+                "end": 34.0
+            },
+            {
+                "word": "absolute",
+                "start": 34.0,
+                "end": 34.36
+            },
+            {
+                "word": "infinity.",
+                "start": 34.36,
+                "end": 34.76
+            },
+            {
+                "word": "If",
+                "start": 34.76,
+                "end": 35.58
+            },
+            {
+                "word": "you",
+                "start": 35.58,
+                "end": 35.66
+            },
+            {
+                "word": "think",
+                "start": 35.66,
+                "end": 35.8
+            },
+            {
+                "word": "about",
+                "start": 35.8,
+                "end": 36.0
+            },
+            {
+                "word": "it,",
+                "start": 36.0,
+                "end": 36.2
+            },
+            {
+                "word": "there",
+                "start": 36.36,
+                "end": 36.64
+            },
+            {
+                "word": "aren't",
+                "start": 36.64,
+                "end": 36.86
+            },
+            {
+                "word": "enough",
+                "start": 36.86,
+                "end": 37.08
+            },
+            {
+                "word": "atoms",
+                "start": 37.08,
+                "end": 37.4
+            },
+            {
+                "word": "in",
+                "start": 37.4,
+                "end": 37.6
+            },
+            {
+                "word": "the",
+                "start": 37.6,
+                "end": 37.7
+            },
+            {
+                "word": "observable",
+                "start": 37.7,
+                "end": 38.16
+            },
+            {
+                "word": "universe",
+                "start": 38.16,
+                "end": 38.52
+            },
+            {
+                "word": "to",
+                "start": 38.52,
+                "end": 38.9
+            },
+            {
+                "word": "build",
+                "start": 38.9,
+                "end": 39.08
+            },
+            {
+                "word": "a",
+                "start": 39.08,
+                "end": 39.18
+            },
+            {
+                "word": "hard",
+                "start": 39.18,
+                "end": 39.38
+            },
+            {
+                "word": "drive",
+                "start": 39.38,
+                "end": 39.64
+            },
+            {
+                "word": "capable",
+                "start": 39.64,
+                "end": 39.96
+            },
+            {
+                "word": "of",
+                "start": 39.96,
+                "end": 40.18
+            },
+            {
+                "word": "storing",
+                "start": 40.18,
+                "end": 40.44
+            },
+            {
+                "word": "a",
+                "start": 40.44,
+                "end": 40.68
+            },
+            {
+                "word": "truly",
+                "start": 40.68,
+                "end": 41.18
+            },
+            {
+                "word": "infinite",
+                "start": 41.18,
+                "end": 41.7
+            },
+            {
+                "word": "sequence",
+                "start": 41.7,
+                "end": 42.1
+            },
+            {
+                "word": "of",
+                "start": 42.1,
+                "end": 42.32
+            },
+            {
+                "word": "numbers.",
+                "start": 42.32,
+                "end": 42.66
+            },
+            {
+                "word": "Not",
+                "start": 42.94,
+                "end": 43.32
+            },
+            {
+                "word": "even",
+                "start": 43.32,
+                "end": 43.48
+            },
+            {
+                "word": "close.",
+                "start": 43.48,
+                "end": 43.78
+            },
+            {
+                "word": "Therefore,",
+                "start": 44.2,
+                "end": 44.44
+            },
+            {
+                "word": "when",
+                "start": 44.78,
+                "end": 45.06
+            },
+            {
+                "word": "you",
+                "start": 45.06,
+                "end": 45.14
+            },
+            {
+                "word": "write",
+                "start": 45.14,
+                "end": 45.3
+            },
+            {
+                "word": "a",
+                "start": 45.3,
+                "end": 45.42
+            },
+            {
+                "word": "piece",
+                "start": 45.42,
+                "end": 45.6
+            },
+            {
+                "word": "of",
+                "start": 45.6,
+                "end": 45.74
+            },
+            {
+                "word": "code",
+                "start": 45.74,
+                "end": 46.24
+            },
+            {
+                "word": "or",
+                "start": 46.24,
+                "end": 46.94
+            },
+            {
+                "word": "use",
+                "start": 46.94,
+                "end": 47.26
+            },
+            {
+                "word": "a",
+                "start": 47.26,
+                "end": 47.42
+            },
+            {
+                "word": "calculator",
+                "start": 47.42,
+                "end": 47.84
+            },
+            {
+                "word": "app",
+                "start": 47.84,
+                "end": 48.24
+            },
+            {
+                "word": "and",
+                "start": 48.24,
+                "end": 48.38
+            },
+            {
+                "word": "you",
+                "start": 48.38,
+                "end": 48.84
+            },
+            {
+                "word": "tell",
+                "start": 48.84,
+                "end": 49.02
+            },
+            {
+                "word": "the",
+                "start": 49.02,
+                "end": 49.18
+            },
+            {
+                "word": "classical",
+                "start": 49.18,
+                "end": 49.5
+            },
+            {
+                "word": "computer",
+                "start": 49.5,
+                "end": 49.84
+            },
+            {
+                "word": "to",
+                "start": 49.84,
+                "end": 50.02
+            },
+            {
+                "word": "divide",
+                "start": 50.02,
+                "end": 50.44
+            },
+            {
+                "word": "a",
+                "start": 50.44,
+                "end": 50.7
+            },
+            {
+                "word": "non",
+                "start": 50.7,
+                "end": 50.98
+            },
+            {
+                "word": "-zero",
+                "start": 50.98,
+                "end": 51.22
+            },
+            {
+                "word": "number",
+                "start": 51.22,
+                "end": 51.56
+            },
+            {
+                "word": "by",
+                "start": 51.56,
+                "end": 51.8
+            },
+            {
+                "word": "zero,",
+                "start": 51.8,
+                "end": 52.14
+            },
+            {
+                "word": "the",
+                "start": 52.14,
+                "end": 52.96
+            },
+            {
+                "word": "processor",
+                "start": 52.96,
+                "end": 53.38
+            },
+            {
+                "word": "hits",
+                "start": 53.38,
+                "end": 53.66
+            },
+            {
+                "word": "a",
+                "start": 53.66,
+                "end": 53.8
+            },
+            {
+                "word": "hard,",
+                "start": 53.8,
+                "end": 54.26
+            },
+            {
+                "word": "physical,",
+                "start": 54.42,
+                "end": 55.06
+            },
+            {
+                "word": "and",
+                "start": 55.08,
+                "end": 55.32
+            },
+            {
+                "word": "structural",
+                "start": 55.32,
+                "end": 55.76
+            },
+            {
+                "word": "wall.",
+                "start": 55.76,
+                "end": 56.38
+            },
+            {
+                "word": "And",
+                "start": 56.52,
+                "end": 56.7
+            },
+            {
+                "word": "it's",
+                "start": 56.7,
+                "end": 56.86
+            },
+            {
+                "word": "a",
+                "start": 56.86,
+                "end": 56.96
+            },
+            {
+                "word": "wall.",
+                "start": 56.96,
+                "end": 57.12
+            },
+            {
+                "word": "It",
+                "start": 57.28,
+                "end": 57.44
+            },
+            {
+                "word": "physically",
+                "start": 57.44,
+                "end": 57.8
+            },
+            {
+                "word": "cannot",
+                "start": 57.8,
+                "end": 58.12
+            },
+            {
+                "word": "scale",
+                "start": 58.12,
+                "end": 58.6
+            },
+            {
+                "word": "the",
+                "start": 58.6,
+                "end": 58.82
+            },
+            {
+                "word": "number",
+                "start": 58.82,
+                "end": 59.16
+            },
+            {
+                "word": "boundlessly",
+                "start": 59.16,
+                "end": 60.22
+            },
+            {
+                "word": "within",
+                "start": 60.22,
+                "end": 60.88
+            },
+            {
+                "word": "its",
+                "start": 60.88,
+                "end": 61.12
+            },
+            {
+                "word": "64",
+                "start": 61.12,
+                "end": 61.6
+            },
+            {
+                "word": "-bit",
+                "start": 61.6,
+                "end": 61.84
+            },
+            {
+                "word": "register.",
+                "start": 61.84,
+                "end": 62.28
+            },
+            {
+                "word": "The",
+                "start": 62.84,
+                "end": 63.32
+            },
+            {
+                "word": "core",
+                "start": 63.32,
+                "end": 63.5
+            },
+            {
+                "word": "of",
+                "start": 63.5,
+                "end": 63.62
+            },
+            {
+                "word": "the",
+                "start": 63.62,
+                "end": 63.7
+            },
+            {
+                "word": "processor,",
+                "start": 63.7,
+                "end": 64.16
+            },
+            {
+                "word": "known",
+                "start": 64.32,
+                "end": 64.38
+            },
+            {
+                "word": "as",
+                "start": 64.38,
+                "end": 64.54
+            },
+            {
+                "word": "the",
+                "start": 64.54,
+                "end": 64.66
+            },
+            {
+                "word": "Arithmetic",
+                "start": 64.66,
+                "end": 65.1
+            },
+            {
+                "word": "Logic",
+                "start": 65.1,
+                "end": 65.5
+            },
+            {
+                "word": "Unit,",
+                "start": 65.5,
+                "end": 65.86
+            },
+            {
+                "word": "or",
+                "start": 65.98,
+                "end": 66.16
+            },
+            {
+                "word": "the",
+                "start": 66.16,
+                "end": 66.36
+            },
+            {
+                "word": "ALU,",
+                "start": 66.36,
+                "end": 67.04
+            },
+            {
+                "word": "is",
+                "start": 67.22,
+                "end": 67.7
+            },
+            {
+                "word": "the",
+                "start": 67.7,
+                "end": 67.84
+            },
+            {
+                "word": "part",
+                "start": 67.84,
+                "end": 68.02
+            },
+            {
+                "word": "that",
+                "start": 68.02,
+                "end": 68.16
+            },
+            {
+                "word": "actually",
+                "start": 68.16,
+                "end": 68.48
+            },
+            {
+                "word": "crunches",
+                "start": 68.48,
+                "end": 69.02
+            },
+            {
+                "word": "the",
+                "start": 69.02,
+                "end": 69.16
+            },
+            {
+                "word": "numbers",
+                "start": 69.16,
+                "end": 69.46
+            },
+            {
+                "word": "using",
+                "start": 69.46,
+                "end": 69.78
+            },
+            {
+                "word": "logic",
+                "start": 69.78,
+                "end": 70.16
+            },
+            {
+                "word": "gates.",
+                "start": 70.16,
+                "end": 70.46
+            },
+            {
+                "word": "The",
+                "start": 70.64,
+                "end": 70.9
+            },
+            {
+                "word": "ALU.",
+                "start": 70.9,
+                "end": 71.44
+            },
+            {
+                "word": "Got",
+                "start": 71.56,
+                "end": 71.68
+            },
+            {
+                "word": "it.",
+                "start": 71.68,
+                "end": 71.8
+            },
+            {
+                "word": "When",
+                "start": 71.92,
+                "end": 72.2
+            },
+            {
+                "word": "it",
+                "start": 72.2,
+                "end": 72.28
+            },
+            {
+                "word": "receives",
+                "start": 72.28,
+                "end": 72.52
+            },
+            {
+                "word": "the",
+                "start": 72.52,
+                "end": 72.66
+            },
+            {
+                "word": "command",
+                "start": 72.66,
+                "end": 72.9
+            },
+            {
+                "word": "to",
+                "start": 72.9,
+                "end": 73.06
+            },
+            {
+                "word": "divide",
+                "start": 73.06,
+                "end": 73.3
+            },
+            {
+                "word": "by",
+                "start": 73.3,
+                "end": 73.48
+            },
+            {
+                "word": "zero,",
+                "start": 73.48,
+                "end": 73.8
+            },
+            {
+                "word": "the",
+                "start": 74.22,
+                "end": 74.36
+            },
+            {
+                "word": "ALU",
+                "start": 74.36,
+                "end": 74.82
+            },
+            {
+                "word": "recognizes",
+                "start": 74.82,
+                "end": 75.34
+            },
+            {
+                "word": "immediately",
+                "start": 75.34,
+                "end": 76.1
+            },
+            {
+                "word": "that",
+                "start": 76.1,
+                "end": 77.02
+            },
+            {
+                "word": "it",
+                "start": 77.02,
+                "end": 77.16
+            },
+            {
+                "word": "is",
+                "start": 77.16,
+                "end": 77.3
+            },
+            {
+                "word": "being",
+                "start": 77.3,
+                "end": 77.48
+            },
+            {
+                "word": "asked",
+                "start": 77.48,
+                "end": 77.78
+            },
+            {
+                "word": "to",
+                "start": 77.78,
+                "end": 77.9
+            },
+            {
+                "word": "do",
+                "start": 77.9,
+                "end": 78.02
+            },
+            {
+                "word": "the",
+                "start": 78.02,
+                "end": 78.16
+            },
+            {
+                "word": "mathematically",
+                "start": 78.16,
+                "end": 78.58
+            },
+            {
+                "word": "impossible",
+                "start": 78.58,
+                "end": 79.24
+            },
+            {
+                "word": "within",
+                "start": 79.24,
+                "end": 79.86
+            },
+            {
+                "word": "its",
+                "start": 79.86,
+                "end": 80.12
+            },
+            {
+                "word": "finite",
+                "start": 80.12,
+                "end": 80.44
+            },
+            {
+                "word": "constraints.",
+                "start": 80.44,
+                "end": 80.96
+            },
+            {
+                "word": "So",
+                "start": 80.96,
+                "end": 81.56
+            },
+            {
+                "word": "what",
+                "start": 81.56,
+                "end": 81.72
+            },
+            {
+                "word": "does",
+                "start": 81.72,
+                "end": 81.84
+            },
+            {
+                "word": "it",
+                "start": 81.84,
+                "end": 81.92
+            },
+            {
+                "word": "do?",
+                "start": 81.92,
+                "end": 82.12
+            },
+            {
+                "word": "To",
+                "start": 82.34,
+                "end": 82.8
+            },
+            {
+                "word": "prevent",
+                "start": 82.8,
+                "end": 83.04
+            },
+            {
+                "word": "the",
+                "start": 83.04,
+                "end": 83.18
+            },
+            {
+                "word": "entire",
+                "start": 83.18,
+                "end": 83.48
+            },
+            {
+                "word": "operating",
+                "start": 83.48,
+                "end": 83.96
+            },
+            {
+                "word": "system",
+                "start": 83.96,
+                "end": 84.38
+            },
+            {
+                "word": "from",
+                "start": 84.38,
+                "end": 84.64
+            },
+            {
+                "word": "violently",
+                "start": 84.64,
+                "end": 85.14
+            },
+            {
+                "word": "crashing,",
+                "start": 85.14,
+                "end": 85.62
+            },
+            {
+                "word": "the",
+                "start": 86.3,
+                "end": 86.42
+            },
+            {
+                "word": "ALU",
+                "start": 86.42,
+                "end": 86.82
+            },
+            {
+                "word": "physically",
+                "start": 86.82,
+                "end": 87.2
+            },
+            {
+                "word": "triggers",
+                "start": 87.2,
+                "end": 87.62
+            },
+            {
+                "word": "a",
+                "start": 87.62,
+                "end": 87.8
+            },
+            {
+                "word": "different",
+                "start": 87.8,
+                "end": 88.08
+            },
+            {
+                "word": "circuit,",
+                "start": 88.08,
+                "end": 88.56
+            },
+            {
+                "word": "known",
+                "start": 88.72,
+                "end": 89.24
+            },
+            {
+                "word": "as",
+                "start": 89.24,
+                "end": 89.4
+            },
+            {
+                "word": "an",
+                "start": 89.4,
+                "end": 89.52
+            },
+            {
+                "word": "exception",
+                "start": 89.52,
+                "end": 89.9
+            },
+            {
+                "word": "flag.",
+                "start": 89.9,
+                "end": 90.34
+            },
+            {
+                "word": "It",
+                "start": 90.54,
+                "end": 91.04
+            },
+            {
+                "word": "essentially",
+                "start": 91.04,
+                "end": 91.38
+            },
+            {
+                "word": "hits",
+                "start": 91.38,
+                "end": 91.66
+            },
+            {
+                "word": "an",
+                "start": 91.66,
+                "end": 91.78
+            },
+            {
+                "word": "emergency",
+                "start": 91.78,
+                "end": 92.18
+            },
+            {
+                "word": "panic",
+                "start": 92.18,
+                "end": 92.52
+            },
+            {
+                "word": "button.",
+                "start": 92.52,
+                "end": 92.84
+            },
+            {
+                "word": "Let",
+                "start": 93.08,
+                "end": 93.5
+            },
+            {
+                "word": "me",
+                "start": 93.5,
+                "end": 93.6
+            },
+            {
+                "word": "make",
+                "start": 93.6,
+                "end": 93.8
+            },
+            {
+                "word": "sure",
+                "start": 93.8,
+                "end": 93.96
+            },
+            {
+                "word": "I",
+                "start": 93.96,
+                "end": 94.08
+            },
+            {
+                "word": "have",
+                "start": 94.08,
+                "end": 94.2
+            },
+            {
+                "word": "this",
+                "start": 94.2,
+                "end": 94.34
+            },
+            {
+                "word": "straight.",
+                "start": 94.34,
+                "end": 94.58
+            },
+            {
+                "word": "When",
+                "start": 94.6,
+                "end": 95.04
+            },
+            {
+                "word": "I",
+                "start": 95.04,
+                "end": 95.3
+            },
+            {
+                "word": "am",
+                "start": 95.3,
+                "end": 95.46
+            },
+            {
+                "word": "coding",
+                "start": 95.46,
+                "end": 95.8
+            },
+            {
+                "word": "in",
+                "start": 95.8,
+                "end": 96.0
+            },
+            {
+                "word": "Python",
+                "start": 96.0,
+                "end": 96.38
+            },
+            {
+                "word": "or",
+                "start": 96.38,
+                "end": 96.72
+            },
+            {
+                "word": "JavaScript",
+                "start": 96.72,
+                "end": 97.18
+            },
+            {
+                "word": "and",
+                "start": 97.18,
+                "end": 97.66
+            },
+            {
+                "word": "I",
+                "start": 97.66,
+                "end": 97.92
+            },
+            {
+                "word": "accidentally",
+                "start": 97.92,
+                "end": 98.42
+            },
+            {
+                "word": "divide",
+                "start": 98.42,
+                "end": 98.76
+            },
+            {
+                "word": "by",
+                "start": 98.76,
+                "end": 98.94
+            },
+            {
+                "word": "zero,",
+                "start": 98.94,
+                "end": 99.24
+            },
+            {
+                "word": "the",
+                "start": 99.48,
+                "end": 99.92
+            },
+            {
+                "word": "screen",
+                "start": 99.92,
+                "end": 100.26
+            },
+            {
+                "word": "usually",
+                "start": 100.26,
+                "end": 100.6
+            },
+            {
+                "word": "spits",
+                "start": 100.6,
+                "end": 101.0
+            },
+            {
+                "word": "out",
+                "start": 101.0,
+                "end": 101.22
+            },
+            {
+                "word": "NAN,",
+                "start": 101.22,
+                "end": 101.7
+            },
+            {
+                "word": "which",
+                "start": 101.92,
+                "end": 102.22
+            },
+            {
+                "word": "stands",
+                "start": 102.22,
+                "end": 102.4
+            },
+            {
+                "word": "for",
+                "start": 102.4,
+                "end": 102.56
+            },
+            {
+                "word": "not",
+                "start": 102.56,
+                "end": 102.82
+            },
+            {
+                "word": "a",
+                "start": 102.82,
+                "end": 102.92
+            },
+            {
+                "word": "number.",
+                "start": 102.92,
+                "end": 103.18
+            },
+            {
+                "word": "Yes.",
+                "start": 103.34,
+                "end": 103.54
+            },
+            {
+                "word": "Or",
+                "start": 103.82,
+                "end": 104.0
+            },
+            {
+                "word": "sometimes",
+                "start": 104.0,
+                "end": 104.3
+            },
+            {
+                "word": "it",
+                "start": 104.3,
+                "end": 104.48
+            },
+            {
+                "word": "actually",
+                "start": 104.48,
+                "end": 104.72
+            },
+            {
+                "word": "prints",
+                "start": 104.72,
+                "end": 104.98
+            },
+            {
+                "word": "the",
+                "start": 104.98,
+                "end": 105.22
+            },
+            {
+                "word": "word",
+                "start": 105.22,
+                "end": 105.5
+            },
+            {
+                "word": "infinity.",
+                "start": 105.5,
+                "end": 105.94
+            },
+            {
+                "word": "Are",
+                "start": 105.94,
+                "end": 107.06
+            },
+            {
+                "word": "you",
+                "start": 107.06,
+                "end": 107.18
+            },
+            {
+                "word": "saying",
+                "start": 107.18,
+                "end": 107.44
+            },
+            {
+                "word": "that",
+                "start": 107.44,
+                "end": 107.82
+            },
+            {
+                "word": "isn't",
+                "start": 107.82,
+                "end": 108.4
+            },
+            {
+                "word": "the",
+                "start": 108.4,
+                "end": 108.54
+            },
+            {
+                "word": "computer",
+                "start": 108.54,
+                "end": 108.9
+            },
+            {
+                "word": "actually",
+                "start": 108.9,
+                "end": 109.36
+            },
+            {
+                "word": "doing",
+                "start": 109.36,
+                "end": 109.72
+            },
+            {
+                "word": "the",
+                "start": 109.72,
+                "end": 109.96
+            },
+            {
+                "word": "complex",
+                "start": 109.96,
+                "end": 110.38
+            },
+            {
+                "word": "math",
+                "start": 110.38,
+                "end": 110.72
+            },
+            {
+                "word": "of",
+                "start": 110.72,
+                "end": 111.08
+            },
+            {
+                "word": "infinity?",
+                "start": 111.08,
+                "end": 111.52
+            },
+            {
+                "word": "Not",
+                "start": 111.82,
+                "end": 112.1
+            },
+            {
+                "word": "at",
+                "start": 112.1,
+                "end": 112.24
+            },
+            {
+                "word": "all.",
+                "start": 112.24,
+                "end": 112.36
+            },
+            {
+                "word": "It",
+                "start": 113.18,
+                "end": 113.78
+            },
+            {
+                "word": "is",
+                "start": 113.78,
+                "end": 113.92
+            },
+            {
+                "word": "entirely",
+                "start": 113.92,
+                "end": 114.42
+            },
+            {
+                "word": "a",
+                "start": 114.42,
+                "end": 114.72
+            },
+            {
+                "word": "facade.",
+                "start": 114.72,
+                "end": 115.12
+            },
+            {
+                "word": "A",
+                "start": 115.62,
+                "end": 115.78
+            },
+            {
+                "word": "facade.",
+                "start": 115.78,
+                "end": 116.24
+            },
+            {
+                "word": "The",
+                "start": 116.68,
+                "end": 117.06
+            },
+            {
+                "word": "NAN,",
+                "start": 117.06,
+                "end": 117.68
+            },
+            {
+                "word": "or",
+                "start": 117.98,
+                "end": 118.08
+            },
+            {
+                "word": "infinity,",
+                "start": 118.08,
+                "end": 118.58
+            },
+            {
+                "word": "output",
+                "start": 118.84,
+                "end": 119.08
+            },
+            {
+                "word": "you",
+                "start": 119.08,
+                "end": 119.36
+            },
+            {
+                "word": "see",
+                "start": 119.36,
+                "end": 119.6
+            },
+            {
+                "word": "on",
+                "start": 119.6,
+                "end": 119.76
+            },
+            {
+                "word": "a",
+                "start": 119.76,
+                "end": 119.84
+            },
+            {
+                "word": "monitor",
+                "start": 119.84,
+                "end": 120.16
+            },
+            {
+                "word": "isn't",
+                "start": 120.16,
+                "end": 120.7
+            },
+            {
+                "word": "real",
+                "start": 120.7,
+                "end": 120.88
+            },
+            {
+                "word": "mathematics.",
+                "start": 120.88,
+                "end": 121.34
+            },
+            {
+                "word": "It",
+                "start": 121.9,
+                "end": 122.36
+            },
+            {
+                "word": "is",
+                "start": 122.36,
+                "end": 122.48
+            },
+            {
+                "word": "a",
+                "start": 122.48,
+                "end": 122.6
+            },
+            {
+                "word": "sterile,",
+                "start": 122.6,
+                "end": 123.14
+            },
+            {
+                "word": "pre",
+                "start": 123.42,
+                "end": 123.58
+            },
+            {
+                "word": "-programmed",
+                "start": 123.58,
+                "end": 124.08
+            },
+            {
+                "word": "bit",
+                "start": 124.08,
+                "end": 124.36
+            },
+            {
+                "word": "pattern.",
+                "start": 124.36,
+                "end": 124.72
+            },
+            {
+                "word": "It",
+                "start": 124.94,
+                "end": 125.44
+            },
+            {
+                "word": "is",
+                "start": 125.44,
+                "end": 125.56
+            },
+            {
+                "word": "an",
+                "start": 125.56,
+                "end": 125.68
+            },
+            {
+                "word": "artificial,",
+                "start": 125.68,
+                "end": 126.18
+            },
+            {
+                "word": "hard",
+                "start": 126.48,
+                "end": 126.68
+            },
+            {
+                "word": "-coded",
+                "start": 126.68,
+                "end": 126.96
+            },
+            {
+                "word": "patch",
+                "start": 126.96,
+                "end": 127.48
+            },
+            {
+                "word": "placed",
+                "start": 127.48,
+                "end": 128.14
+            },
+            {
+                "word": "over",
+                "start": 128.14,
+                "end": 128.34
+            },
+            {
+                "word": "a",
+                "start": 128.34,
+                "end": 128.52
+            },
+            {
+                "word": "catastrophic",
+                "start": 128.52,
+                "end": 129.1
+            },
+            {
+                "word": "logical",
+                "start": 129.1,
+                "end": 129.7
+            },
+            {
+                "word": "rupture.",
+                "start": 129.7,
+                "end": 130.26
+            },
+            {
+                "word": "So",
+                "start": 130.44,
+                "end": 130.78
+            },
+            {
+                "word": "it's",
+                "start": 130.78,
+                "end": 130.9
+            },
+            {
+                "word": "just",
+                "start": 130.9,
+                "end": 131.02
+            },
+            {
+                "word": "a",
+                "start": 131.02,
+                "end": 131.16
+            },
+            {
+                "word": "band",
+                "start": 131.16,
+                "end": 131.44
+            },
+            {
+                "word": "-aid.",
+                "start": 131.44,
+                "end": 131.62
+            },
+            {
+                "word": "Exactly.",
+                "start": 131.62,
+                "end": 132.06
+            },
+            {
+                "word": "The",
+                "start": 132.64,
+                "end": 132.96
+            },
+            {
+                "word": "computer",
+                "start": 132.96,
+                "end": 133.28
+            },
+            {
+                "word": "isn't",
+                "start": 133.28,
+                "end": 133.58
+            },
+            {
+                "word": "calculating",
+                "start": 133.58,
+                "end": 134.0
+            },
+            {
+                "word": "the",
+                "start": 134.0,
+                "end": 134.22
+            },
+            {
+                "word": "boundless",
+                "start": 134.22,
+                "end": 134.58
+            },
+            {
+                "word": "horizon",
+                "start": 134.58,
+                "end": 135.08
+            },
+            {
+                "word": "of",
+                "start": 135.08,
+                "end": 135.28
+            },
+            {
+                "word": "infinity.",
+                "start": 135.28,
+                "end": 135.68
+            },
+            {
+                "word": "It",
+                "start": 136.02,
+                "end": 136.66
+            },
+            {
+                "word": "is",
+                "start": 136.66,
+                "end": 136.78
+            },
+            {
+                "word": "just",
+                "start": 136.78,
+                "end": 136.98
+            },
+            {
+                "word": "slapping",
+                "start": 136.98,
+                "end": 137.36
+            },
+            {
+                "word": "a",
+                "start": 137.36,
+                "end": 137.5
+            },
+            {
+                "word": "digital",
+                "start": 137.5,
+                "end": 137.74
+            },
+            {
+                "word": "warning",
+                "start": 137.74,
+                "end": 138.12
+            },
+            {
+                "word": "label",
+                "start": 138.12,
+                "end": 138.44
+            },
+            {
+                "word": "on",
+                "start": 138.44,
+                "end": 138.6
+            },
+            {
+                "word": "the",
+                "start": 138.6,
+                "end": 138.7
+            },
+            {
+                "word": "screen",
+                "start": 138.7,
+                "end": 139.02
+            },
+            {
+                "word": "because",
+                "start": 139.02,
+                "end": 139.58
+            },
+            {
+                "word": "its",
+                "start": 139.58,
+                "end": 139.78
+            },
+            {
+                "word": "one",
+                "start": 139.78,
+                "end": 140.04
+            },
+            {
+                "word": "-dimensional",
+                "start": 140.04,
+                "end": 140.46
+            },
+            {
+                "word": "finite",
+                "start": 140.46,
+                "end": 140.94
+            },
+            {
+                "word": "logic",
+                "start": 140.94,
+                "end": 141.4
+            },
+            {
+                "word": "grid",
+                "start": 141.4,
+                "end": 141.7
+            },
+            {
+                "word": "has",
+                "start": 141.7,
+                "end": 142.26
+            },
+            {
+                "word": "completely",
+                "start": 142.26,
+                "end": 142.58
+            },
+            {
+                "word": "failed",
+                "start": 142.58,
+                "end": 143.14
+            },
+            {
+                "word": "to",
+                "start": 143.14,
+                "end": 143.5
+            },
+            {
+                "word": "process",
+                "start": 143.5,
+                "end": 143.88
+            },
+            {
+                "word": "the",
+                "start": 143.88,
+                "end": 144.1
+            },
+            {
+                "word": "mathematical",
+                "start": 144.1,
+                "end": 144.48
+            },
+            {
+                "word": "reality.",
+                "start": 144.48,
+                "end": 145.08
+            },
+            {
+                "word": "That",
+                "start": 145.26,
+                "end": 145.48
+            },
+            {
+                "word": "is",
+                "start": 145.48,
+                "end": 145.72
+            },
+            {
+                "word": "wild.",
+                "start": 145.72,
+                "end": 146.1
+            },
+            {
+                "word": "It",
+                "start": 146.32,
+                "end": 146.6
+            },
+            {
+                "word": "is",
+                "start": 146.6,
+                "end": 146.7
+            },
+            {
+                "word": "a",
+                "start": 146.7,
+                "end": 146.84
+            },
+            {
+                "word": "carefully",
+                "start": 146.84,
+                "end": 147.28
+            },
+            {
+                "word": "engineered",
+                "start": 147.28,
+                "end": 147.78
+            },
+            {
+                "word": "illusion",
+                "start": 147.78,
+                "end": 148.4
+            },
+            {
+                "word": "of",
+                "start": 148.4,
+                "end": 148.92
+            },
+            {
+                "word": "infinity",
+                "start": 148.92,
+                "end": 149.32
+            },
+            {
+                "word": "designed",
+                "start": 149.32,
+                "end": 149.92
+            },
+            {
+                "word": "by",
+                "start": 149.92,
+                "end": 150.12
+            },
+            {
+                "word": "human",
+                "start": 150.12,
+                "end": 150.38
+            },
+            {
+                "word": "programmers",
+                "start": 150.38,
+                "end": 150.9
+            },
+            {
+                "word": "solely",
+                "start": 150.9,
+                "end": 151.56
+            },
+            {
+                "word": "to",
+                "start": 151.56,
+                "end": 151.74
+            },
+            {
+                "word": "keep",
+                "start": 151.74,
+                "end": 151.9
+            },
+            {
+                "word": "the",
+                "start": 151.9,
+                "end": 152.04
+            },
+            {
+                "word": "machine",
+                "start": 152.04,
+                "end": 152.32
+            },
+            {
+                "word": "running",
+                "start": 152.32,
+                "end": 152.7
+            },
+            {
+                "word": "when",
+                "start": 152.7,
+                "end": 153.24
+            },
+            {
+                "word": "the",
+                "start": 153.24,
+                "end": 153.34
+            },
+            {
+                "word": "math",
+                "start": 153.34,
+                "end": 153.52
+            },
+            {
+                "word": "breaks",
+                "start": 153.52,
+                "end": 153.78
+            },
+            {
+                "word": "down.",
+                "start": 153.78,
+                "end": 154.04
+            },
+            {
+                "word": "Just",
+                "start": 154.22,
+                "end": 154.56
+            },
+            {
+                "word": "to",
+                "start": 154.56,
+                "end": 154.68
+            },
+            {
+                "word": "prevent",
+                "start": 154.68,
+                "end": 154.88
+            },
+            {
+                "word": "a",
+                "start": 154.88,
+                "end": 155.04
+            },
+            {
+                "word": "total",
+                "start": 155.04,
+                "end": 155.22
+            },
+            {
+                "word": "crash.",
+                "start": 155.22,
+                "end": 155.62
+            },
+            {
+                "word": "Right.",
+                "start": 155.76,
+                "end": 155.9
+            },
+            {
+                "word": "Now,",
+                "start": 156.88,
+                "end": 157.44
+            },
+            {
+                "word": "you",
+                "start": 157.64,
+                "end": 157.68
+            },
+            {
+                "word": "might",
+                "start": 157.68,
+                "end": 157.86
+            },
+            {
+                "word": "think,",
+                "start": 157.86,
+                "end": 158.16
+            },
+            {
+                "word": "why",
+                "start": 158.34,
+                "end": 158.8
+            },
+            {
+                "word": "don't",
+                "start": 158.8,
+                "end": 158.9
+            },
+            {
+                "word": "we",
+                "start": 158.9,
+                "end": 159.0
+            },
+            {
+                "word": "just",
+                "start": 159.0,
+                "end": 159.18
+            },
+            {
+                "word": "invent",
+                "start": 159.18,
+                "end": 159.46
+            },
+            {
+                "word": "better",
+                "start": 159.46,
+                "end": 159.78
+            },
+            {
+                "word": "math",
+                "start": 159.78,
+                "end": 160.14
+            },
+            {
+                "word": "to",
+                "start": 160.14,
+                "end": 160.44
+            },
+            {
+                "word": "solve",
+                "start": 160.44,
+                "end": 160.7
+            },
+            {
+                "word": "this?",
+                "start": 160.7,
+                "end": 160.92
+            }
+        ],
+        "_caption_words_sig": "a5e6c73ce92fcc935e41c2141527dd49",
+        "caption_chunks": [
+            {
+                "start": 1.7,
+                "end": 3.28,
+                "text": "when we talk about computers doing",
+                "words": [
+                    {
+                        "word": "when",
+                        "start": 1.7,
+                        "end": 2.14
+                    },
+                    {
+                        "word": "we",
+                        "start": 2.14,
+                        "end": 2.26
+                    },
+                    {
+                        "word": "talk",
+                        "start": 2.26,
+                        "end": 2.44
+                    },
+                    {
+                        "word": "about",
+                        "start": 2.44,
+                        "end": 2.62
+                    },
+                    {
+                        "word": "computers",
+                        "start": 2.62,
+                        "end": 3.02
+                    },
+                    {
+                        "word": "doing",
+                        "start": 3.02,
+                        "end": 3.28
+                    }
+                ]
+            },
+            {
+                "start": 3.28,
+                "end": 4.42,
+                "text": "complex math, they don't just",
+                "words": [
+                    {
+                        "word": "complex",
+                        "start": 3.28,
+                        "end": 3.68
+                    },
+                    {
+                        "word": "math,",
+                        "start": 3.68,
+                        "end": 3.92
+                    },
+                    {
+                        "word": "they",
+                        "start": 3.94,
+                        "end": 4.1
+                    },
+                    {
+                        "word": "don't",
+                        "start": 4.1,
+                        "end": 4.22
+                    },
+                    {
+                        "word": "just",
+                        "start": 4.22,
+                        "end": 4.42
+                    }
+                ]
+            },
+            {
+                "start": 4.42,
+                "end": 6.66,
+                "text": "guess. they are strictly governed",
+                "words": [
+                    {
+                        "word": "guess.",
+                        "start": 4.42,
+                        "end": 4.98
+                    },
+                    {
+                        "word": "they",
+                        "start": 5.24,
+                        "end": 5.64
+                    },
+                    {
+                        "word": "are",
+                        "start": 5.64,
+                        "end": 5.9
+                    },
+                    {
+                        "word": "strictly",
+                        "start": 5.9,
+                        "end": 6.28
+                    },
+                    {
+                        "word": "governed",
+                        "start": 6.28,
+                        "end": 6.66
+                    }
+                ]
+            },
+            {
+                "start": 6.66,
+                "end": 8.3,
+                "text": "by a universal architecture called",
+                "words": [
+                    {
+                        "word": "by",
+                        "start": 6.66,
+                        "end": 6.92
+                    },
+                    {
+                        "word": "a",
+                        "start": 6.92,
+                        "end": 7.06
+                    },
+                    {
+                        "word": "universal",
+                        "start": 7.06,
+                        "end": 7.5
+                    },
+                    {
+                        "word": "architecture",
+                        "start": 7.5,
+                        "end": 7.98
+                    },
+                    {
+                        "word": "called",
+                        "start": 7.98,
+                        "end": 8.3
+                    }
+                ]
+            },
+            {
+                "start": 8.3,
+                "end": 11.1,
+                "text": "the ieee 754 floating point",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 8.3,
+                        "end": 8.48
+                    },
+                    {
+                        "word": "ieee",
+                        "start": 8.48,
+                        "end": 9.64
+                    },
+                    {
+                        "word": "754",
+                        "start": 9.64,
+                        "end": 10.52
+                    },
+                    {
+                        "word": "floating",
+                        "start": 10.52,
+                        "end": 10.88
+                    },
+                    {
+                        "word": "point",
+                        "start": 10.88,
+                        "end": 11.1
+                    }
+                ]
+            },
+            {
+                "start": 11.1,
+                "end": 13.12,
+                "text": "standard. the rulebook for decimal",
+                "words": [
+                    {
+                        "word": "standard.",
+                        "start": 11.1,
+                        "end": 11.46
+                    },
+                    {
+                        "word": "the",
+                        "start": 11.82,
+                        "end": 12.22
+                    },
+                    {
+                        "word": "rulebook",
+                        "start": 12.22,
+                        "end": 12.6
+                    },
+                    {
+                        "word": "for",
+                        "start": 12.6,
+                        "end": 12.8
+                    },
+                    {
+                        "word": "decimal",
+                        "start": 12.8,
+                        "end": 13.12
+                    }
+                ]
+            },
+            {
+                "start": 13.12,
+                "end": 14.86,
+                "text": "numbers. exactly. it's the global",
+                "words": [
+                    {
+                        "word": "numbers.",
+                        "start": 13.12,
+                        "end": 13.52
+                    },
+                    {
+                        "word": "exactly.",
+                        "start": 13.72,
+                        "end": 14.24
+                    },
+                    {
+                        "word": "it's",
+                        "start": 14.26,
+                        "end": 14.54
+                    },
+                    {
+                        "word": "the",
+                        "start": 14.54,
+                        "end": 14.62
+                    },
+                    {
+                        "word": "global",
+                        "start": 14.62,
+                        "end": 14.86
+                    }
+                ]
+            },
+            {
+                "start": 14.86,
+                "end": 17.1,
+                "text": "standard. the crucial underlying",
+                "words": [
+                    {
+                        "word": "standard.",
+                        "start": 14.86,
+                        "end": 15.18
+                    },
+                    {
+                        "word": "the",
+                        "start": 15.18,
+                        "end": 16.16
+                    },
+                    {
+                        "word": "crucial",
+                        "start": 16.16,
+                        "end": 16.52
+                    },
+                    {
+                        "word": "underlying",
+                        "start": 16.52,
+                        "end": 17.1
+                    }
+                ]
+            },
+            {
+                "start": 17.1,
+                "end": 18.44,
+                "text": "mechanic to remember is that",
+                "words": [
+                    {
+                        "word": "mechanic",
+                        "start": 17.1,
+                        "end": 17.64
+                    },
+                    {
+                        "word": "to",
+                        "start": 17.64,
+                        "end": 17.84
+                    },
+                    {
+                        "word": "remember",
+                        "start": 17.84,
+                        "end": 18.12
+                    },
+                    {
+                        "word": "is",
+                        "start": 18.12,
+                        "end": 18.32
+                    },
+                    {
+                        "word": "that",
+                        "start": 18.32,
+                        "end": 18.44
+                    }
+                ]
+            },
+            {
+                "start": 18.44,
+                "end": 19.86,
+                "text": "computers only have a finite",
+                "words": [
+                    {
+                        "word": "computers",
+                        "start": 18.44,
+                        "end": 18.86
+                    },
+                    {
+                        "word": "only",
+                        "start": 18.86,
+                        "end": 19.24
+                    },
+                    {
+                        "word": "have",
+                        "start": 19.24,
+                        "end": 19.44
+                    },
+                    {
+                        "word": "a",
+                        "start": 19.44,
+                        "end": 19.56
+                    },
+                    {
+                        "word": "finite",
+                        "start": 19.56,
+                        "end": 19.86
+                    }
+                ]
+            },
+            {
+                "start": 19.86,
+                "end": 21.66,
+                "text": "number of bits to store a",
+                "words": [
+                    {
+                        "word": "number",
+                        "start": 19.86,
+                        "end": 20.22
+                    },
+                    {
+                        "word": "of",
+                        "start": 20.22,
+                        "end": 20.42
+                    },
+                    {
+                        "word": "bits",
+                        "start": 20.42,
+                        "end": 20.92
+                    },
+                    {
+                        "word": "to",
+                        "start": 20.92,
+                        "end": 21.34
+                    },
+                    {
+                        "word": "store",
+                        "start": 21.34,
+                        "end": 21.56
+                    },
+                    {
+                        "word": "a",
+                        "start": 21.56,
+                        "end": 21.66
+                    }
+                ]
+            },
+            {
+                "start": 21.66,
+                "end": 23.48,
+                "text": "number, usually 32 bits or 64",
+                "words": [
+                    {
+                        "word": "number,",
+                        "start": 21.66,
+                        "end": 21.86
+                    },
+                    {
+                        "word": "usually",
+                        "start": 22.0,
+                        "end": 22.24
+                    },
+                    {
+                        "word": "32",
+                        "start": 22.24,
+                        "end": 22.78
+                    },
+                    {
+                        "word": "bits",
+                        "start": 22.78,
+                        "end": 23.02
+                    },
+                    {
+                        "word": "or",
+                        "start": 23.02,
+                        "end": 23.14
+                    },
+                    {
+                        "word": "64",
+                        "start": 23.14,
+                        "end": 23.48
+                    }
+                ]
+            },
+            {
+                "start": 23.48,
+                "end": 24.9,
+                "text": "bits. which sounds like a lot,",
+                "words": [
+                    {
+                        "word": "bits.",
+                        "start": 23.48,
+                        "end": 23.84
+                    },
+                    {
+                        "word": "which",
+                        "start": 23.98,
+                        "end": 24.2
+                    },
+                    {
+                        "word": "sounds",
+                        "start": 24.2,
+                        "end": 24.46
+                    },
+                    {
+                        "word": "like",
+                        "start": 24.46,
+                        "end": 24.64
+                    },
+                    {
+                        "word": "a",
+                        "start": 24.64,
+                        "end": 24.74
+                    },
+                    {
+                        "word": "lot,",
+                        "start": 24.74,
+                        "end": 24.84
+                    }
+                ]
+            },
+            {
+                "start": 24.9,
+                "end": 25.78,
+                "text": "but it isn't.",
+                "words": [
+                    {
+                        "word": "but",
+                        "start": 24.9,
+                        "end": 24.98
+                    },
+                    {
+                        "word": "it",
+                        "start": 24.98,
+                        "end": 25.12
+                    },
+                    {
+                        "word": "isn't.",
+                        "start": 25.12,
+                        "end": 25.44
+                    }
+                ]
+            },
+            {
+                "start": 25.78,
+                "end": 31.68,
+                "text": "right. because of this strict",
+                "words": [
+                    {
+                        "word": "right.",
+                        "start": 25.78,
+                        "end": 25.96
+                    },
+                    {
+                        "word": "because",
+                        "start": 30.66,
+                        "end": 31.1
+                    },
+                    {
+                        "word": "of",
+                        "start": 31.1,
+                        "end": 31.22
+                    },
+                    {
+                        "word": "this",
+                        "start": 31.22,
+                        "end": 31.36
+                    },
+                    {
+                        "word": "strict",
+                        "start": 31.36,
+                        "end": 31.68
+                    }
+                ]
+            },
+            {
+                "start": 31.68,
+                "end": 32.92,
+                "text": "physical limitation, they",
+                "words": [
+                    {
+                        "word": "physical",
+                        "start": 31.68,
+                        "end": 32.2
+                    },
+                    {
+                        "word": "limitation,",
+                        "start": 32.2,
+                        "end": 32.6
+                    },
+                    {
+                        "word": "they",
+                        "start": 32.64,
+                        "end": 32.92
+                    }
+                ]
+            },
+            {
+                "start": 32.92,
+                "end": 35.08,
+                "text": "literally, physically cannot store",
+                "words": [
+                    {
+                        "word": "literally,",
+                        "start": 32.92,
+                        "end": 33.52
+                    },
+                    {
+                        "word": "physically",
+                        "start": 33.9,
+                        "end": 34.18
+                    },
+                    {
+                        "word": "cannot",
+                        "start": 34.18,
+                        "end": 34.7
+                    },
+                    {
+                        "word": "store",
+                        "start": 34.7,
+                        "end": 35.08
+                    }
+                ]
+            },
+            {
+                "start": 35.08,
+                "end": 36.46,
+                "text": "a value of absolute infinity.",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 35.08,
+                        "end": 35.24
+                    },
+                    {
+                        "word": "value",
+                        "start": 35.24,
+                        "end": 35.52
+                    },
+                    {
+                        "word": "of",
+                        "start": 35.52,
+                        "end": 35.7
+                    },
+                    {
+                        "word": "absolute",
+                        "start": 35.7,
+                        "end": 36.06
+                    },
+                    {
+                        "word": "infinity.",
+                        "start": 36.06,
+                        "end": 36.46
+                    }
+                ]
+            },
+            {
+                "start": 36.46,
+                "end": 38.06,
+                "text": "if you think about it,",
+                "words": [
+                    {
+                        "word": "if",
+                        "start": 36.46,
+                        "end": 37.28
+                    },
+                    {
+                        "word": "you",
+                        "start": 37.28,
+                        "end": 37.36
+                    },
+                    {
+                        "word": "think",
+                        "start": 37.36,
+                        "end": 37.5
+                    },
+                    {
+                        "word": "about",
+                        "start": 37.5,
+                        "end": 37.7
+                    },
+                    {
+                        "word": "it,",
+                        "start": 37.7,
+                        "end": 37.9
+                    }
+                ]
+            },
+            {
+                "start": 38.06,
+                "end": 39.4,
+                "text": "there aren't enough atoms in the",
+                "words": [
+                    {
+                        "word": "there",
+                        "start": 38.06,
+                        "end": 38.34
+                    },
+                    {
+                        "word": "aren't",
+                        "start": 38.34,
+                        "end": 38.56
+                    },
+                    {
+                        "word": "enough",
+                        "start": 38.56,
+                        "end": 38.78
+                    },
+                    {
+                        "word": "atoms",
+                        "start": 38.78,
+                        "end": 39.1
+                    },
+                    {
+                        "word": "in",
+                        "start": 39.1,
+                        "end": 39.3
+                    },
+                    {
+                        "word": "the",
+                        "start": 39.3,
+                        "end": 39.4
+                    }
+                ]
+            },
+            {
+                "start": 39.4,
+                "end": 40.88,
+                "text": "observable universe to build a",
+                "words": [
+                    {
+                        "word": "observable",
+                        "start": 39.4,
+                        "end": 39.86
+                    },
+                    {
+                        "word": "universe",
+                        "start": 39.86,
+                        "end": 40.22
+                    },
+                    {
+                        "word": "to",
+                        "start": 40.22,
+                        "end": 40.6
+                    },
+                    {
+                        "word": "build",
+                        "start": 40.6,
+                        "end": 40.78
+                    },
+                    {
+                        "word": "a",
+                        "start": 40.78,
+                        "end": 40.88
+                    }
+                ]
+            },
+            {
+                "start": 40.88,
+                "end": 42.38,
+                "text": "hard drive capable of storing a",
+                "words": [
+                    {
+                        "word": "hard",
+                        "start": 40.88,
+                        "end": 41.08
+                    },
+                    {
+                        "word": "drive",
+                        "start": 41.08,
+                        "end": 41.34
+                    },
+                    {
+                        "word": "capable",
+                        "start": 41.34,
+                        "end": 41.66
+                    },
+                    {
+                        "word": "of",
+                        "start": 41.66,
+                        "end": 41.88
+                    },
+                    {
+                        "word": "storing",
+                        "start": 41.88,
+                        "end": 42.14
+                    },
+                    {
+                        "word": "a",
+                        "start": 42.14,
+                        "end": 42.38
+                    }
+                ]
+            },
+            {
+                "start": 42.38,
+                "end": 44.02,
+                "text": "truly infinite sequence of",
+                "words": [
+                    {
+                        "word": "truly",
+                        "start": 42.38,
+                        "end": 42.88
+                    },
+                    {
+                        "word": "infinite",
+                        "start": 42.88,
+                        "end": 43.4
+                    },
+                    {
+                        "word": "sequence",
+                        "start": 43.4,
+                        "end": 43.8
+                    },
+                    {
+                        "word": "of",
+                        "start": 43.8,
+                        "end": 44.02
+                    }
+                ]
+            },
+            {
+                "start": 44.02,
+                "end": 45.9,
+                "text": "numbers. not even close.",
+                "words": [
+                    {
+                        "word": "numbers.",
+                        "start": 44.02,
+                        "end": 44.36
+                    },
+                    {
+                        "word": "not",
+                        "start": 44.64,
+                        "end": 45.02
+                    },
+                    {
+                        "word": "even",
+                        "start": 45.02,
+                        "end": 45.18
+                    },
+                    {
+                        "word": "close.",
+                        "start": 45.18,
+                        "end": 45.48
+                    }
+                ]
+            },
+            {
+                "start": 45.9,
+                "end": 47.3,
+                "text": "therefore, when you write a piece",
+                "words": [
+                    {
+                        "word": "therefore,",
+                        "start": 45.9,
+                        "end": 46.14
+                    },
+                    {
+                        "word": "when",
+                        "start": 46.48,
+                        "end": 46.76
+                    },
+                    {
+                        "word": "you",
+                        "start": 46.76,
+                        "end": 46.84
+                    },
+                    {
+                        "word": "write",
+                        "start": 46.84,
+                        "end": 47.0
+                    },
+                    {
+                        "word": "a",
+                        "start": 47.0,
+                        "end": 47.12
+                    },
+                    {
+                        "word": "piece",
+                        "start": 47.12,
+                        "end": 47.3
+                    }
+                ]
+            },
+            {
+                "start": 47.3,
+                "end": 49.54,
+                "text": "of code or use a calculator",
+                "words": [
+                    {
+                        "word": "of",
+                        "start": 47.3,
+                        "end": 47.44
+                    },
+                    {
+                        "word": "code",
+                        "start": 47.44,
+                        "end": 47.94
+                    },
+                    {
+                        "word": "or",
+                        "start": 47.94,
+                        "end": 48.64
+                    },
+                    {
+                        "word": "use",
+                        "start": 48.64,
+                        "end": 48.96
+                    },
+                    {
+                        "word": "a",
+                        "start": 48.96,
+                        "end": 49.12
+                    },
+                    {
+                        "word": "calculator",
+                        "start": 49.12,
+                        "end": 49.54
+                    }
+                ]
+            },
+            {
+                "start": 49.54,
+                "end": 51.2,
+                "text": "app and you tell the classical",
+                "words": [
+                    {
+                        "word": "app",
+                        "start": 49.54,
+                        "end": 49.94
+                    },
+                    {
+                        "word": "and",
+                        "start": 49.94,
+                        "end": 50.08
+                    },
+                    {
+                        "word": "you",
+                        "start": 50.08,
+                        "end": 50.54
+                    },
+                    {
+                        "word": "tell",
+                        "start": 50.54,
+                        "end": 50.72
+                    },
+                    {
+                        "word": "the",
+                        "start": 50.72,
+                        "end": 50.88
+                    },
+                    {
+                        "word": "classical",
+                        "start": 50.88,
+                        "end": 51.2
+                    }
+                ]
+            },
+            {
+                "start": 51.2,
+                "end": 52.92,
+                "text": "computer to divide a non -zero",
+                "words": [
+                    {
+                        "word": "computer",
+                        "start": 51.2,
+                        "end": 51.54
+                    },
+                    {
+                        "word": "to",
+                        "start": 51.54,
+                        "end": 51.72
+                    },
+                    {
+                        "word": "divide",
+                        "start": 51.72,
+                        "end": 52.14
+                    },
+                    {
+                        "word": "a",
+                        "start": 52.14,
+                        "end": 52.4
+                    },
+                    {
+                        "word": "non",
+                        "start": 52.4,
+                        "end": 52.68
+                    },
+                    {
+                        "word": "-zero",
+                        "start": 52.68,
+                        "end": 52.92
+                    }
+                ]
+            },
+            {
+                "start": 52.92,
+                "end": 53.84,
+                "text": "number by zero,",
+                "words": [
+                    {
+                        "word": "number",
+                        "start": 52.92,
+                        "end": 53.26
+                    },
+                    {
+                        "word": "by",
+                        "start": 53.26,
+                        "end": 53.5
+                    },
+                    {
+                        "word": "zero,",
+                        "start": 53.5,
+                        "end": 53.84
+                    }
+                ]
+            },
+            {
+                "start": 53.84,
+                "end": 56.12,
+                "text": "the processor hits a hard,",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 53.84,
+                        "end": 54.66
+                    },
+                    {
+                        "word": "processor",
+                        "start": 54.66,
+                        "end": 55.08
+                    },
+                    {
+                        "word": "hits",
+                        "start": 55.08,
+                        "end": 55.36
+                    },
+                    {
+                        "word": "a",
+                        "start": 55.36,
+                        "end": 55.5
+                    },
+                    {
+                        "word": "hard,",
+                        "start": 55.5,
+                        "end": 55.96
+                    }
+                ]
+            },
+            {
+                "start": 56.12,
+                "end": 58.22,
+                "text": "physical, and structural wall.",
+                "words": [
+                    {
+                        "word": "physical,",
+                        "start": 56.12,
+                        "end": 56.76
+                    },
+                    {
+                        "word": "and",
+                        "start": 56.78,
+                        "end": 57.02
+                    },
+                    {
+                        "word": "structural",
+                        "start": 57.02,
+                        "end": 57.46
+                    },
+                    {
+                        "word": "wall.",
+                        "start": 57.46,
+                        "end": 58.08
+                    }
+                ]
+            },
+            {
+                "start": 58.22,
+                "end": 58.98,
+                "text": "and it's a wall.",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 58.22,
+                        "end": 58.4
+                    },
+                    {
+                        "word": "it's",
+                        "start": 58.4,
+                        "end": 58.56
+                    },
+                    {
+                        "word": "a",
+                        "start": 58.56,
+                        "end": 58.66
+                    },
+                    {
+                        "word": "wall.",
+                        "start": 58.66,
+                        "end": 58.82
+                    }
+                ]
+            },
+            {
+                "start": 58.98,
+                "end": 60.52,
+                "text": "it physically cannot scale the",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 58.98,
+                        "end": 59.14
+                    },
+                    {
+                        "word": "physically",
+                        "start": 59.14,
+                        "end": 59.5
+                    },
+                    {
+                        "word": "cannot",
+                        "start": 59.5,
+                        "end": 59.82
+                    },
+                    {
+                        "word": "scale",
+                        "start": 59.82,
+                        "end": 60.3
+                    },
+                    {
+                        "word": "the",
+                        "start": 60.3,
+                        "end": 60.52
+                    }
+                ]
+            },
+            {
+                "start": 60.52,
+                "end": 63.3,
+                "text": "number boundlessly within its 64",
+                "words": [
+                    {
+                        "word": "number",
+                        "start": 60.52,
+                        "end": 60.86
+                    },
+                    {
+                        "word": "boundlessly",
+                        "start": 60.86,
+                        "end": 61.92
+                    },
+                    {
+                        "word": "within",
+                        "start": 61.92,
+                        "end": 62.58
+                    },
+                    {
+                        "word": "its",
+                        "start": 62.58,
+                        "end": 62.82
+                    },
+                    {
+                        "word": "64",
+                        "start": 62.82,
+                        "end": 63.3
+                    }
+                ]
+            },
+            {
+                "start": 63.3,
+                "end": 65.4,
+                "text": "-bit register. the core of the",
+                "words": [
+                    {
+                        "word": "-bit",
+                        "start": 63.3,
+                        "end": 63.54
+                    },
+                    {
+                        "word": "register.",
+                        "start": 63.54,
+                        "end": 63.98
+                    },
+                    {
+                        "word": "the",
+                        "start": 64.54,
+                        "end": 65.02
+                    },
+                    {
+                        "word": "core",
+                        "start": 65.02,
+                        "end": 65.2
+                    },
+                    {
+                        "word": "of",
+                        "start": 65.2,
+                        "end": 65.32
+                    },
+                    {
+                        "word": "the",
+                        "start": 65.32,
+                        "end": 65.4
+                    }
+                ]
+            },
+            {
+                "start": 65.4,
+                "end": 66.8,
+                "text": "processor, known as the arithmetic",
+                "words": [
+                    {
+                        "word": "processor,",
+                        "start": 65.4,
+                        "end": 65.86
+                    },
+                    {
+                        "word": "known",
+                        "start": 66.02,
+                        "end": 66.08
+                    },
+                    {
+                        "word": "as",
+                        "start": 66.08,
+                        "end": 66.24
+                    },
+                    {
+                        "word": "the",
+                        "start": 66.24,
+                        "end": 66.36
+                    },
+                    {
+                        "word": "arithmetic",
+                        "start": 66.36,
+                        "end": 66.8
+                    }
+                ]
+            },
+            {
+                "start": 66.8,
+                "end": 68.92,
+                "text": "logic unit, or the alu,",
+                "words": [
+                    {
+                        "word": "logic",
+                        "start": 66.8,
+                        "end": 67.2
+                    },
+                    {
+                        "word": "unit,",
+                        "start": 67.2,
+                        "end": 67.56
+                    },
+                    {
+                        "word": "or",
+                        "start": 67.68,
+                        "end": 67.86
+                    },
+                    {
+                        "word": "the",
+                        "start": 67.86,
+                        "end": 68.06
+                    },
+                    {
+                        "word": "alu,",
+                        "start": 68.06,
+                        "end": 68.74
+                    }
+                ]
+            },
+            {
+                "start": 68.92,
+                "end": 70.72,
+                "text": "is the part that actually crunches",
+                "words": [
+                    {
+                        "word": "is",
+                        "start": 68.92,
+                        "end": 69.4
+                    },
+                    {
+                        "word": "the",
+                        "start": 69.4,
+                        "end": 69.54
+                    },
+                    {
+                        "word": "part",
+                        "start": 69.54,
+                        "end": 69.72
+                    },
+                    {
+                        "word": "that",
+                        "start": 69.72,
+                        "end": 69.86
+                    },
+                    {
+                        "word": "actually",
+                        "start": 69.86,
+                        "end": 70.18
+                    },
+                    {
+                        "word": "crunches",
+                        "start": 70.18,
+                        "end": 70.72
+                    }
+                ]
+            },
+            {
+                "start": 70.72,
+                "end": 72.34,
+                "text": "the numbers using logic gates.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 70.72,
+                        "end": 70.86
+                    },
+                    {
+                        "word": "numbers",
+                        "start": 70.86,
+                        "end": 71.16
+                    },
+                    {
+                        "word": "using",
+                        "start": 71.16,
+                        "end": 71.48
+                    },
+                    {
+                        "word": "logic",
+                        "start": 71.48,
+                        "end": 71.86
+                    },
+                    {
+                        "word": "gates.",
+                        "start": 71.86,
+                        "end": 72.16
+                    }
+                ]
+            },
+            {
+                "start": 72.34,
+                "end": 73.62,
+                "text": "the alu. got it.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 72.34,
+                        "end": 72.6
+                    },
+                    {
+                        "word": "alu.",
+                        "start": 72.6,
+                        "end": 73.14
+                    },
+                    {
+                        "word": "got",
+                        "start": 73.26,
+                        "end": 73.38
+                    },
+                    {
+                        "word": "it.",
+                        "start": 73.38,
+                        "end": 73.5
+                    }
+                ]
+            },
+            {
+                "start": 73.62,
+                "end": 74.76,
+                "text": "when it receives the command to",
+                "words": [
+                    {
+                        "word": "when",
+                        "start": 73.62,
+                        "end": 73.9
+                    },
+                    {
+                        "word": "it",
+                        "start": 73.9,
+                        "end": 73.98
+                    },
+                    {
+                        "word": "receives",
+                        "start": 73.98,
+                        "end": 74.22
+                    },
+                    {
+                        "word": "the",
+                        "start": 74.22,
+                        "end": 74.36
+                    },
+                    {
+                        "word": "command",
+                        "start": 74.36,
+                        "end": 74.6
+                    },
+                    {
+                        "word": "to",
+                        "start": 74.6,
+                        "end": 74.76
+                    }
+                ]
+            },
+            {
+                "start": 74.76,
+                "end": 75.92,
+                "text": "divide by zero,",
+                "words": [
+                    {
+                        "word": "divide",
+                        "start": 74.76,
+                        "end": 75.0
+                    },
+                    {
+                        "word": "by",
+                        "start": 75.0,
+                        "end": 75.18
+                    },
+                    {
+                        "word": "zero,",
+                        "start": 75.18,
+                        "end": 75.5
+                    }
+                ]
+            },
+            {
+                "start": 75.92,
+                "end": 77.8,
+                "text": "the alu recognizes immediately",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 75.92,
+                        "end": 76.06
+                    },
+                    {
+                        "word": "alu",
+                        "start": 76.06,
+                        "end": 76.52
+                    },
+                    {
+                        "word": "recognizes",
+                        "start": 76.52,
+                        "end": 77.04
+                    },
+                    {
+                        "word": "immediately",
+                        "start": 77.04,
+                        "end": 77.8
+                    }
+                ]
+            },
+            {
+                "start": 77.8,
+                "end": 79.6,
+                "text": "that it is being asked to",
+                "words": [
+                    {
+                        "word": "that",
+                        "start": 77.8,
+                        "end": 78.72
+                    },
+                    {
+                        "word": "it",
+                        "start": 78.72,
+                        "end": 78.86
+                    },
+                    {
+                        "word": "is",
+                        "start": 78.86,
+                        "end": 79.0
+                    },
+                    {
+                        "word": "being",
+                        "start": 79.0,
+                        "end": 79.18
+                    },
+                    {
+                        "word": "asked",
+                        "start": 79.18,
+                        "end": 79.48
+                    },
+                    {
+                        "word": "to",
+                        "start": 79.48,
+                        "end": 79.6
+                    }
+                ]
+            },
+            {
+                "start": 79.6,
+                "end": 80.94,
+                "text": "do the mathematically impossible",
+                "words": [
+                    {
+                        "word": "do",
+                        "start": 79.6,
+                        "end": 79.72
+                    },
+                    {
+                        "word": "the",
+                        "start": 79.72,
+                        "end": 79.86
+                    },
+                    {
+                        "word": "mathematically",
+                        "start": 79.86,
+                        "end": 80.28
+                    },
+                    {
+                        "word": "impossible",
+                        "start": 80.28,
+                        "end": 80.94
+                    }
+                ]
+            },
+            {
+                "start": 80.94,
+                "end": 82.66,
+                "text": "within its finite constraints.",
+                "words": [
+                    {
+                        "word": "within",
+                        "start": 80.94,
+                        "end": 81.56
+                    },
+                    {
+                        "word": "its",
+                        "start": 81.56,
+                        "end": 81.82
+                    },
+                    {
+                        "word": "finite",
+                        "start": 81.82,
+                        "end": 82.14
+                    },
+                    {
+                        "word": "constraints.",
+                        "start": 82.14,
+                        "end": 82.66
+                    }
+                ]
+            },
+            {
+                "start": 82.66,
+                "end": 84.04,
+                "text": "so what does it do?",
+                "words": [
+                    {
+                        "word": "so",
+                        "start": 82.66,
+                        "end": 83.26
+                    },
+                    {
+                        "word": "what",
+                        "start": 83.26,
+                        "end": 83.42
+                    },
+                    {
+                        "word": "does",
+                        "start": 83.42,
+                        "end": 83.54
+                    },
+                    {
+                        "word": "it",
+                        "start": 83.54,
+                        "end": 83.62
+                    },
+                    {
+                        "word": "do?",
+                        "start": 83.62,
+                        "end": 83.82
+                    }
+                ]
+            },
+            {
+                "start": 84.04,
+                "end": 85.66,
+                "text": "to prevent the entire operating",
+                "words": [
+                    {
+                        "word": "to",
+                        "start": 84.04,
+                        "end": 84.5
+                    },
+                    {
+                        "word": "prevent",
+                        "start": 84.5,
+                        "end": 84.74
+                    },
+                    {
+                        "word": "the",
+                        "start": 84.74,
+                        "end": 84.88
+                    },
+                    {
+                        "word": "entire",
+                        "start": 84.88,
+                        "end": 85.18
+                    },
+                    {
+                        "word": "operating",
+                        "start": 85.18,
+                        "end": 85.66
+                    }
+                ]
+            },
+            {
+                "start": 85.66,
+                "end": 88.0,
+                "text": "system from violently crashing,",
+                "words": [
+                    {
+                        "word": "system",
+                        "start": 85.66,
+                        "end": 86.08
+                    },
+                    {
+                        "word": "from",
+                        "start": 86.08,
+                        "end": 86.34
+                    },
+                    {
+                        "word": "violently",
+                        "start": 86.34,
+                        "end": 86.84
+                    },
+                    {
+                        "word": "crashing,",
+                        "start": 86.84,
+                        "end": 87.32
+                    }
+                ]
+            },
+            {
+                "start": 88.0,
+                "end": 89.5,
+                "text": "the alu physically triggers a",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 88.0,
+                        "end": 88.12
+                    },
+                    {
+                        "word": "alu",
+                        "start": 88.12,
+                        "end": 88.52
+                    },
+                    {
+                        "word": "physically",
+                        "start": 88.52,
+                        "end": 88.9
+                    },
+                    {
+                        "word": "triggers",
+                        "start": 88.9,
+                        "end": 89.32
+                    },
+                    {
+                        "word": "a",
+                        "start": 89.32,
+                        "end": 89.5
+                    }
+                ]
+            },
+            {
+                "start": 89.5,
+                "end": 91.22,
+                "text": "different circuit, known as an",
+                "words": [
+                    {
+                        "word": "different",
+                        "start": 89.5,
+                        "end": 89.78
+                    },
+                    {
+                        "word": "circuit,",
+                        "start": 89.78,
+                        "end": 90.26
+                    },
+                    {
+                        "word": "known",
+                        "start": 90.42,
+                        "end": 90.94
+                    },
+                    {
+                        "word": "as",
+                        "start": 90.94,
+                        "end": 91.1
+                    },
+                    {
+                        "word": "an",
+                        "start": 91.1,
+                        "end": 91.22
+                    }
+                ]
+            },
+            {
+                "start": 91.22,
+                "end": 93.08,
+                "text": "exception flag. it essentially",
+                "words": [
+                    {
+                        "word": "exception",
+                        "start": 91.22,
+                        "end": 91.6
+                    },
+                    {
+                        "word": "flag.",
+                        "start": 91.6,
+                        "end": 92.04
+                    },
+                    {
+                        "word": "it",
+                        "start": 92.24,
+                        "end": 92.74
+                    },
+                    {
+                        "word": "essentially",
+                        "start": 92.74,
+                        "end": 93.08
+                    }
+                ]
+            },
+            {
+                "start": 93.08,
+                "end": 94.78,
+                "text": "hits an emergency panic button.",
+                "words": [
+                    {
+                        "word": "hits",
+                        "start": 93.08,
+                        "end": 93.36
+                    },
+                    {
+                        "word": "an",
+                        "start": 93.36,
+                        "end": 93.48
+                    },
+                    {
+                        "word": "emergency",
+                        "start": 93.48,
+                        "end": 93.88
+                    },
+                    {
+                        "word": "panic",
+                        "start": 93.88,
+                        "end": 94.22
+                    },
+                    {
+                        "word": "button.",
+                        "start": 94.22,
+                        "end": 94.54
+                    }
+                ]
+            },
+            {
+                "start": 94.78,
+                "end": 95.9,
+                "text": "let me make sure i have",
+                "words": [
+                    {
+                        "word": "let",
+                        "start": 94.78,
+                        "end": 95.2
+                    },
+                    {
+                        "word": "me",
+                        "start": 95.2,
+                        "end": 95.3
+                    },
+                    {
+                        "word": "make",
+                        "start": 95.3,
+                        "end": 95.5
+                    },
+                    {
+                        "word": "sure",
+                        "start": 95.5,
+                        "end": 95.66
+                    },
+                    {
+                        "word": "i",
+                        "start": 95.66,
+                        "end": 95.78
+                    },
+                    {
+                        "word": "have",
+                        "start": 95.78,
+                        "end": 95.9
+                    }
+                ]
+            },
+            {
+                "start": 95.9,
+                "end": 97.5,
+                "text": "this straight. when i am coding",
+                "words": [
+                    {
+                        "word": "this",
+                        "start": 95.9,
+                        "end": 96.04
+                    },
+                    {
+                        "word": "straight.",
+                        "start": 96.04,
+                        "end": 96.28
+                    },
+                    {
+                        "word": "when",
+                        "start": 96.3,
+                        "end": 96.74
+                    },
+                    {
+                        "word": "i",
+                        "start": 96.74,
+                        "end": 97.0
+                    },
+                    {
+                        "word": "am",
+                        "start": 97.0,
+                        "end": 97.16
+                    },
+                    {
+                        "word": "coding",
+                        "start": 97.16,
+                        "end": 97.5
+                    }
+                ]
+            },
+            {
+                "start": 97.5,
+                "end": 99.62,
+                "text": "in python or javascript and i",
+                "words": [
+                    {
+                        "word": "in",
+                        "start": 97.5,
+                        "end": 97.7
+                    },
+                    {
+                        "word": "python",
+                        "start": 97.7,
+                        "end": 98.08
+                    },
+                    {
+                        "word": "or",
+                        "start": 98.08,
+                        "end": 98.42
+                    },
+                    {
+                        "word": "javascript",
+                        "start": 98.42,
+                        "end": 98.88
+                    },
+                    {
+                        "word": "and",
+                        "start": 98.88,
+                        "end": 99.36
+                    },
+                    {
+                        "word": "i",
+                        "start": 99.36,
+                        "end": 99.62
+                    }
+                ]
+            },
+            {
+                "start": 99.62,
+                "end": 101.18,
+                "text": "accidentally divide by zero,",
+                "words": [
+                    {
+                        "word": "accidentally",
+                        "start": 99.62,
+                        "end": 100.12
+                    },
+                    {
+                        "word": "divide",
+                        "start": 100.12,
+                        "end": 100.46
+                    },
+                    {
+                        "word": "by",
+                        "start": 100.46,
+                        "end": 100.64
+                    },
+                    {
+                        "word": "zero,",
+                        "start": 100.64,
+                        "end": 100.94
+                    }
+                ]
+            },
+            {
+                "start": 101.18,
+                "end": 103.62,
+                "text": "the screen usually spits out nan,",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 101.18,
+                        "end": 101.62
+                    },
+                    {
+                        "word": "screen",
+                        "start": 101.62,
+                        "end": 101.96
+                    },
+                    {
+                        "word": "usually",
+                        "start": 101.96,
+                        "end": 102.3
+                    },
+                    {
+                        "word": "spits",
+                        "start": 102.3,
+                        "end": 102.7
+                    },
+                    {
+                        "word": "out",
+                        "start": 102.7,
+                        "end": 102.92
+                    },
+                    {
+                        "word": "nan,",
+                        "start": 102.92,
+                        "end": 103.4
+                    }
+                ]
+            },
+            {
+                "start": 103.62,
+                "end": 105.04,
+                "text": "which stands for not a number.",
+                "words": [
+                    {
+                        "word": "which",
+                        "start": 103.62,
+                        "end": 103.92
+                    },
+                    {
+                        "word": "stands",
+                        "start": 103.92,
+                        "end": 104.1
+                    },
+                    {
+                        "word": "for",
+                        "start": 104.1,
+                        "end": 104.26
+                    },
+                    {
+                        "word": "not",
+                        "start": 104.26,
+                        "end": 104.52
+                    },
+                    {
+                        "word": "a",
+                        "start": 104.52,
+                        "end": 104.62
+                    },
+                    {
+                        "word": "number.",
+                        "start": 104.62,
+                        "end": 104.88
+                    }
+                ]
+            },
+            {
+                "start": 105.04,
+                "end": 106.42,
+                "text": "yes. or sometimes it actually",
+                "words": [
+                    {
+                        "word": "yes.",
+                        "start": 105.04,
+                        "end": 105.24
+                    },
+                    {
+                        "word": "or",
+                        "start": 105.52,
+                        "end": 105.7
+                    },
+                    {
+                        "word": "sometimes",
+                        "start": 105.7,
+                        "end": 106.0
+                    },
+                    {
+                        "word": "it",
+                        "start": 106.0,
+                        "end": 106.18
+                    },
+                    {
+                        "word": "actually",
+                        "start": 106.18,
+                        "end": 106.42
+                    }
+                ]
+            },
+            {
+                "start": 106.42,
+                "end": 107.64,
+                "text": "prints the word infinity.",
+                "words": [
+                    {
+                        "word": "prints",
+                        "start": 106.42,
+                        "end": 106.68
+                    },
+                    {
+                        "word": "the",
+                        "start": 106.68,
+                        "end": 106.92
+                    },
+                    {
+                        "word": "word",
+                        "start": 106.92,
+                        "end": 107.2
+                    },
+                    {
+                        "word": "infinity.",
+                        "start": 107.2,
+                        "end": 107.64
+                    }
+                ]
+            },
+            {
+                "start": 107.64,
+                "end": 110.24,
+                "text": "are you saying that isn't the",
+                "words": [
+                    {
+                        "word": "are",
+                        "start": 107.64,
+                        "end": 108.76
+                    },
+                    {
+                        "word": "you",
+                        "start": 108.76,
+                        "end": 108.88
+                    },
+                    {
+                        "word": "saying",
+                        "start": 108.88,
+                        "end": 109.14
+                    },
+                    {
+                        "word": "that",
+                        "start": 109.14,
+                        "end": 109.52
+                    },
+                    {
+                        "word": "isn't",
+                        "start": 109.52,
+                        "end": 110.1
+                    },
+                    {
+                        "word": "the",
+                        "start": 110.1,
+                        "end": 110.24
+                    }
+                ]
+            },
+            {
+                "start": 110.24,
+                "end": 111.66,
+                "text": "computer actually doing the",
+                "words": [
+                    {
+                        "word": "computer",
+                        "start": 110.24,
+                        "end": 110.6
+                    },
+                    {
+                        "word": "actually",
+                        "start": 110.6,
+                        "end": 111.06
+                    },
+                    {
+                        "word": "doing",
+                        "start": 111.06,
+                        "end": 111.42
+                    },
+                    {
+                        "word": "the",
+                        "start": 111.42,
+                        "end": 111.66
+                    }
+                ]
+            },
+            {
+                "start": 111.66,
+                "end": 113.52,
+                "text": "complex math of infinity?",
+                "words": [
+                    {
+                        "word": "complex",
+                        "start": 111.66,
+                        "end": 112.08
+                    },
+                    {
+                        "word": "math",
+                        "start": 112.08,
+                        "end": 112.42
+                    },
+                    {
+                        "word": "of",
+                        "start": 112.42,
+                        "end": 112.78
+                    },
+                    {
+                        "word": "infinity?",
+                        "start": 112.78,
+                        "end": 113.22
+                    }
+                ]
+            },
+            {
+                "start": 113.52,
+                "end": 114.88,
+                "text": "not at all.",
+                "words": [
+                    {
+                        "word": "not",
+                        "start": 113.52,
+                        "end": 113.8
+                    },
+                    {
+                        "word": "at",
+                        "start": 113.8,
+                        "end": 113.94
+                    },
+                    {
+                        "word": "all.",
+                        "start": 113.94,
+                        "end": 114.06
+                    }
+                ]
+            },
+            {
+                "start": 114.88,
+                "end": 117.32,
+                "text": "it is entirely a facade.",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 114.88,
+                        "end": 115.48
+                    },
+                    {
+                        "word": "is",
+                        "start": 115.48,
+                        "end": 115.62
+                    },
+                    {
+                        "word": "entirely",
+                        "start": 115.62,
+                        "end": 116.12
+                    },
+                    {
+                        "word": "a",
+                        "start": 116.12,
+                        "end": 116.42
+                    },
+                    {
+                        "word": "facade.",
+                        "start": 116.42,
+                        "end": 116.82
+                    }
+                ]
+            },
+            {
+                "start": 117.32,
+                "end": 119.68,
+                "text": "a facade. the nan,",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 117.32,
+                        "end": 117.48
+                    },
+                    {
+                        "word": "facade.",
+                        "start": 117.48,
+                        "end": 117.94
+                    },
+                    {
+                        "word": "the",
+                        "start": 118.38,
+                        "end": 118.76
+                    },
+                    {
+                        "word": "nan,",
+                        "start": 118.76,
+                        "end": 119.38
+                    }
+                ]
+            },
+            {
+                "start": 119.68,
+                "end": 121.46,
+                "text": "or infinity, output you see on",
+                "words": [
+                    {
+                        "word": "or",
+                        "start": 119.68,
+                        "end": 119.78
+                    },
+                    {
+                        "word": "infinity,",
+                        "start": 119.78,
+                        "end": 120.28
+                    },
+                    {
+                        "word": "output",
+                        "start": 120.54,
+                        "end": 120.78
+                    },
+                    {
+                        "word": "you",
+                        "start": 120.78,
+                        "end": 121.06
+                    },
+                    {
+                        "word": "see",
+                        "start": 121.06,
+                        "end": 121.3
+                    },
+                    {
+                        "word": "on",
+                        "start": 121.3,
+                        "end": 121.46
+                    }
+                ]
+            },
+            {
+                "start": 121.46,
+                "end": 123.6,
+                "text": "a monitor isn't real mathematics.",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 121.46,
+                        "end": 121.54
+                    },
+                    {
+                        "word": "monitor",
+                        "start": 121.54,
+                        "end": 121.86
+                    },
+                    {
+                        "word": "isn't",
+                        "start": 121.86,
+                        "end": 122.4
+                    },
+                    {
+                        "word": "real",
+                        "start": 122.4,
+                        "end": 122.58
+                    },
+                    {
+                        "word": "mathematics.",
+                        "start": 122.58,
+                        "end": 123.04
+                    }
+                ]
+            },
+            {
+                "start": 123.6,
+                "end": 125.12,
+                "text": "it is a sterile,",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 123.6,
+                        "end": 124.06
+                    },
+                    {
+                        "word": "is",
+                        "start": 124.06,
+                        "end": 124.18
+                    },
+                    {
+                        "word": "a",
+                        "start": 124.18,
+                        "end": 124.3
+                    },
+                    {
+                        "word": "sterile,",
+                        "start": 124.3,
+                        "end": 124.84
+                    }
+                ]
+            },
+            {
+                "start": 125.12,
+                "end": 126.64,
+                "text": "pre -programmed bit pattern.",
+                "words": [
+                    {
+                        "word": "pre",
+                        "start": 125.12,
+                        "end": 125.28
+                    },
+                    {
+                        "word": "-programmed",
+                        "start": 125.28,
+                        "end": 125.78
+                    },
+                    {
+                        "word": "bit",
+                        "start": 125.78,
+                        "end": 126.06
+                    },
+                    {
+                        "word": "pattern.",
+                        "start": 126.06,
+                        "end": 126.42
+                    }
+                ]
+            },
+            {
+                "start": 126.64,
+                "end": 128.18,
+                "text": "it is an artificial,",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 126.64,
+                        "end": 127.14
+                    },
+                    {
+                        "word": "is",
+                        "start": 127.14,
+                        "end": 127.26
+                    },
+                    {
+                        "word": "an",
+                        "start": 127.26,
+                        "end": 127.38
+                    },
+                    {
+                        "word": "artificial,",
+                        "start": 127.38,
+                        "end": 127.88
+                    }
+                ]
+            },
+            {
+                "start": 128.18,
+                "end": 130.22,
+                "text": "hard -coded patch placed over a",
+                "words": [
+                    {
+                        "word": "hard",
+                        "start": 128.18,
+                        "end": 128.38
+                    },
+                    {
+                        "word": "-coded",
+                        "start": 128.38,
+                        "end": 128.66
+                    },
+                    {
+                        "word": "patch",
+                        "start": 128.66,
+                        "end": 129.18
+                    },
+                    {
+                        "word": "placed",
+                        "start": 129.18,
+                        "end": 129.84
+                    },
+                    {
+                        "word": "over",
+                        "start": 129.84,
+                        "end": 130.04
+                    },
+                    {
+                        "word": "a",
+                        "start": 130.04,
+                        "end": 130.22
+                    }
+                ]
+            },
+            {
+                "start": 130.22,
+                "end": 132.14,
+                "text": "catastrophic logical rupture.",
+                "words": [
+                    {
+                        "word": "catastrophic",
+                        "start": 130.22,
+                        "end": 130.8
+                    },
+                    {
+                        "word": "logical",
+                        "start": 130.8,
+                        "end": 131.4
+                    },
+                    {
+                        "word": "rupture.",
+                        "start": 131.4,
+                        "end": 131.96
+                    }
+                ]
+            },
+            {
+                "start": 132.14,
+                "end": 133.32,
+                "text": "so it's just a band -aid.",
+                "words": [
+                    {
+                        "word": "so",
+                        "start": 132.14,
+                        "end": 132.48
+                    },
+                    {
+                        "word": "it's",
+                        "start": 132.48,
+                        "end": 132.6
+                    },
+                    {
+                        "word": "just",
+                        "start": 132.6,
+                        "end": 132.72
+                    },
+                    {
+                        "word": "a",
+                        "start": 132.72,
+                        "end": 132.86
+                    },
+                    {
+                        "word": "band",
+                        "start": 132.86,
+                        "end": 133.14
+                    },
+                    {
+                        "word": "-aid.",
+                        "start": 133.14,
+                        "end": 133.32
+                    }
+                ]
+            },
+            {
+                "start": 133.32,
+                "end": 135.28,
+                "text": "exactly. the computer isn't",
+                "words": [
+                    {
+                        "word": "exactly.",
+                        "start": 133.32,
+                        "end": 133.76
+                    },
+                    {
+                        "word": "the",
+                        "start": 134.34,
+                        "end": 134.66
+                    },
+                    {
+                        "word": "computer",
+                        "start": 134.66,
+                        "end": 134.98
+                    },
+                    {
+                        "word": "isn't",
+                        "start": 134.98,
+                        "end": 135.28
+                    }
+                ]
+            },
+            {
+                "start": 135.28,
+                "end": 136.78,
+                "text": "calculating the boundless horizon",
+                "words": [
+                    {
+                        "word": "calculating",
+                        "start": 135.28,
+                        "end": 135.7
+                    },
+                    {
+                        "word": "the",
+                        "start": 135.7,
+                        "end": 135.92
+                    },
+                    {
+                        "word": "boundless",
+                        "start": 135.92,
+                        "end": 136.28
+                    },
+                    {
+                        "word": "horizon",
+                        "start": 136.28,
+                        "end": 136.78
+                    }
+                ]
+            },
+            {
+                "start": 136.78,
+                "end": 139.06,
+                "text": "of infinity. it is just slapping",
+                "words": [
+                    {
+                        "word": "of",
+                        "start": 136.78,
+                        "end": 136.98
+                    },
+                    {
+                        "word": "infinity.",
+                        "start": 136.98,
+                        "end": 137.38
+                    },
+                    {
+                        "word": "it",
+                        "start": 137.72,
+                        "end": 138.36
+                    },
+                    {
+                        "word": "is",
+                        "start": 138.36,
+                        "end": 138.48
+                    },
+                    {
+                        "word": "just",
+                        "start": 138.48,
+                        "end": 138.68
+                    },
+                    {
+                        "word": "slapping",
+                        "start": 138.68,
+                        "end": 139.06
+                    }
+                ]
+            },
+            {
+                "start": 139.06,
+                "end": 140.4,
+                "text": "a digital warning label on the",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 139.06,
+                        "end": 139.2
+                    },
+                    {
+                        "word": "digital",
+                        "start": 139.2,
+                        "end": 139.44
+                    },
+                    {
+                        "word": "warning",
+                        "start": 139.44,
+                        "end": 139.82
+                    },
+                    {
+                        "word": "label",
+                        "start": 139.82,
+                        "end": 140.14
+                    },
+                    {
+                        "word": "on",
+                        "start": 140.14,
+                        "end": 140.3
+                    },
+                    {
+                        "word": "the",
+                        "start": 140.3,
+                        "end": 140.4
+                    }
+                ]
+            },
+            {
+                "start": 140.4,
+                "end": 141.74,
+                "text": "screen because its one",
+                "words": [
+                    {
+                        "word": "screen",
+                        "start": 140.4,
+                        "end": 140.72
+                    },
+                    {
+                        "word": "because",
+                        "start": 140.72,
+                        "end": 141.28
+                    },
+                    {
+                        "word": "its",
+                        "start": 141.28,
+                        "end": 141.48
+                    },
+                    {
+                        "word": "one",
+                        "start": 141.48,
+                        "end": 141.74
+                    }
+                ]
+            },
+            {
+                "start": 141.74,
+                "end": 143.96,
+                "text": "-dimensional finite logic grid has",
+                "words": [
+                    {
+                        "word": "-dimensional",
+                        "start": 141.74,
+                        "end": 142.16
+                    },
+                    {
+                        "word": "finite",
+                        "start": 142.16,
+                        "end": 142.64
+                    },
+                    {
+                        "word": "logic",
+                        "start": 142.64,
+                        "end": 143.1
+                    },
+                    {
+                        "word": "grid",
+                        "start": 143.1,
+                        "end": 143.4
+                    },
+                    {
+                        "word": "has",
+                        "start": 143.4,
+                        "end": 143.96
+                    }
+                ]
+            },
+            {
+                "start": 143.96,
+                "end": 145.8,
+                "text": "completely failed to process the",
+                "words": [
+                    {
+                        "word": "completely",
+                        "start": 143.96,
+                        "end": 144.28
+                    },
+                    {
+                        "word": "failed",
+                        "start": 144.28,
+                        "end": 144.84
+                    },
+                    {
+                        "word": "to",
+                        "start": 144.84,
+                        "end": 145.2
+                    },
+                    {
+                        "word": "process",
+                        "start": 145.2,
+                        "end": 145.58
+                    },
+                    {
+                        "word": "the",
+                        "start": 145.58,
+                        "end": 145.8
+                    }
+                ]
+            },
+            {
+                "start": 145.8,
+                "end": 147.42,
+                "text": "mathematical reality. that is",
+                "words": [
+                    {
+                        "word": "mathematical",
+                        "start": 145.8,
+                        "end": 146.18
+                    },
+                    {
+                        "word": "reality.",
+                        "start": 146.18,
+                        "end": 146.78
+                    },
+                    {
+                        "word": "that",
+                        "start": 146.96,
+                        "end": 147.18
+                    },
+                    {
+                        "word": "is",
+                        "start": 147.18,
+                        "end": 147.42
+                    }
+                ]
+            },
+            {
+                "start": 147.42,
+                "end": 149.48,
+                "text": "wild. it is a carefully engineered",
+                "words": [
+                    {
+                        "word": "wild.",
+                        "start": 147.42,
+                        "end": 147.8
+                    },
+                    {
+                        "word": "it",
+                        "start": 148.02,
+                        "end": 148.3
+                    },
+                    {
+                        "word": "is",
+                        "start": 148.3,
+                        "end": 148.4
+                    },
+                    {
+                        "word": "a",
+                        "start": 148.4,
+                        "end": 148.54
+                    },
+                    {
+                        "word": "carefully",
+                        "start": 148.54,
+                        "end": 148.98
+                    },
+                    {
+                        "word": "engineered",
+                        "start": 148.98,
+                        "end": 149.48
+                    }
+                ]
+            },
+            {
+                "start": 149.48,
+                "end": 151.82,
+                "text": "illusion of infinity designed by",
+                "words": [
+                    {
+                        "word": "illusion",
+                        "start": 149.48,
+                        "end": 150.1
+                    },
+                    {
+                        "word": "of",
+                        "start": 150.1,
+                        "end": 150.62
+                    },
+                    {
+                        "word": "infinity",
+                        "start": 150.62,
+                        "end": 151.02
+                    },
+                    {
+                        "word": "designed",
+                        "start": 151.02,
+                        "end": 151.62
+                    },
+                    {
+                        "word": "by",
+                        "start": 151.62,
+                        "end": 151.82
+                    }
+                ]
+            },
+            {
+                "start": 151.82,
+                "end": 153.6,
+                "text": "human programmers solely to keep",
+                "words": [
+                    {
+                        "word": "human",
+                        "start": 151.82,
+                        "end": 152.08
+                    },
+                    {
+                        "word": "programmers",
+                        "start": 152.08,
+                        "end": 152.6
+                    },
+                    {
+                        "word": "solely",
+                        "start": 152.6,
+                        "end": 153.26
+                    },
+                    {
+                        "word": "to",
+                        "start": 153.26,
+                        "end": 153.44
+                    },
+                    {
+                        "word": "keep",
+                        "start": 153.44,
+                        "end": 153.6
+                    }
+                ]
+            },
+            {
+                "start": 153.6,
+                "end": 155.22,
+                "text": "the machine running when the math",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 153.6,
+                        "end": 153.74
+                    },
+                    {
+                        "word": "machine",
+                        "start": 153.74,
+                        "end": 154.02
+                    },
+                    {
+                        "word": "running",
+                        "start": 154.02,
+                        "end": 154.4
+                    },
+                    {
+                        "word": "when",
+                        "start": 154.4,
+                        "end": 154.94
+                    },
+                    {
+                        "word": "the",
+                        "start": 154.94,
+                        "end": 155.04
+                    },
+                    {
+                        "word": "math",
+                        "start": 155.04,
+                        "end": 155.22
+                    }
+                ]
+            },
+            {
+                "start": 155.22,
+                "end": 156.74,
+                "text": "breaks down. just to prevent a",
+                "words": [
+                    {
+                        "word": "breaks",
+                        "start": 155.22,
+                        "end": 155.48
+                    },
+                    {
+                        "word": "down.",
+                        "start": 155.48,
+                        "end": 155.74
+                    },
+                    {
+                        "word": "just",
+                        "start": 155.92,
+                        "end": 156.26
+                    },
+                    {
+                        "word": "to",
+                        "start": 156.26,
+                        "end": 156.38
+                    },
+                    {
+                        "word": "prevent",
+                        "start": 156.38,
+                        "end": 156.58
+                    },
+                    {
+                        "word": "a",
+                        "start": 156.58,
+                        "end": 156.74
+                    }
+                ]
+            },
+            {
+                "start": 156.74,
+                "end": 158.58,
+                "text": "total crash. right.",
+                "words": [
+                    {
+                        "word": "total",
+                        "start": 156.74,
+                        "end": 156.92
+                    },
+                    {
+                        "word": "crash.",
+                        "start": 156.92,
+                        "end": 157.32
+                    },
+                    {
+                        "word": "right.",
+                        "start": 157.46,
+                        "end": 157.6
+                    }
+                ]
+            },
+            {
+                "start": 158.58,
+                "end": 160.04,
+                "text": "now, you might think,",
+                "words": [
+                    {
+                        "word": "now,",
+                        "start": 158.58,
+                        "end": 159.14
+                    },
+                    {
+                        "word": "you",
+                        "start": 159.34,
+                        "end": 159.38
+                    },
+                    {
+                        "word": "might",
+                        "start": 159.38,
+                        "end": 159.56
+                    },
+                    {
+                        "word": "think,",
+                        "start": 159.56,
+                        "end": 159.86
+                    }
+                ]
+            },
+            {
+                "start": 160.04,
+                "end": 161.48,
+                "text": "why don't we just invent better",
+                "words": [
+                    {
+                        "word": "why",
+                        "start": 160.04,
+                        "end": 160.5
+                    },
+                    {
+                        "word": "don't",
+                        "start": 160.5,
+                        "end": 160.6
+                    },
+                    {
+                        "word": "we",
+                        "start": 160.6,
+                        "end": 160.7
+                    },
+                    {
+                        "word": "just",
+                        "start": 160.7,
+                        "end": 160.88
+                    },
+                    {
+                        "word": "invent",
+                        "start": 160.88,
+                        "end": 161.16
+                    },
+                    {
+                        "word": "better",
+                        "start": 161.16,
+                        "end": 161.48
+                    }
+                ]
+            },
+            {
+                "start": 161.48,
+                "end": 162.77,
+                "text": "math to solve this?",
+                "words": [
+                    {
+                        "word": "math",
+                        "start": 161.48,
+                        "end": 161.84
+                    },
+                    {
+                        "word": "to",
+                        "start": 161.84,
+                        "end": 162.14
+                    },
+                    {
+                        "word": "solve",
+                        "start": 162.14,
+                        "end": 162.4
+                    },
+                    {
+                        "word": "this?",
+                        "start": 162.4,
+                        "end": 162.62
+                    }
+                ]
+            }
+        ],
+        "_caption_sig": "76e51f734770b8b11e7a72a453597a21",
+        "rendered_duration": 172.37,
+        "audio_duration": 166.65,
+        "intro_offset": 1.7,
+        "outro_duration": 5.0,
+        "source_start": 1201.13,
+        "source_end": 1382.12,
+        "_audio_sig": "a5e6c73ce92fcc935e41c2141527dd49",
+        "_compiled_sig": "04c04d55fcc39d56ffaeb3771419ca3a",
+        "published": true,
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-7.mp4"
     },
     {
         "num": 8,
