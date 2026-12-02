@@ -39745,7 +39745,7 @@
         "source_start": 1201.13,
         "source_end": 1382.12,
         "_audio_sig": "a5e6c73ce92fcc935e41c2141527dd49",
-        "_compiled_sig": "04c04d55fcc39d56ffaeb3771419ca3a",
+        "_compiled_sig": "2c48d4b32258052daa403741fc95ea4d",
         "published": true,
         "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-7.mp4",
         "infographic_scenes": [
@@ -39884,10 +39884,10 @@
         "segments": [
             {
                 "type": "audio",
-                "start": 1382.77,
-                "end": 1390.68,
-                "duration": 7.91,
-                "text": "Clip 8. The cost of nullity. We are diving into the strange world of wheel theory and the terrifying destruction of foundational math."
+                "start": 1394.74,
+                "end": 1423.02,
+                "duration": 28.28,
+                "text": "We  established  that  classical  computing  architecture  just  throws  its  hands  up  and  throws  an  error  flag  when  asked  to  divide  zero  by  zero.  It  treats  it  as  an  undefined  null  point.  Right.  The  panic  button.  But  theoretical  mathematicians  historically  despise  leaving  things  undefined.  They  want  a  complete  system.  So,  they  attempted  to  formally  define  and  systematize  this  null  point.  Okay,  how?  In  doing  so,  they  created  bizarre  algebraic  structures  known  in  the  field  as  wheel  theory."
             },
             {
                 "type": "music",
@@ -39896,16 +39896,23 @@
                 "duration": 5.5,
                 "silence_before": 0.2,
                 "gap": 0.2,
-                "fade_out": 2.0,
-                "crossfade": 1.0,
+                "fade_out": 2,
+                "crossfade": 1,
                 "music_file": "music/Bluesy Vibes (Sting) - Doug Maxwell_Media Right Productions.mp3"
             },
             {
                 "type": "audio",
-                "start": 1390.72,
-                "end": 1583.63,
-                "duration": 192.91,
-                "text": "The destruction of foundational math. That does not sound good. It really isn't. We established that classical computing architecture just throws its hands up and throws an error flag when asked to divide zero by zero. It treats it as an undefined null point. Right. The panic button. But theoretical mathematicians historically despise leaving things undefined. They want a complete system. So, they attempted to formally define and systematize this null point. Okay, how? In doing so, they created bizarre algebraic structures known in the field as wheel theory. Wheel theory. I mean, that honestly sounds like a joke about trying to reinvent the wheel, but doing it with advanced mathematics. In a structural sense, it is exactly that. Standard arithmetic is often described as a ring or a field in abstract algebra. Right. Wheel theory attempts to extend these standard systems by assigning a very specific, explicit mathematical symbol to this nullity. This zero divided by zero state. So, they just give it a name and pretend it works? Essentially, yes. It tries to welcome the null point into the family of numbers. But treating the null point as a determinate, assignable value comes at a massive, catastrophic logical cost to everything else. What happens? When you violently force nullity to exist within the mathematical system, the foundational rules of arithmetic completely shatter. Here's where it gets really interesting. I want to break down exactly what shatters, because this is where the theory actually hits the road. We talked about balancing a pencil in an earthquake in our notes, but let's look at the actual mechanism of the math. Let's do it. By forcing this nullity to be a real number, wheel theory fundamentally destroys the distributive property. Yes. The most basic rule. Now, for anyone who hasn't taken algebra in a while, the distributive property is the basic bedrock rule of math that lets us group things together. It is the rule that says A times the group of B plus C is exactly the same as A times B plus A times C. Precisely. It is the glue that holds complex arithmetic together. Right. And to show why losing this is insane, imagine going to the grocery store. Okay, grocery store. You buy two bags. Inside each bag is one apple and one orange. The distributive property is the logic that guarantees you can unpack those bags and know you have two apples and two oranges. It is basic physical counting. The most fundamental math we do. But in wheel theory, because the mathematicians selfishly force the null point to be real just to solve division by zero, that basic grouping rule stops working entirely. The mathematical guarantee is gone. It vanishes. If you try to group things, the equations fall apart. You rewrite the laws of reality to solve one fringe problem, and in doing so, you destroy the ability to count apples and oranges. The foundation collapses entirely. He really highlights how dangerous it is to force logic where it doesn't belong. So we have seen that attempting to engineer paradoxes just breaks the universe's logic. It makes me want to step away from these forced, broken systems. It begs the question, where does perfect, flawless, infinite math actually exist? It is a profound question."
+                "start": 1433.88,
+                "end": 1534.34,
+                "duration": 100.46,
+                "text": "Standard  arithmetic  is  often  described  as  a  ring  or  a  field  in  abstract  algebra.  Right.  Wheel  theory  attempts  to  extend  these  standard  systems  by  assigning  a  very  specific,  explicit  mathematical  symbol  to  this  nullity.  This  zero  divided  by  zero  state.  So,  they  just  give  it  a  name  and  pretend  it  works?  Essentially,  yes.  It  tries  to  welcome  the  null  point  into  the  family  of  numbers.  But  treating  the  null  point  as  a  determinate,  assignable  value  comes  at  a  massive,  catastrophic  logical  cost  to  everything  else.  What  happens?  When  you  violently  force  nullity  to  exist  within  the  mathematical  system,  the  foundational  rules  of  arithmetic  completely  shatter.  Here's  where  it  gets  really  interesting.  I  want  to  break  down  exactly  what  shatters,  because  this  is  where  the  theory  actually  hits  the  road.  We  talked  about  balancing  a  pencil  in  an  earthquake  in  our  notes,  but  let's  look  at  the  actual  mechanism  of  the  math.  Let's  do  it.  By  forcing  this  nullity  to  be  a  real  number,  wheel  theory  fundamentally  destroys  the  distributive  property.  Yes.  The  most  basic  rule.  Now,  for  anyone  who  hasn't  taken  algebra  in  a  while,  the  distributive  property  is  the  basic  bedrock  rule  of  math  that  lets  us  group  things  together.  It  is  the  rule  that  says  A  times  the  group  of  B  plus  C  is  exactly  the  same  as  A  times  B  plus  A  times  C.  Precisely.  It  is  the  glue  that  holds  complex  arithmetic  together.  Right.  And  to  show  why  losing  this  is  insane,  imagine  going  to  the  grocery  store.  Okay,  grocery  store.  You  buy  two  bags.  Inside  each  bag  is  one  apple  and  one  orange.  The  distributive  property  is  the  logic  that  guarantees  you  can  unpack  those  bags  and  know  you  have  two  apples  and  two  oranges.  It  is  basic  physical  counting.  The  most  fundamental  math  we  do."
+            },
+            {
+                "type": "audio",
+                "start": 1558.4,
+                "end": 1583.58,
+                "duration": 25.18,
+                "text": "The  foundation  collapses  entirely.  He  really  highlights  how  dangerous  it  is  to  force  logic  where  it  doesn't  belong.  So  we  have  seen  that  attempting  to  engineer  paradoxes  just  breaks  the  universe's  logic.  It  makes  me  want  to  step  away  from  these  forced,  broken  systems.  It  begs  the  question,  where  does  perfect,  flawless,  infinite  math  actually  exist?  It  is  a  profound  question."
             },
             {
                 "type": "music",
@@ -39914,13 +39921,5061 @@
                 "duration": 5.5,
                 "silence_before": 0.2,
                 "gap": 0.2,
-                "fade_out": 2.0,
-                "crossfade": 0.0,
+                "fade_out": 2,
+                "crossfade": 0,
                 "music_file": "music/deepDive-conclusion.mp3"
             }
         ],
-        "locked": false,
-        "visual_source": "mosaic"
+        "locked": true,
+        "visual_source": "mosaic",
+        "mosaic_run_id": "11fe5b10-8805-451b-9c68-62d022a7f0b9",
+        "_caption_words": [
+            {
+                "word": "We",
+                "start": 0.0,
+                "end": 0.34
+            },
+            {
+                "word": "established",
+                "start": 0.34,
+                "end": 0.74
+            },
+            {
+                "word": "that",
+                "start": 0.74,
+                "end": 0.9
+            },
+            {
+                "word": "classical",
+                "start": 0.9,
+                "end": 1.24
+            },
+            {
+                "word": "computing",
+                "start": 1.24,
+                "end": 1.62
+            },
+            {
+                "word": "architecture",
+                "start": 1.62,
+                "end": 2.1
+            },
+            {
+                "word": "just",
+                "start": 2.1,
+                "end": 2.36
+            },
+            {
+                "word": "throws",
+                "start": 2.36,
+                "end": 2.9
+            },
+            {
+                "word": "its",
+                "start": 2.9,
+                "end": 3.06
+            },
+            {
+                "word": "hands",
+                "start": 3.06,
+                "end": 3.26
+            },
+            {
+                "word": "up",
+                "start": 3.26,
+                "end": 3.48
+            },
+            {
+                "word": "and",
+                "start": 3.48,
+                "end": 3.78
+            },
+            {
+                "word": "throws",
+                "start": 3.78,
+                "end": 4.18
+            },
+            {
+                "word": "an",
+                "start": 4.18,
+                "end": 4.34
+            },
+            {
+                "word": "error",
+                "start": 4.34,
+                "end": 4.62
+            },
+            {
+                "word": "flag",
+                "start": 4.62,
+                "end": 5.0
+            },
+            {
+                "word": "when",
+                "start": 5.0,
+                "end": 5.54
+            },
+            {
+                "word": "asked",
+                "start": 5.54,
+                "end": 5.76
+            },
+            {
+                "word": "to",
+                "start": 5.76,
+                "end": 5.88
+            },
+            {
+                "word": "divide",
+                "start": 5.88,
+                "end": 6.12
+            },
+            {
+                "word": "zero",
+                "start": 6.12,
+                "end": 6.38
+            },
+            {
+                "word": "by",
+                "start": 6.38,
+                "end": 6.52
+            },
+            {
+                "word": "zero.",
+                "start": 6.52,
+                "end": 6.8
+            },
+            {
+                "word": "It",
+                "start": 6.94,
+                "end": 7.38
+            },
+            {
+                "word": "treats",
+                "start": 7.38,
+                "end": 7.62
+            },
+            {
+                "word": "it",
+                "start": 7.62,
+                "end": 7.78
+            },
+            {
+                "word": "as",
+                "start": 7.78,
+                "end": 7.98
+            },
+            {
+                "word": "an",
+                "start": 7.98,
+                "end": 8.12
+            },
+            {
+                "word": "undefined",
+                "start": 8.12,
+                "end": 8.56
+            },
+            {
+                "word": "null",
+                "start": 8.56,
+                "end": 8.8
+            },
+            {
+                "word": "point.",
+                "start": 8.8,
+                "end": 9.16
+            },
+            {
+                "word": "Right.",
+                "start": 9.36,
+                "end": 9.56
+            },
+            {
+                "word": "The",
+                "start": 9.64,
+                "end": 9.72
+            },
+            {
+                "word": "panic",
+                "start": 9.72,
+                "end": 9.9
+            },
+            {
+                "word": "button.",
+                "start": 9.9,
+                "end": 10.14
+            },
+            {
+                "word": "But",
+                "start": 10.36,
+                "end": 10.78
+            },
+            {
+                "word": "theoretical",
+                "start": 10.78,
+                "end": 11.24
+            },
+            {
+                "word": "mathematicians",
+                "start": 11.24,
+                "end": 12.02
+            },
+            {
+                "word": "historically",
+                "start": 12.02,
+                "end": 12.8
+            },
+            {
+                "word": "despise",
+                "start": 12.8,
+                "end": 13.56
+            },
+            {
+                "word": "leaving",
+                "start": 13.56,
+                "end": 13.86
+            },
+            {
+                "word": "things",
+                "start": 13.86,
+                "end": 14.24
+            },
+            {
+                "word": "undefined.",
+                "start": 14.24,
+                "end": 15.02
+            },
+            {
+                "word": "They",
+                "start": 15.38,
+                "end": 15.9
+            },
+            {
+                "word": "want",
+                "start": 15.9,
+                "end": 16.0
+            },
+            {
+                "word": "a",
+                "start": 16.0,
+                "end": 16.12
+            },
+            {
+                "word": "complete",
+                "start": 16.12,
+                "end": 16.36
+            },
+            {
+                "word": "system.",
+                "start": 16.36,
+                "end": 16.8
+            },
+            {
+                "word": "So,",
+                "start": 16.8,
+                "end": 17.74
+            },
+            {
+                "word": "they",
+                "start": 17.76,
+                "end": 17.98
+            },
+            {
+                "word": "attempted",
+                "start": 17.98,
+                "end": 18.3
+            },
+            {
+                "word": "to",
+                "start": 18.3,
+                "end": 18.54
+            },
+            {
+                "word": "formally",
+                "start": 18.54,
+                "end": 18.92
+            },
+            {
+                "word": "define",
+                "start": 18.92,
+                "end": 19.34
+            },
+            {
+                "word": "and",
+                "start": 19.34,
+                "end": 19.62
+            },
+            {
+                "word": "systematize",
+                "start": 19.62,
+                "end": 20.18
+            },
+            {
+                "word": "this",
+                "start": 20.18,
+                "end": 20.42
+            },
+            {
+                "word": "null",
+                "start": 20.42,
+                "end": 20.7
+            },
+            {
+                "word": "point.",
+                "start": 20.7,
+                "end": 21.0
+            },
+            {
+                "word": "Okay,",
+                "start": 21.22,
+                "end": 21.74
+            },
+            {
+                "word": "how?",
+                "start": 21.8,
+                "end": 22.06
+            },
+            {
+                "word": "In",
+                "start": 22.4,
+                "end": 22.92
+            },
+            {
+                "word": "doing",
+                "start": 22.92,
+                "end": 23.14
+            },
+            {
+                "word": "so,",
+                "start": 23.14,
+                "end": 23.5
+            },
+            {
+                "word": "they",
+                "start": 23.64,
+                "end": 24.2
+            },
+            {
+                "word": "created",
+                "start": 24.2,
+                "end": 24.56
+            },
+            {
+                "word": "bizarre",
+                "start": 24.56,
+                "end": 24.96
+            },
+            {
+                "word": "algebraic",
+                "start": 24.96,
+                "end": 25.66
+            },
+            {
+                "word": "structures",
+                "start": 25.66,
+                "end": 26.1
+            },
+            {
+                "word": "known",
+                "start": 26.1,
+                "end": 26.52
+            },
+            {
+                "word": "in",
+                "start": 26.52,
+                "end": 26.68
+            },
+            {
+                "word": "the",
+                "start": 26.68,
+                "end": 26.76
+            },
+            {
+                "word": "field",
+                "start": 26.76,
+                "end": 27.02
+            },
+            {
+                "word": "as",
+                "start": 27.02,
+                "end": 27.34
+            },
+            {
+                "word": "wheel",
+                "start": 27.34,
+                "end": 27.92
+            },
+            {
+                "word": "theory.",
+                "start": 27.92,
+                "end": 28.28
+            },
+            {
+                "word": "Standard",
+                "start": 32.98,
+                "end": 33.36
+            },
+            {
+                "word": "arithmetic",
+                "start": 33.36,
+                "end": 33.78
+            },
+            {
+                "word": "is",
+                "start": 33.78,
+                "end": 34.06
+            },
+            {
+                "word": "often",
+                "start": 34.06,
+                "end": 34.26
+            },
+            {
+                "word": "described",
+                "start": 34.26,
+                "end": 34.6
+            },
+            {
+                "word": "as",
+                "start": 34.6,
+                "end": 34.88
+            },
+            {
+                "word": "a",
+                "start": 34.88,
+                "end": 35.02
+            },
+            {
+                "word": "ring",
+                "start": 35.02,
+                "end": 35.34
+            },
+            {
+                "word": "or",
+                "start": 35.34,
+                "end": 35.62
+            },
+            {
+                "word": "a",
+                "start": 35.62,
+                "end": 35.84
+            },
+            {
+                "word": "field",
+                "start": 35.84,
+                "end": 36.08
+            },
+            {
+                "word": "in",
+                "start": 36.08,
+                "end": 36.36
+            },
+            {
+                "word": "abstract",
+                "start": 36.36,
+                "end": 36.74
+            },
+            {
+                "word": "algebra.",
+                "start": 36.74,
+                "end": 37.24
+            },
+            {
+                "word": "Right.",
+                "start": 37.42,
+                "end": 37.58
+            },
+            {
+                "word": "Wheel",
+                "start": 37.58,
+                "end": 38.3
+            },
+            {
+                "word": "theory",
+                "start": 38.3,
+                "end": 38.62
+            },
+            {
+                "word": "attempts",
+                "start": 38.62,
+                "end": 38.98
+            },
+            {
+                "word": "to",
+                "start": 38.98,
+                "end": 39.18
+            },
+            {
+                "word": "extend",
+                "start": 39.18,
+                "end": 39.58
+            },
+            {
+                "word": "these",
+                "start": 39.58,
+                "end": 39.84
+            },
+            {
+                "word": "standard",
+                "start": 39.84,
+                "end": 40.1
+            },
+            {
+                "word": "systems",
+                "start": 40.1,
+                "end": 40.52
+            },
+            {
+                "word": "by",
+                "start": 40.52,
+                "end": 40.76
+            },
+            {
+                "word": "assigning",
+                "start": 40.76,
+                "end": 41.14
+            },
+            {
+                "word": "a",
+                "start": 41.14,
+                "end": 41.3
+            },
+            {
+                "word": "very",
+                "start": 41.3,
+                "end": 41.5
+            },
+            {
+                "word": "specific,",
+                "start": 41.5,
+                "end": 42.12
+            },
+            {
+                "word": "explicit",
+                "start": 42.38,
+                "end": 43.14
+            },
+            {
+                "word": "mathematical",
+                "start": 43.14,
+                "end": 43.54
+            },
+            {
+                "word": "symbol",
+                "start": 43.54,
+                "end": 44.06
+            },
+            {
+                "word": "to",
+                "start": 44.06,
+                "end": 44.24
+            },
+            {
+                "word": "this",
+                "start": 44.24,
+                "end": 44.46
+            },
+            {
+                "word": "nullity.",
+                "start": 44.46,
+                "end": 44.94
+            },
+            {
+                "word": "This",
+                "start": 45.26,
+                "end": 45.58
+            },
+            {
+                "word": "zero",
+                "start": 45.58,
+                "end": 46.14
+            },
+            {
+                "word": "divided",
+                "start": 46.14,
+                "end": 46.46
+            },
+            {
+                "word": "by",
+                "start": 46.46,
+                "end": 46.64
+            },
+            {
+                "word": "zero",
+                "start": 46.64,
+                "end": 46.9
+            },
+            {
+                "word": "state.",
+                "start": 46.9,
+                "end": 47.2
+            },
+            {
+                "word": "So,",
+                "start": 47.54,
+                "end": 48.08
+            },
+            {
+                "word": "they",
+                "start": 48.14,
+                "end": 48.18
+            },
+            {
+                "word": "just",
+                "start": 48.18,
+                "end": 48.34
+            },
+            {
+                "word": "give",
+                "start": 48.34,
+                "end": 48.48
+            },
+            {
+                "word": "it",
+                "start": 48.48,
+                "end": 48.58
+            },
+            {
+                "word": "a",
+                "start": 48.58,
+                "end": 48.68
+            },
+            {
+                "word": "name",
+                "start": 48.68,
+                "end": 48.98
+            },
+            {
+                "word": "and",
+                "start": 48.98,
+                "end": 49.18
+            },
+            {
+                "word": "pretend",
+                "start": 49.18,
+                "end": 49.46
+            },
+            {
+                "word": "it",
+                "start": 49.46,
+                "end": 49.6
+            },
+            {
+                "word": "works?",
+                "start": 49.6,
+                "end": 49.88
+            },
+            {
+                "word": "Essentially,",
+                "start": 50.24,
+                "end": 50.82
+            },
+            {
+                "word": "yes.",
+                "start": 50.98,
+                "end": 51.2
+            },
+            {
+                "word": "It",
+                "start": 51.68,
+                "end": 52.02
+            },
+            {
+                "word": "tries",
+                "start": 52.02,
+                "end": 52.22
+            },
+            {
+                "word": "to",
+                "start": 52.22,
+                "end": 52.36
+            },
+            {
+                "word": "welcome",
+                "start": 52.36,
+                "end": 52.6
+            },
+            {
+                "word": "the",
+                "start": 52.6,
+                "end": 52.78
+            },
+            {
+                "word": "null",
+                "start": 52.78,
+                "end": 52.94
+            },
+            {
+                "word": "point",
+                "start": 52.94,
+                "end": 53.2
+            },
+            {
+                "word": "into",
+                "start": 53.2,
+                "end": 53.42
+            },
+            {
+                "word": "the",
+                "start": 53.42,
+                "end": 53.56
+            },
+            {
+                "word": "family",
+                "start": 53.56,
+                "end": 53.86
+            },
+            {
+                "word": "of",
+                "start": 53.86,
+                "end": 54.04
+            },
+            {
+                "word": "numbers.",
+                "start": 54.04,
+                "end": 54.42
+            },
+            {
+                "word": "But",
+                "start": 54.66,
+                "end": 55.1
+            },
+            {
+                "word": "treating",
+                "start": 55.1,
+                "end": 55.42
+            },
+            {
+                "word": "the",
+                "start": 55.42,
+                "end": 55.6
+            },
+            {
+                "word": "null",
+                "start": 55.6,
+                "end": 55.74
+            },
+            {
+                "word": "point",
+                "start": 55.74,
+                "end": 55.98
+            },
+            {
+                "word": "as",
+                "start": 55.98,
+                "end": 56.18
+            },
+            {
+                "word": "a",
+                "start": 56.18,
+                "end": 56.28
+            },
+            {
+                "word": "determinate,",
+                "start": 56.28,
+                "end": 56.86
+            },
+            {
+                "word": "assignable",
+                "start": 57.04,
+                "end": 57.52
+            },
+            {
+                "word": "value",
+                "start": 57.52,
+                "end": 57.9
+            },
+            {
+                "word": "comes",
+                "start": 57.9,
+                "end": 58.46
+            },
+            {
+                "word": "at",
+                "start": 58.46,
+                "end": 58.62
+            },
+            {
+                "word": "a",
+                "start": 58.62,
+                "end": 58.74
+            },
+            {
+                "word": "massive,",
+                "start": 58.74,
+                "end": 59.26
+            },
+            {
+                "word": "catastrophic",
+                "start": 59.58,
+                "end": 60.22
+            },
+            {
+                "word": "logical",
+                "start": 60.22,
+                "end": 60.56
+            },
+            {
+                "word": "cost",
+                "start": 60.56,
+                "end": 61.02
+            },
+            {
+                "word": "to",
+                "start": 61.02,
+                "end": 61.62
+            },
+            {
+                "word": "everything",
+                "start": 61.62,
+                "end": 62.04
+            },
+            {
+                "word": "else.",
+                "start": 62.04,
+                "end": 62.36
+            },
+            {
+                "word": "What",
+                "start": 62.76,
+                "end": 63.32
+            },
+            {
+                "word": "happens?",
+                "start": 63.32,
+                "end": 63.64
+            },
+            {
+                "word": "When",
+                "start": 63.64,
+                "end": 64.48
+            },
+            {
+                "word": "you",
+                "start": 64.48,
+                "end": 64.62
+            },
+            {
+                "word": "violently",
+                "start": 64.62,
+                "end": 65.06
+            },
+            {
+                "word": "force",
+                "start": 65.06,
+                "end": 65.48
+            },
+            {
+                "word": "nullity",
+                "start": 65.48,
+                "end": 65.92
+            },
+            {
+                "word": "to",
+                "start": 65.92,
+                "end": 66.1
+            },
+            {
+                "word": "exist",
+                "start": 66.1,
+                "end": 66.48
+            },
+            {
+                "word": "within",
+                "start": 66.48,
+                "end": 66.72
+            },
+            {
+                "word": "the",
+                "start": 66.72,
+                "end": 66.88
+            },
+            {
+                "word": "mathematical",
+                "start": 66.88,
+                "end": 67.24
+            },
+            {
+                "word": "system,",
+                "start": 67.24,
+                "end": 67.76
+            },
+            {
+                "word": "the",
+                "start": 68.08,
+                "end": 68.42
+            },
+            {
+                "word": "foundational",
+                "start": 68.42,
+                "end": 68.8
+            },
+            {
+                "word": "rules",
+                "start": 68.8,
+                "end": 69.12
+            },
+            {
+                "word": "of",
+                "start": 69.12,
+                "end": 69.28
+            },
+            {
+                "word": "arithmetic",
+                "start": 69.28,
+                "end": 69.7
+            },
+            {
+                "word": "completely",
+                "start": 69.7,
+                "end": 70.68
+            },
+            {
+                "word": "shatter.",
+                "start": 70.68,
+                "end": 71.06
+            },
+            {
+                "word": "Here's",
+                "start": 72.3,
+                "end": 72.78
+            },
+            {
+                "word": "where",
+                "start": 72.78,
+                "end": 72.9
+            },
+            {
+                "word": "it",
+                "start": 72.9,
+                "end": 72.98
+            },
+            {
+                "word": "gets",
+                "start": 72.98,
+                "end": 73.12
+            },
+            {
+                "word": "really",
+                "start": 73.12,
+                "end": 73.34
+            },
+            {
+                "word": "interesting.",
+                "start": 73.34,
+                "end": 73.72
+            },
+            {
+                "word": "I",
+                "start": 73.96,
+                "end": 74.2
+            },
+            {
+                "word": "want",
+                "start": 74.2,
+                "end": 74.32
+            },
+            {
+                "word": "to",
+                "start": 74.32,
+                "end": 74.4
+            },
+            {
+                "word": "break",
+                "start": 74.4,
+                "end": 74.58
+            },
+            {
+                "word": "down",
+                "start": 74.58,
+                "end": 74.74
+            },
+            {
+                "word": "exactly",
+                "start": 74.74,
+                "end": 75.12
+            },
+            {
+                "word": "what",
+                "start": 75.12,
+                "end": 75.3
+            },
+            {
+                "word": "shatters,",
+                "start": 75.3,
+                "end": 75.66
+            },
+            {
+                "word": "because",
+                "start": 75.7,
+                "end": 76.08
+            },
+            {
+                "word": "this",
+                "start": 76.08,
+                "end": 76.6
+            },
+            {
+                "word": "is",
+                "start": 76.6,
+                "end": 76.8
+            },
+            {
+                "word": "where",
+                "start": 76.8,
+                "end": 76.94
+            },
+            {
+                "word": "the",
+                "start": 76.94,
+                "end": 77.1
+            },
+            {
+                "word": "theory",
+                "start": 77.1,
+                "end": 77.32
+            },
+            {
+                "word": "actually",
+                "start": 77.32,
+                "end": 77.64
+            },
+            {
+                "word": "hits",
+                "start": 77.64,
+                "end": 77.86
+            },
+            {
+                "word": "the",
+                "start": 77.86,
+                "end": 77.98
+            },
+            {
+                "word": "road.",
+                "start": 77.98,
+                "end": 78.22
+            },
+            {
+                "word": "We",
+                "start": 78.78,
+                "end": 79.26
+            },
+            {
+                "word": "talked",
+                "start": 79.26,
+                "end": 79.5
+            },
+            {
+                "word": "about",
+                "start": 79.5,
+                "end": 79.74
+            },
+            {
+                "word": "balancing",
+                "start": 79.74,
+                "end": 80.16
+            },
+            {
+                "word": "a",
+                "start": 80.16,
+                "end": 80.32
+            },
+            {
+                "word": "pencil",
+                "start": 80.32,
+                "end": 80.56
+            },
+            {
+                "word": "in",
+                "start": 80.56,
+                "end": 80.72
+            },
+            {
+                "word": "an",
+                "start": 80.72,
+                "end": 80.84
+            },
+            {
+                "word": "earthquake",
+                "start": 80.84,
+                "end": 81.16
+            },
+            {
+                "word": "in",
+                "start": 81.16,
+                "end": 81.36
+            },
+            {
+                "word": "our",
+                "start": 81.36,
+                "end": 81.46
+            },
+            {
+                "word": "notes,",
+                "start": 81.46,
+                "end": 81.72
+            },
+            {
+                "word": "but",
+                "start": 81.78,
+                "end": 82.2
+            },
+            {
+                "word": "let's",
+                "start": 82.2,
+                "end": 82.42
+            },
+            {
+                "word": "look",
+                "start": 82.42,
+                "end": 82.56
+            },
+            {
+                "word": "at",
+                "start": 82.56,
+                "end": 82.66
+            },
+            {
+                "word": "the",
+                "start": 82.66,
+                "end": 82.76
+            },
+            {
+                "word": "actual",
+                "start": 82.76,
+                "end": 83.12
+            },
+            {
+                "word": "mechanism",
+                "start": 83.12,
+                "end": 83.54
+            },
+            {
+                "word": "of",
+                "start": 83.54,
+                "end": 83.76
+            },
+            {
+                "word": "the",
+                "start": 83.76,
+                "end": 83.86
+            },
+            {
+                "word": "math.",
+                "start": 83.86,
+                "end": 84.1
+            },
+            {
+                "word": "Let's",
+                "start": 84.22,
+                "end": 84.5
+            },
+            {
+                "word": "do",
+                "start": 84.5,
+                "end": 84.62
+            },
+            {
+                "word": "it.",
+                "start": 84.62,
+                "end": 84.76
+            },
+            {
+                "word": "By",
+                "start": 84.76,
+                "end": 85.54
+            },
+            {
+                "word": "forcing",
+                "start": 85.54,
+                "end": 85.94
+            },
+            {
+                "word": "this",
+                "start": 85.94,
+                "end": 86.12
+            },
+            {
+                "word": "nullity",
+                "start": 86.12,
+                "end": 86.48
+            },
+            {
+                "word": "to",
+                "start": 86.48,
+                "end": 86.62
+            },
+            {
+                "word": "be",
+                "start": 86.62,
+                "end": 86.72
+            },
+            {
+                "word": "a",
+                "start": 86.72,
+                "end": 86.86
+            },
+            {
+                "word": "real",
+                "start": 86.86,
+                "end": 87.14
+            },
+            {
+                "word": "number,",
+                "start": 87.14,
+                "end": 87.5
+            },
+            {
+                "word": "wheel",
+                "start": 87.84,
+                "end": 88.0
+            },
+            {
+                "word": "theory",
+                "start": 88.0,
+                "end": 88.32
+            },
+            {
+                "word": "fundamentally",
+                "start": 88.32,
+                "end": 89.14
+            },
+            {
+                "word": "destroys",
+                "start": 89.14,
+                "end": 89.72
+            },
+            {
+                "word": "the",
+                "start": 89.72,
+                "end": 90.02
+            },
+            {
+                "word": "distributive",
+                "start": 90.02,
+                "end": 90.52
+            },
+            {
+                "word": "property.",
+                "start": 90.52,
+                "end": 90.88
+            },
+            {
+                "word": "Yes.",
+                "start": 91.12,
+                "end": 91.32
+            },
+            {
+                "word": "The",
+                "start": 91.58,
+                "end": 92.06
+            },
+            {
+                "word": "most",
+                "start": 92.06,
+                "end": 92.22
+            },
+            {
+                "word": "basic",
+                "start": 92.22,
+                "end": 92.46
+            },
+            {
+                "word": "rule.",
+                "start": 92.46,
+                "end": 92.68
+            },
+            {
+                "word": "Now,",
+                "start": 92.94,
+                "end": 93.38
+            },
+            {
+                "word": "for",
+                "start": 93.54,
+                "end": 93.64
+            },
+            {
+                "word": "anyone",
+                "start": 93.64,
+                "end": 93.86
+            },
+            {
+                "word": "who",
+                "start": 93.86,
+                "end": 94.02
+            },
+            {
+                "word": "hasn't",
+                "start": 94.02,
+                "end": 94.24
+            },
+            {
+                "word": "taken",
+                "start": 94.24,
+                "end": 94.44
+            },
+            {
+                "word": "algebra",
+                "start": 94.44,
+                "end": 94.78
+            },
+            {
+                "word": "in",
+                "start": 94.78,
+                "end": 94.96
+            },
+            {
+                "word": "a",
+                "start": 94.96,
+                "end": 95.02
+            },
+            {
+                "word": "while,",
+                "start": 95.02,
+                "end": 95.24
+            },
+            {
+                "word": "the",
+                "start": 95.54,
+                "end": 95.76
+            },
+            {
+                "word": "distributive",
+                "start": 95.76,
+                "end": 96.22
+            },
+            {
+                "word": "property",
+                "start": 96.22,
+                "end": 96.6
+            },
+            {
+                "word": "is",
+                "start": 96.6,
+                "end": 96.86
+            },
+            {
+                "word": "the",
+                "start": 96.86,
+                "end": 97.0
+            },
+            {
+                "word": "basic",
+                "start": 97.0,
+                "end": 97.44
+            },
+            {
+                "word": "bedrock",
+                "start": 97.44,
+                "end": 98.48
+            },
+            {
+                "word": "rule",
+                "start": 98.48,
+                "end": 98.86
+            },
+            {
+                "word": "of",
+                "start": 98.86,
+                "end": 99.06
+            },
+            {
+                "word": "math",
+                "start": 99.06,
+                "end": 99.3
+            },
+            {
+                "word": "that",
+                "start": 99.3,
+                "end": 99.52
+            },
+            {
+                "word": "lets",
+                "start": 99.52,
+                "end": 99.7
+            },
+            {
+                "word": "us",
+                "start": 99.7,
+                "end": 99.86
+            },
+            {
+                "word": "group",
+                "start": 99.86,
+                "end": 100.1
+            },
+            {
+                "word": "things",
+                "start": 100.1,
+                "end": 100.34
+            },
+            {
+                "word": "together.",
+                "start": 100.34,
+                "end": 100.62
+            },
+            {
+                "word": "It",
+                "start": 101.16,
+                "end": 101.64
+            },
+            {
+                "word": "is",
+                "start": 101.64,
+                "end": 101.78
+            },
+            {
+                "word": "the",
+                "start": 101.78,
+                "end": 101.92
+            },
+            {
+                "word": "rule",
+                "start": 101.92,
+                "end": 102.12
+            },
+            {
+                "word": "that",
+                "start": 102.12,
+                "end": 102.3
+            },
+            {
+                "word": "says",
+                "start": 102.3,
+                "end": 102.66
+            },
+            {
+                "word": "A",
+                "start": 102.66,
+                "end": 103.22
+            },
+            {
+                "word": "times",
+                "start": 103.22,
+                "end": 104.52
+            },
+            {
+                "word": "the",
+                "start": 104.52,
+                "end": 104.78
+            },
+            {
+                "word": "group",
+                "start": 104.78,
+                "end": 105.04
+            },
+            {
+                "word": "of",
+                "start": 105.04,
+                "end": 105.24
+            },
+            {
+                "word": "B",
+                "start": 105.24,
+                "end": 105.38
+            },
+            {
+                "word": "plus",
+                "start": 105.38,
+                "end": 105.56
+            },
+            {
+                "word": "C",
+                "start": 105.56,
+                "end": 105.78
+            },
+            {
+                "word": "is",
+                "start": 105.78,
+                "end": 106.02
+            },
+            {
+                "word": "exactly",
+                "start": 106.02,
+                "end": 106.42
+            },
+            {
+                "word": "the",
+                "start": 106.42,
+                "end": 106.64
+            },
+            {
+                "word": "same",
+                "start": 106.64,
+                "end": 106.86
+            },
+            {
+                "word": "as",
+                "start": 106.86,
+                "end": 107.08
+            },
+            {
+                "word": "A",
+                "start": 107.08,
+                "end": 107.34
+            },
+            {
+                "word": "times",
+                "start": 107.34,
+                "end": 107.62
+            },
+            {
+                "word": "B",
+                "start": 107.62,
+                "end": 107.88
+            },
+            {
+                "word": "plus",
+                "start": 107.88,
+                "end": 108.32
+            },
+            {
+                "word": "A",
+                "start": 108.32,
+                "end": 108.76
+            },
+            {
+                "word": "times",
+                "start": 108.76,
+                "end": 108.98
+            },
+            {
+                "word": "C.",
+                "start": 108.98,
+                "end": 109.24
+            },
+            {
+                "word": "Precisely.",
+                "start": 109.54,
+                "end": 110.02
+            },
+            {
+                "word": "It",
+                "start": 110.28,
+                "end": 110.72
+            },
+            {
+                "word": "is",
+                "start": 110.72,
+                "end": 110.82
+            },
+            {
+                "word": "the",
+                "start": 110.82,
+                "end": 110.98
+            },
+            {
+                "word": "glue",
+                "start": 110.98,
+                "end": 111.32
+            },
+            {
+                "word": "that",
+                "start": 111.32,
+                "end": 111.56
+            },
+            {
+                "word": "holds",
+                "start": 111.56,
+                "end": 111.8
+            },
+            {
+                "word": "complex",
+                "start": 111.8,
+                "end": 112.2
+            },
+            {
+                "word": "arithmetic",
+                "start": 112.2,
+                "end": 112.6
+            },
+            {
+                "word": "together.",
+                "start": 112.6,
+                "end": 113.02
+            },
+            {
+                "word": "Right.",
+                "start": 113.24,
+                "end": 113.42
+            },
+            {
+                "word": "And",
+                "start": 113.68,
+                "end": 114.12
+            },
+            {
+                "word": "to",
+                "start": 114.12,
+                "end": 114.22
+            },
+            {
+                "word": "show",
+                "start": 114.22,
+                "end": 114.38
+            },
+            {
+                "word": "why",
+                "start": 114.38,
+                "end": 114.54
+            },
+            {
+                "word": "losing",
+                "start": 114.54,
+                "end": 114.82
+            },
+            {
+                "word": "this",
+                "start": 114.82,
+                "end": 115.04
+            },
+            {
+                "word": "is",
+                "start": 115.04,
+                "end": 115.18
+            },
+            {
+                "word": "insane,",
+                "start": 115.18,
+                "end": 115.62
+            },
+            {
+                "word": "imagine",
+                "start": 115.84,
+                "end": 116.14
+            },
+            {
+                "word": "going",
+                "start": 116.14,
+                "end": 116.36
+            },
+            {
+                "word": "to",
+                "start": 116.36,
+                "end": 116.48
+            },
+            {
+                "word": "the",
+                "start": 116.48,
+                "end": 116.58
+            },
+            {
+                "word": "grocery",
+                "start": 116.58,
+                "end": 116.94
+            },
+            {
+                "word": "store.",
+                "start": 116.94,
+                "end": 117.3
+            },
+            {
+                "word": "Okay,",
+                "start": 117.44,
+                "end": 117.66
+            },
+            {
+                "word": "grocery",
+                "start": 117.72,
+                "end": 117.94
+            },
+            {
+                "word": "store.",
+                "start": 117.94,
+                "end": 118.22
+            },
+            {
+                "word": "You",
+                "start": 118.4,
+                "end": 118.64
+            },
+            {
+                "word": "buy",
+                "start": 118.64,
+                "end": 118.82
+            },
+            {
+                "word": "two",
+                "start": 118.82,
+                "end": 119.16
+            },
+            {
+                "word": "bags.",
+                "start": 119.16,
+                "end": 119.52
+            },
+            {
+                "word": "Inside",
+                "start": 120.04,
+                "end": 120.34
+            },
+            {
+                "word": "each",
+                "start": 120.34,
+                "end": 120.64
+            },
+            {
+                "word": "bag",
+                "start": 120.64,
+                "end": 120.88
+            },
+            {
+                "word": "is",
+                "start": 120.88,
+                "end": 121.06
+            },
+            {
+                "word": "one",
+                "start": 121.06,
+                "end": 121.28
+            },
+            {
+                "word": "apple",
+                "start": 121.28,
+                "end": 121.5
+            },
+            {
+                "word": "and",
+                "start": 121.5,
+                "end": 121.62
+            },
+            {
+                "word": "one",
+                "start": 121.62,
+                "end": 121.78
+            },
+            {
+                "word": "orange.",
+                "start": 121.78,
+                "end": 122.06
+            },
+            {
+                "word": "The",
+                "start": 122.06,
+                "end": 122.84
+            },
+            {
+                "word": "distributive",
+                "start": 122.84,
+                "end": 123.34
+            },
+            {
+                "word": "property",
+                "start": 123.34,
+                "end": 123.7
+            },
+            {
+                "word": "is",
+                "start": 123.7,
+                "end": 124.02
+            },
+            {
+                "word": "the",
+                "start": 124.02,
+                "end": 124.16
+            },
+            {
+                "word": "logic",
+                "start": 124.16,
+                "end": 124.5
+            },
+            {
+                "word": "that",
+                "start": 124.5,
+                "end": 124.7
+            },
+            {
+                "word": "guarantees",
+                "start": 124.7,
+                "end": 125.18
+            },
+            {
+                "word": "you",
+                "start": 125.18,
+                "end": 125.44
+            },
+            {
+                "word": "can",
+                "start": 125.44,
+                "end": 125.58
+            },
+            {
+                "word": "unpack",
+                "start": 125.58,
+                "end": 125.96
+            },
+            {
+                "word": "those",
+                "start": 125.96,
+                "end": 126.28
+            },
+            {
+                "word": "bags",
+                "start": 126.28,
+                "end": 126.64
+            },
+            {
+                "word": "and",
+                "start": 126.64,
+                "end": 127.32
+            },
+            {
+                "word": "know",
+                "start": 127.32,
+                "end": 127.48
+            },
+            {
+                "word": "you",
+                "start": 127.48,
+                "end": 127.62
+            },
+            {
+                "word": "have",
+                "start": 127.62,
+                "end": 127.8
+            },
+            {
+                "word": "two",
+                "start": 127.8,
+                "end": 128.02
+            },
+            {
+                "word": "apples",
+                "start": 128.02,
+                "end": 128.36
+            },
+            {
+                "word": "and",
+                "start": 128.36,
+                "end": 128.6
+            },
+            {
+                "word": "two",
+                "start": 128.6,
+                "end": 128.8
+            },
+            {
+                "word": "oranges.",
+                "start": 128.8,
+                "end": 129.18
+            },
+            {
+                "word": "It",
+                "start": 129.56,
+                "end": 130.1
+            },
+            {
+                "word": "is",
+                "start": 130.1,
+                "end": 130.22
+            },
+            {
+                "word": "basic",
+                "start": 130.22,
+                "end": 130.7
+            },
+            {
+                "word": "physical",
+                "start": 130.7,
+                "end": 131.3
+            },
+            {
+                "word": "counting.",
+                "start": 131.3,
+                "end": 131.78
+            },
+            {
+                "word": "The",
+                "start": 131.98,
+                "end": 132.24
+            },
+            {
+                "word": "most",
+                "start": 132.24,
+                "end": 132.42
+            },
+            {
+                "word": "fundamental",
+                "start": 132.42,
+                "end": 132.8
+            },
+            {
+                "word": "math",
+                "start": 132.8,
+                "end": 133.1
+            },
+            {
+                "word": "we",
+                "start": 133.1,
+                "end": 133.26
+            },
+            {
+                "word": "do.",
+                "start": 133.26,
+                "end": 133.44
+            },
+            {
+                "word": "The",
+                "start": 133.44,
+                "end": 133.86
+            },
+            {
+                "word": "foundation",
+                "start": 133.86,
+                "end": 134.22
+            },
+            {
+                "word": "collapses",
+                "start": 134.22,
+                "end": 134.68
+            },
+            {
+                "word": "entirely.",
+                "start": 134.68,
+                "end": 135.08
+            },
+            {
+                "word": "He",
+                "start": 135.34,
+                "end": 135.62
+            },
+            {
+                "word": "really",
+                "start": 135.62,
+                "end": 135.9
+            },
+            {
+                "word": "highlights",
+                "start": 135.9,
+                "end": 136.32
+            },
+            {
+                "word": "how",
+                "start": 136.32,
+                "end": 136.62
+            },
+            {
+                "word": "dangerous",
+                "start": 136.62,
+                "end": 137.2
+            },
+            {
+                "word": "it",
+                "start": 137.2,
+                "end": 137.52
+            },
+            {
+                "word": "is",
+                "start": 137.52,
+                "end": 137.7
+            },
+            {
+                "word": "to",
+                "start": 137.7,
+                "end": 137.88
+            },
+            {
+                "word": "force",
+                "start": 137.88,
+                "end": 138.18
+            },
+            {
+                "word": "logic",
+                "start": 138.18,
+                "end": 138.7
+            },
+            {
+                "word": "where",
+                "start": 138.7,
+                "end": 139.24
+            },
+            {
+                "word": "it",
+                "start": 139.24,
+                "end": 139.34
+            },
+            {
+                "word": "doesn't",
+                "start": 139.34,
+                "end": 139.54
+            },
+            {
+                "word": "belong.",
+                "start": 139.54,
+                "end": 139.9
+            },
+            {
+                "word": "So",
+                "start": 140.16,
+                "end": 140.62
+            },
+            {
+                "word": "we",
+                "start": 140.62,
+                "end": 140.86
+            },
+            {
+                "word": "have",
+                "start": 140.86,
+                "end": 141.02
+            },
+            {
+                "word": "seen",
+                "start": 141.02,
+                "end": 141.34
+            },
+            {
+                "word": "that",
+                "start": 141.34,
+                "end": 141.82
+            },
+            {
+                "word": "attempting",
+                "start": 141.82,
+                "end": 142.24
+            },
+            {
+                "word": "to",
+                "start": 142.24,
+                "end": 142.52
+            },
+            {
+                "word": "engineer",
+                "start": 142.52,
+                "end": 142.9
+            },
+            {
+                "word": "paradoxes",
+                "start": 142.9,
+                "end": 143.72
+            },
+            {
+                "word": "just",
+                "start": 143.72,
+                "end": 143.96
+            },
+            {
+                "word": "breaks",
+                "start": 143.96,
+                "end": 144.82
+            },
+            {
+                "word": "the",
+                "start": 144.82,
+                "end": 145.04
+            },
+            {
+                "word": "universe's",
+                "start": 145.04,
+                "end": 145.58
+            },
+            {
+                "word": "logic.",
+                "start": 145.58,
+                "end": 145.88
+            },
+            {
+                "word": "It",
+                "start": 146.14,
+                "end": 146.72
+            },
+            {
+                "word": "makes",
+                "start": 146.72,
+                "end": 146.94
+            },
+            {
+                "word": "me",
+                "start": 146.94,
+                "end": 147.1
+            },
+            {
+                "word": "want",
+                "start": 147.1,
+                "end": 147.22
+            },
+            {
+                "word": "to",
+                "start": 147.22,
+                "end": 147.32
+            },
+            {
+                "word": "step",
+                "start": 147.32,
+                "end": 147.58
+            },
+            {
+                "word": "away",
+                "start": 147.58,
+                "end": 147.86
+            },
+            {
+                "word": "from",
+                "start": 147.86,
+                "end": 148.14
+            },
+            {
+                "word": "these",
+                "start": 148.14,
+                "end": 148.42
+            },
+            {
+                "word": "forced,",
+                "start": 148.42,
+                "end": 148.98
+            },
+            {
+                "word": "broken",
+                "start": 148.98,
+                "end": 149.56
+            },
+            {
+                "word": "systems.",
+                "start": 149.56,
+                "end": 150.0
+            },
+            {
+                "word": "It",
+                "start": 150.0,
+                "end": 150.68
+            },
+            {
+                "word": "begs",
+                "start": 150.68,
+                "end": 150.92
+            },
+            {
+                "word": "the",
+                "start": 150.92,
+                "end": 151.04
+            },
+            {
+                "word": "question,",
+                "start": 151.04,
+                "end": 151.44
+            },
+            {
+                "word": "where",
+                "start": 151.68,
+                "end": 152.64
+            },
+            {
+                "word": "does",
+                "start": 152.64,
+                "end": 152.9
+            },
+            {
+                "word": "perfect,",
+                "start": 152.9,
+                "end": 153.62
+            },
+            {
+                "word": "flawless,",
+                "start": 153.94,
+                "end": 154.58
+            },
+            {
+                "word": "infinite",
+                "start": 154.98,
+                "end": 155.24
+            },
+            {
+                "word": "math",
+                "start": 155.24,
+                "end": 155.64
+            },
+            {
+                "word": "actually",
+                "start": 155.64,
+                "end": 156.5
+            },
+            {
+                "word": "exist?",
+                "start": 156.5,
+                "end": 157.0
+            },
+            {
+                "word": "It",
+                "start": 157.2,
+                "end": 157.32
+            },
+            {
+                "word": "is",
+                "start": 157.32,
+                "end": 157.6
+            },
+            {
+                "word": "a",
+                "start": 157.6,
+                "end": 157.7
+            },
+            {
+                "word": "profound",
+                "start": 157.7,
+                "end": 158.14
+            },
+            {
+                "word": "question.",
+                "start": 158.14,
+                "end": 158.62
+            }
+        ],
+        "_caption_words_sig": "d15dd23ae8d372c96eb7da990ebf1620",
+        "caption_chunks": [
+            {
+                "start": 1.7,
+                "end": 2.94,
+                "text": "we established that classical",
+                "words": [
+                    {
+                        "word": "we",
+                        "start": 1.7,
+                        "end": 2.04
+                    },
+                    {
+                        "word": "established",
+                        "start": 2.04,
+                        "end": 2.44
+                    },
+                    {
+                        "word": "that",
+                        "start": 2.44,
+                        "end": 2.6
+                    },
+                    {
+                        "word": "classical",
+                        "start": 2.6,
+                        "end": 2.94
+                    }
+                ]
+            },
+            {
+                "start": 2.94,
+                "end": 4.6,
+                "text": "computing architecture just throws",
+                "words": [
+                    {
+                        "word": "computing",
+                        "start": 2.94,
+                        "end": 3.32
+                    },
+                    {
+                        "word": "architecture",
+                        "start": 3.32,
+                        "end": 3.8
+                    },
+                    {
+                        "word": "just",
+                        "start": 3.8,
+                        "end": 4.06
+                    },
+                    {
+                        "word": "throws",
+                        "start": 4.06,
+                        "end": 4.6
+                    }
+                ]
+            },
+            {
+                "start": 4.6,
+                "end": 6.04,
+                "text": "its hands up and throws an",
+                "words": [
+                    {
+                        "word": "its",
+                        "start": 4.6,
+                        "end": 4.76
+                    },
+                    {
+                        "word": "hands",
+                        "start": 4.76,
+                        "end": 4.96
+                    },
+                    {
+                        "word": "up",
+                        "start": 4.96,
+                        "end": 5.18
+                    },
+                    {
+                        "word": "and",
+                        "start": 5.18,
+                        "end": 5.48
+                    },
+                    {
+                        "word": "throws",
+                        "start": 5.48,
+                        "end": 5.88
+                    },
+                    {
+                        "word": "an",
+                        "start": 5.88,
+                        "end": 6.04
+                    }
+                ]
+            },
+            {
+                "start": 6.04,
+                "end": 7.82,
+                "text": "error flag when asked to divide",
+                "words": [
+                    {
+                        "word": "error",
+                        "start": 6.04,
+                        "end": 6.32
+                    },
+                    {
+                        "word": "flag",
+                        "start": 6.32,
+                        "end": 6.7
+                    },
+                    {
+                        "word": "when",
+                        "start": 6.7,
+                        "end": 7.24
+                    },
+                    {
+                        "word": "asked",
+                        "start": 7.24,
+                        "end": 7.46
+                    },
+                    {
+                        "word": "to",
+                        "start": 7.46,
+                        "end": 7.58
+                    },
+                    {
+                        "word": "divide",
+                        "start": 7.58,
+                        "end": 7.82
+                    }
+                ]
+            },
+            {
+                "start": 7.82,
+                "end": 8.64,
+                "text": "zero by zero.",
+                "words": [
+                    {
+                        "word": "zero",
+                        "start": 7.82,
+                        "end": 8.08
+                    },
+                    {
+                        "word": "by",
+                        "start": 8.08,
+                        "end": 8.22
+                    },
+                    {
+                        "word": "zero.",
+                        "start": 8.22,
+                        "end": 8.5
+                    }
+                ]
+            },
+            {
+                "start": 8.64,
+                "end": 10.26,
+                "text": "it treats it as an undefined",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 8.64,
+                        "end": 9.08
+                    },
+                    {
+                        "word": "treats",
+                        "start": 9.08,
+                        "end": 9.32
+                    },
+                    {
+                        "word": "it",
+                        "start": 9.32,
+                        "end": 9.48
+                    },
+                    {
+                        "word": "as",
+                        "start": 9.48,
+                        "end": 9.68
+                    },
+                    {
+                        "word": "an",
+                        "start": 9.68,
+                        "end": 9.82
+                    },
+                    {
+                        "word": "undefined",
+                        "start": 9.82,
+                        "end": 10.26
+                    }
+                ]
+            },
+            {
+                "start": 10.26,
+                "end": 11.34,
+                "text": "null point. right.",
+                "words": [
+                    {
+                        "word": "null",
+                        "start": 10.26,
+                        "end": 10.5
+                    },
+                    {
+                        "word": "point.",
+                        "start": 10.5,
+                        "end": 10.86
+                    },
+                    {
+                        "word": "right.",
+                        "start": 11.06,
+                        "end": 11.26
+                    }
+                ]
+            },
+            {
+                "start": 11.34,
+                "end": 12.06,
+                "text": "the panic button.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 11.34,
+                        "end": 11.42
+                    },
+                    {
+                        "word": "panic",
+                        "start": 11.42,
+                        "end": 11.6
+                    },
+                    {
+                        "word": "button.",
+                        "start": 11.6,
+                        "end": 11.84
+                    }
+                ]
+            },
+            {
+                "start": 12.06,
+                "end": 13.72,
+                "text": "but theoretical mathematicians",
+                "words": [
+                    {
+                        "word": "but",
+                        "start": 12.06,
+                        "end": 12.48
+                    },
+                    {
+                        "word": "theoretical",
+                        "start": 12.48,
+                        "end": 12.94
+                    },
+                    {
+                        "word": "mathematicians",
+                        "start": 12.94,
+                        "end": 13.72
+                    }
+                ]
+            },
+            {
+                "start": 13.72,
+                "end": 15.56,
+                "text": "historically despise leaving",
+                "words": [
+                    {
+                        "word": "historically",
+                        "start": 13.72,
+                        "end": 14.5
+                    },
+                    {
+                        "word": "despise",
+                        "start": 14.5,
+                        "end": 15.26
+                    },
+                    {
+                        "word": "leaving",
+                        "start": 15.26,
+                        "end": 15.56
+                    }
+                ]
+            },
+            {
+                "start": 15.56,
+                "end": 17.82,
+                "text": "things undefined. they want a",
+                "words": [
+                    {
+                        "word": "things",
+                        "start": 15.56,
+                        "end": 15.94
+                    },
+                    {
+                        "word": "undefined.",
+                        "start": 15.94,
+                        "end": 16.72
+                    },
+                    {
+                        "word": "they",
+                        "start": 17.08,
+                        "end": 17.6
+                    },
+                    {
+                        "word": "want",
+                        "start": 17.6,
+                        "end": 17.7
+                    },
+                    {
+                        "word": "a",
+                        "start": 17.7,
+                        "end": 17.82
+                    }
+                ]
+            },
+            {
+                "start": 17.82,
+                "end": 19.46,
+                "text": "complete system. so,",
+                "words": [
+                    {
+                        "word": "complete",
+                        "start": 17.82,
+                        "end": 18.06
+                    },
+                    {
+                        "word": "system.",
+                        "start": 18.06,
+                        "end": 18.5
+                    },
+                    {
+                        "word": "so,",
+                        "start": 18.5,
+                        "end": 19.44
+                    }
+                ]
+            },
+            {
+                "start": 19.46,
+                "end": 21.04,
+                "text": "they attempted to formally define",
+                "words": [
+                    {
+                        "word": "they",
+                        "start": 19.46,
+                        "end": 19.68
+                    },
+                    {
+                        "word": "attempted",
+                        "start": 19.68,
+                        "end": 20.0
+                    },
+                    {
+                        "word": "to",
+                        "start": 20.0,
+                        "end": 20.24
+                    },
+                    {
+                        "word": "formally",
+                        "start": 20.24,
+                        "end": 20.62
+                    },
+                    {
+                        "word": "define",
+                        "start": 20.62,
+                        "end": 21.04
+                    }
+                ]
+            },
+            {
+                "start": 21.04,
+                "end": 22.92,
+                "text": "and systematize this null point.",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 21.04,
+                        "end": 21.32
+                    },
+                    {
+                        "word": "systematize",
+                        "start": 21.32,
+                        "end": 21.88
+                    },
+                    {
+                        "word": "this",
+                        "start": 21.88,
+                        "end": 22.12
+                    },
+                    {
+                        "word": "null",
+                        "start": 22.12,
+                        "end": 22.4
+                    },
+                    {
+                        "word": "point.",
+                        "start": 22.4,
+                        "end": 22.7
+                    }
+                ]
+            },
+            {
+                "start": 22.92,
+                "end": 25.34,
+                "text": "okay, how? in doing so,",
+                "words": [
+                    {
+                        "word": "okay,",
+                        "start": 22.92,
+                        "end": 23.44
+                    },
+                    {
+                        "word": "how?",
+                        "start": 23.5,
+                        "end": 23.76
+                    },
+                    {
+                        "word": "in",
+                        "start": 24.1,
+                        "end": 24.62
+                    },
+                    {
+                        "word": "doing",
+                        "start": 24.62,
+                        "end": 24.84
+                    },
+                    {
+                        "word": "so,",
+                        "start": 24.84,
+                        "end": 25.2
+                    }
+                ]
+            },
+            {
+                "start": 25.34,
+                "end": 27.36,
+                "text": "they created bizarre algebraic",
+                "words": [
+                    {
+                        "word": "they",
+                        "start": 25.34,
+                        "end": 25.9
+                    },
+                    {
+                        "word": "created",
+                        "start": 25.9,
+                        "end": 26.26
+                    },
+                    {
+                        "word": "bizarre",
+                        "start": 26.26,
+                        "end": 26.66
+                    },
+                    {
+                        "word": "algebraic",
+                        "start": 26.66,
+                        "end": 27.36
+                    }
+                ]
+            },
+            {
+                "start": 27.36,
+                "end": 29.04,
+                "text": "structures known in the field as",
+                "words": [
+                    {
+                        "word": "structures",
+                        "start": 27.36,
+                        "end": 27.8
+                    },
+                    {
+                        "word": "known",
+                        "start": 27.8,
+                        "end": 28.22
+                    },
+                    {
+                        "word": "in",
+                        "start": 28.22,
+                        "end": 28.38
+                    },
+                    {
+                        "word": "the",
+                        "start": 28.38,
+                        "end": 28.46
+                    },
+                    {
+                        "word": "field",
+                        "start": 28.46,
+                        "end": 28.72
+                    },
+                    {
+                        "word": "as",
+                        "start": 28.72,
+                        "end": 29.04
+                    }
+                ]
+            },
+            {
+                "start": 29.04,
+                "end": 35.48,
+                "text": "wheel theory. standard arithmetic",
+                "words": [
+                    {
+                        "word": "wheel",
+                        "start": 29.04,
+                        "end": 29.62
+                    },
+                    {
+                        "word": "theory.",
+                        "start": 29.62,
+                        "end": 29.98
+                    },
+                    {
+                        "word": "standard",
+                        "start": 34.68,
+                        "end": 35.06
+                    },
+                    {
+                        "word": "arithmetic",
+                        "start": 35.06,
+                        "end": 35.48
+                    }
+                ]
+            },
+            {
+                "start": 35.48,
+                "end": 37.04,
+                "text": "is often described as a ring",
+                "words": [
+                    {
+                        "word": "is",
+                        "start": 35.48,
+                        "end": 35.76
+                    },
+                    {
+                        "word": "often",
+                        "start": 35.76,
+                        "end": 35.96
+                    },
+                    {
+                        "word": "described",
+                        "start": 35.96,
+                        "end": 36.3
+                    },
+                    {
+                        "word": "as",
+                        "start": 36.3,
+                        "end": 36.58
+                    },
+                    {
+                        "word": "a",
+                        "start": 36.58,
+                        "end": 36.72
+                    },
+                    {
+                        "word": "ring",
+                        "start": 36.72,
+                        "end": 37.04
+                    }
+                ]
+            },
+            {
+                "start": 37.04,
+                "end": 39.12,
+                "text": "or a field in abstract algebra.",
+                "words": [
+                    {
+                        "word": "or",
+                        "start": 37.04,
+                        "end": 37.32
+                    },
+                    {
+                        "word": "a",
+                        "start": 37.32,
+                        "end": 37.54
+                    },
+                    {
+                        "word": "field",
+                        "start": 37.54,
+                        "end": 37.78
+                    },
+                    {
+                        "word": "in",
+                        "start": 37.78,
+                        "end": 38.06
+                    },
+                    {
+                        "word": "abstract",
+                        "start": 38.06,
+                        "end": 38.44
+                    },
+                    {
+                        "word": "algebra.",
+                        "start": 38.44,
+                        "end": 38.94
+                    }
+                ]
+            },
+            {
+                "start": 39.12,
+                "end": 40.88,
+                "text": "right. wheel theory attempts to",
+                "words": [
+                    {
+                        "word": "right.",
+                        "start": 39.12,
+                        "end": 39.28
+                    },
+                    {
+                        "word": "wheel",
+                        "start": 39.28,
+                        "end": 40.0
+                    },
+                    {
+                        "word": "theory",
+                        "start": 40.0,
+                        "end": 40.32
+                    },
+                    {
+                        "word": "attempts",
+                        "start": 40.32,
+                        "end": 40.68
+                    },
+                    {
+                        "word": "to",
+                        "start": 40.68,
+                        "end": 40.88
+                    }
+                ]
+            },
+            {
+                "start": 40.88,
+                "end": 42.46,
+                "text": "extend these standard systems by",
+                "words": [
+                    {
+                        "word": "extend",
+                        "start": 40.88,
+                        "end": 41.28
+                    },
+                    {
+                        "word": "these",
+                        "start": 41.28,
+                        "end": 41.54
+                    },
+                    {
+                        "word": "standard",
+                        "start": 41.54,
+                        "end": 41.8
+                    },
+                    {
+                        "word": "systems",
+                        "start": 41.8,
+                        "end": 42.22
+                    },
+                    {
+                        "word": "by",
+                        "start": 42.22,
+                        "end": 42.46
+                    }
+                ]
+            },
+            {
+                "start": 42.46,
+                "end": 44.08,
+                "text": "assigning a very specific,",
+                "words": [
+                    {
+                        "word": "assigning",
+                        "start": 42.46,
+                        "end": 42.84
+                    },
+                    {
+                        "word": "a",
+                        "start": 42.84,
+                        "end": 43.0
+                    },
+                    {
+                        "word": "very",
+                        "start": 43.0,
+                        "end": 43.2
+                    },
+                    {
+                        "word": "specific,",
+                        "start": 43.2,
+                        "end": 43.82
+                    }
+                ]
+            },
+            {
+                "start": 44.08,
+                "end": 45.94,
+                "text": "explicit mathematical symbol to",
+                "words": [
+                    {
+                        "word": "explicit",
+                        "start": 44.08,
+                        "end": 44.84
+                    },
+                    {
+                        "word": "mathematical",
+                        "start": 44.84,
+                        "end": 45.24
+                    },
+                    {
+                        "word": "symbol",
+                        "start": 45.24,
+                        "end": 45.76
+                    },
+                    {
+                        "word": "to",
+                        "start": 45.76,
+                        "end": 45.94
+                    }
+                ]
+            },
+            {
+                "start": 45.94,
+                "end": 48.34,
+                "text": "this nullity. this zero divided by",
+                "words": [
+                    {
+                        "word": "this",
+                        "start": 45.94,
+                        "end": 46.16
+                    },
+                    {
+                        "word": "nullity.",
+                        "start": 46.16,
+                        "end": 46.64
+                    },
+                    {
+                        "word": "this",
+                        "start": 46.96,
+                        "end": 47.28
+                    },
+                    {
+                        "word": "zero",
+                        "start": 47.28,
+                        "end": 47.84
+                    },
+                    {
+                        "word": "divided",
+                        "start": 47.84,
+                        "end": 48.16
+                    },
+                    {
+                        "word": "by",
+                        "start": 48.16,
+                        "end": 48.34
+                    }
+                ]
+            },
+            {
+                "start": 48.34,
+                "end": 49.84,
+                "text": "zero state. so,",
+                "words": [
+                    {
+                        "word": "zero",
+                        "start": 48.34,
+                        "end": 48.6
+                    },
+                    {
+                        "word": "state.",
+                        "start": 48.6,
+                        "end": 48.9
+                    },
+                    {
+                        "word": "so,",
+                        "start": 49.24,
+                        "end": 49.78
+                    }
+                ]
+            },
+            {
+                "start": 49.84,
+                "end": 50.68,
+                "text": "they just give it a name",
+                "words": [
+                    {
+                        "word": "they",
+                        "start": 49.84,
+                        "end": 49.88
+                    },
+                    {
+                        "word": "just",
+                        "start": 49.88,
+                        "end": 50.04
+                    },
+                    {
+                        "word": "give",
+                        "start": 50.04,
+                        "end": 50.18
+                    },
+                    {
+                        "word": "it",
+                        "start": 50.18,
+                        "end": 50.28
+                    },
+                    {
+                        "word": "a",
+                        "start": 50.28,
+                        "end": 50.38
+                    },
+                    {
+                        "word": "name",
+                        "start": 50.38,
+                        "end": 50.68
+                    }
+                ]
+            },
+            {
+                "start": 50.68,
+                "end": 51.94,
+                "text": "and pretend it works?",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 50.68,
+                        "end": 50.88
+                    },
+                    {
+                        "word": "pretend",
+                        "start": 50.88,
+                        "end": 51.16
+                    },
+                    {
+                        "word": "it",
+                        "start": 51.16,
+                        "end": 51.3
+                    },
+                    {
+                        "word": "works?",
+                        "start": 51.3,
+                        "end": 51.58
+                    }
+                ]
+            },
+            {
+                "start": 51.94,
+                "end": 54.06,
+                "text": "essentially, yes. it tries to",
+                "words": [
+                    {
+                        "word": "essentially,",
+                        "start": 51.94,
+                        "end": 52.52
+                    },
+                    {
+                        "word": "yes.",
+                        "start": 52.68,
+                        "end": 52.9
+                    },
+                    {
+                        "word": "it",
+                        "start": 53.38,
+                        "end": 53.72
+                    },
+                    {
+                        "word": "tries",
+                        "start": 53.72,
+                        "end": 53.92
+                    },
+                    {
+                        "word": "to",
+                        "start": 53.92,
+                        "end": 54.06
+                    }
+                ]
+            },
+            {
+                "start": 54.06,
+                "end": 55.26,
+                "text": "welcome the null point into the",
+                "words": [
+                    {
+                        "word": "welcome",
+                        "start": 54.06,
+                        "end": 54.3
+                    },
+                    {
+                        "word": "the",
+                        "start": 54.3,
+                        "end": 54.48
+                    },
+                    {
+                        "word": "null",
+                        "start": 54.48,
+                        "end": 54.64
+                    },
+                    {
+                        "word": "point",
+                        "start": 54.64,
+                        "end": 54.9
+                    },
+                    {
+                        "word": "into",
+                        "start": 54.9,
+                        "end": 55.12
+                    },
+                    {
+                        "word": "the",
+                        "start": 55.12,
+                        "end": 55.26
+                    }
+                ]
+            },
+            {
+                "start": 55.26,
+                "end": 56.36,
+                "text": "family of numbers.",
+                "words": [
+                    {
+                        "word": "family",
+                        "start": 55.26,
+                        "end": 55.56
+                    },
+                    {
+                        "word": "of",
+                        "start": 55.56,
+                        "end": 55.74
+                    },
+                    {
+                        "word": "numbers.",
+                        "start": 55.74,
+                        "end": 56.12
+                    }
+                ]
+            },
+            {
+                "start": 56.36,
+                "end": 57.88,
+                "text": "but treating the null point as",
+                "words": [
+                    {
+                        "word": "but",
+                        "start": 56.36,
+                        "end": 56.8
+                    },
+                    {
+                        "word": "treating",
+                        "start": 56.8,
+                        "end": 57.12
+                    },
+                    {
+                        "word": "the",
+                        "start": 57.12,
+                        "end": 57.3
+                    },
+                    {
+                        "word": "null",
+                        "start": 57.3,
+                        "end": 57.44
+                    },
+                    {
+                        "word": "point",
+                        "start": 57.44,
+                        "end": 57.68
+                    },
+                    {
+                        "word": "as",
+                        "start": 57.68,
+                        "end": 57.88
+                    }
+                ]
+            },
+            {
+                "start": 57.88,
+                "end": 59.6,
+                "text": "a determinate, assignable value",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 57.88,
+                        "end": 57.98
+                    },
+                    {
+                        "word": "determinate,",
+                        "start": 57.98,
+                        "end": 58.56
+                    },
+                    {
+                        "word": "assignable",
+                        "start": 58.74,
+                        "end": 59.22
+                    },
+                    {
+                        "word": "value",
+                        "start": 59.22,
+                        "end": 59.6
+                    }
+                ]
+            },
+            {
+                "start": 59.6,
+                "end": 61.28,
+                "text": "comes at a massive,",
+                "words": [
+                    {
+                        "word": "comes",
+                        "start": 59.6,
+                        "end": 60.16
+                    },
+                    {
+                        "word": "at",
+                        "start": 60.16,
+                        "end": 60.32
+                    },
+                    {
+                        "word": "a",
+                        "start": 60.32,
+                        "end": 60.44
+                    },
+                    {
+                        "word": "massive,",
+                        "start": 60.44,
+                        "end": 60.96
+                    }
+                ]
+            },
+            {
+                "start": 61.28,
+                "end": 63.32,
+                "text": "catastrophic logical cost to",
+                "words": [
+                    {
+                        "word": "catastrophic",
+                        "start": 61.28,
+                        "end": 61.92
+                    },
+                    {
+                        "word": "logical",
+                        "start": 61.92,
+                        "end": 62.26
+                    },
+                    {
+                        "word": "cost",
+                        "start": 62.26,
+                        "end": 62.72
+                    },
+                    {
+                        "word": "to",
+                        "start": 62.72,
+                        "end": 63.32
+                    }
+                ]
+            },
+            {
+                "start": 63.32,
+                "end": 65.34,
+                "text": "everything else. what happens?",
+                "words": [
+                    {
+                        "word": "everything",
+                        "start": 63.32,
+                        "end": 63.74
+                    },
+                    {
+                        "word": "else.",
+                        "start": 63.74,
+                        "end": 64.06
+                    },
+                    {
+                        "word": "what",
+                        "start": 64.46,
+                        "end": 65.02
+                    },
+                    {
+                        "word": "happens?",
+                        "start": 65.02,
+                        "end": 65.34
+                    }
+                ]
+            },
+            {
+                "start": 65.34,
+                "end": 67.62,
+                "text": "when you violently force nullity",
+                "words": [
+                    {
+                        "word": "when",
+                        "start": 65.34,
+                        "end": 66.18
+                    },
+                    {
+                        "word": "you",
+                        "start": 66.18,
+                        "end": 66.32
+                    },
+                    {
+                        "word": "violently",
+                        "start": 66.32,
+                        "end": 66.76
+                    },
+                    {
+                        "word": "force",
+                        "start": 66.76,
+                        "end": 67.18
+                    },
+                    {
+                        "word": "nullity",
+                        "start": 67.18,
+                        "end": 67.62
+                    }
+                ]
+            },
+            {
+                "start": 67.62,
+                "end": 68.94,
+                "text": "to exist within the mathematical",
+                "words": [
+                    {
+                        "word": "to",
+                        "start": 67.62,
+                        "end": 67.8
+                    },
+                    {
+                        "word": "exist",
+                        "start": 67.8,
+                        "end": 68.18
+                    },
+                    {
+                        "word": "within",
+                        "start": 68.18,
+                        "end": 68.42
+                    },
+                    {
+                        "word": "the",
+                        "start": 68.42,
+                        "end": 68.58
+                    },
+                    {
+                        "word": "mathematical",
+                        "start": 68.58,
+                        "end": 68.94
+                    }
+                ]
+            },
+            {
+                "start": 68.94,
+                "end": 70.98,
+                "text": "system, the foundational rules of",
+                "words": [
+                    {
+                        "word": "system,",
+                        "start": 68.94,
+                        "end": 69.46
+                    },
+                    {
+                        "word": "the",
+                        "start": 69.78,
+                        "end": 70.12
+                    },
+                    {
+                        "word": "foundational",
+                        "start": 70.12,
+                        "end": 70.5
+                    },
+                    {
+                        "word": "rules",
+                        "start": 70.5,
+                        "end": 70.82
+                    },
+                    {
+                        "word": "of",
+                        "start": 70.82,
+                        "end": 70.98
+                    }
+                ]
+            },
+            {
+                "start": 70.98,
+                "end": 74.0,
+                "text": "arithmetic completely shatter.",
+                "words": [
+                    {
+                        "word": "arithmetic",
+                        "start": 70.98,
+                        "end": 71.4
+                    },
+                    {
+                        "word": "completely",
+                        "start": 71.4,
+                        "end": 72.38
+                    },
+                    {
+                        "word": "shatter.",
+                        "start": 72.38,
+                        "end": 72.76
+                    }
+                ]
+            },
+            {
+                "start": 74.0,
+                "end": 75.04,
+                "text": "here's where it gets really",
+                "words": [
+                    {
+                        "word": "here's",
+                        "start": 74.0,
+                        "end": 74.48
+                    },
+                    {
+                        "word": "where",
+                        "start": 74.48,
+                        "end": 74.6
+                    },
+                    {
+                        "word": "it",
+                        "start": 74.6,
+                        "end": 74.68
+                    },
+                    {
+                        "word": "gets",
+                        "start": 74.68,
+                        "end": 74.82
+                    },
+                    {
+                        "word": "really",
+                        "start": 74.82,
+                        "end": 75.04
+                    }
+                ]
+            },
+            {
+                "start": 75.04,
+                "end": 76.44,
+                "text": "interesting. i want to break down",
+                "words": [
+                    {
+                        "word": "interesting.",
+                        "start": 75.04,
+                        "end": 75.42
+                    },
+                    {
+                        "word": "i",
+                        "start": 75.66,
+                        "end": 75.9
+                    },
+                    {
+                        "word": "want",
+                        "start": 75.9,
+                        "end": 76.02
+                    },
+                    {
+                        "word": "to",
+                        "start": 76.02,
+                        "end": 76.1
+                    },
+                    {
+                        "word": "break",
+                        "start": 76.1,
+                        "end": 76.28
+                    },
+                    {
+                        "word": "down",
+                        "start": 76.28,
+                        "end": 76.44
+                    }
+                ]
+            },
+            {
+                "start": 76.44,
+                "end": 77.4,
+                "text": "exactly what shatters,",
+                "words": [
+                    {
+                        "word": "exactly",
+                        "start": 76.44,
+                        "end": 76.82
+                    },
+                    {
+                        "word": "what",
+                        "start": 76.82,
+                        "end": 77.0
+                    },
+                    {
+                        "word": "shatters,",
+                        "start": 77.0,
+                        "end": 77.36
+                    }
+                ]
+            },
+            {
+                "start": 77.4,
+                "end": 79.02,
+                "text": "because this is where the theory",
+                "words": [
+                    {
+                        "word": "because",
+                        "start": 77.4,
+                        "end": 77.78
+                    },
+                    {
+                        "word": "this",
+                        "start": 77.78,
+                        "end": 78.3
+                    },
+                    {
+                        "word": "is",
+                        "start": 78.3,
+                        "end": 78.5
+                    },
+                    {
+                        "word": "where",
+                        "start": 78.5,
+                        "end": 78.64
+                    },
+                    {
+                        "word": "the",
+                        "start": 78.64,
+                        "end": 78.8
+                    },
+                    {
+                        "word": "theory",
+                        "start": 78.8,
+                        "end": 79.02
+                    }
+                ]
+            },
+            {
+                "start": 79.02,
+                "end": 80.48,
+                "text": "actually hits the road.",
+                "words": [
+                    {
+                        "word": "actually",
+                        "start": 79.02,
+                        "end": 79.34
+                    },
+                    {
+                        "word": "hits",
+                        "start": 79.34,
+                        "end": 79.56
+                    },
+                    {
+                        "word": "the",
+                        "start": 79.56,
+                        "end": 79.68
+                    },
+                    {
+                        "word": "road.",
+                        "start": 79.68,
+                        "end": 79.92
+                    }
+                ]
+            },
+            {
+                "start": 80.48,
+                "end": 82.26,
+                "text": "we talked about balancing a pencil",
+                "words": [
+                    {
+                        "word": "we",
+                        "start": 80.48,
+                        "end": 80.96
+                    },
+                    {
+                        "word": "talked",
+                        "start": 80.96,
+                        "end": 81.2
+                    },
+                    {
+                        "word": "about",
+                        "start": 81.2,
+                        "end": 81.44
+                    },
+                    {
+                        "word": "balancing",
+                        "start": 81.44,
+                        "end": 81.86
+                    },
+                    {
+                        "word": "a",
+                        "start": 81.86,
+                        "end": 82.02
+                    },
+                    {
+                        "word": "pencil",
+                        "start": 82.02,
+                        "end": 82.26
+                    }
+                ]
+            },
+            {
+                "start": 82.26,
+                "end": 83.48,
+                "text": "in an earthquake in our notes,",
+                "words": [
+                    {
+                        "word": "in",
+                        "start": 82.26,
+                        "end": 82.42
+                    },
+                    {
+                        "word": "an",
+                        "start": 82.42,
+                        "end": 82.54
+                    },
+                    {
+                        "word": "earthquake",
+                        "start": 82.54,
+                        "end": 82.86
+                    },
+                    {
+                        "word": "in",
+                        "start": 82.86,
+                        "end": 83.06
+                    },
+                    {
+                        "word": "our",
+                        "start": 83.06,
+                        "end": 83.16
+                    },
+                    {
+                        "word": "notes,",
+                        "start": 83.16,
+                        "end": 83.42
+                    }
+                ]
+            },
+            {
+                "start": 83.48,
+                "end": 84.82,
+                "text": "but let's look at the actual",
+                "words": [
+                    {
+                        "word": "but",
+                        "start": 83.48,
+                        "end": 83.9
+                    },
+                    {
+                        "word": "let's",
+                        "start": 83.9,
+                        "end": 84.12
+                    },
+                    {
+                        "word": "look",
+                        "start": 84.12,
+                        "end": 84.26
+                    },
+                    {
+                        "word": "at",
+                        "start": 84.26,
+                        "end": 84.36
+                    },
+                    {
+                        "word": "the",
+                        "start": 84.36,
+                        "end": 84.46
+                    },
+                    {
+                        "word": "actual",
+                        "start": 84.46,
+                        "end": 84.82
+                    }
+                ]
+            },
+            {
+                "start": 84.82,
+                "end": 85.92,
+                "text": "mechanism of the math.",
+                "words": [
+                    {
+                        "word": "mechanism",
+                        "start": 84.82,
+                        "end": 85.24
+                    },
+                    {
+                        "word": "of",
+                        "start": 85.24,
+                        "end": 85.46
+                    },
+                    {
+                        "word": "the",
+                        "start": 85.46,
+                        "end": 85.56
+                    },
+                    {
+                        "word": "math.",
+                        "start": 85.56,
+                        "end": 85.8
+                    }
+                ]
+            },
+            {
+                "start": 85.92,
+                "end": 86.46,
+                "text": "let's do it.",
+                "words": [
+                    {
+                        "word": "let's",
+                        "start": 85.92,
+                        "end": 86.2
+                    },
+                    {
+                        "word": "do",
+                        "start": 86.2,
+                        "end": 86.32
+                    },
+                    {
+                        "word": "it.",
+                        "start": 86.32,
+                        "end": 86.46
+                    }
+                ]
+            },
+            {
+                "start": 86.46,
+                "end": 88.42,
+                "text": "by forcing this nullity to be",
+                "words": [
+                    {
+                        "word": "by",
+                        "start": 86.46,
+                        "end": 87.24
+                    },
+                    {
+                        "word": "forcing",
+                        "start": 87.24,
+                        "end": 87.64
+                    },
+                    {
+                        "word": "this",
+                        "start": 87.64,
+                        "end": 87.82
+                    },
+                    {
+                        "word": "nullity",
+                        "start": 87.82,
+                        "end": 88.18
+                    },
+                    {
+                        "word": "to",
+                        "start": 88.18,
+                        "end": 88.32
+                    },
+                    {
+                        "word": "be",
+                        "start": 88.32,
+                        "end": 88.42
+                    }
+                ]
+            },
+            {
+                "start": 88.42,
+                "end": 89.54,
+                "text": "a real number,",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 88.42,
+                        "end": 88.56
+                    },
+                    {
+                        "word": "real",
+                        "start": 88.56,
+                        "end": 88.84
+                    },
+                    {
+                        "word": "number,",
+                        "start": 88.84,
+                        "end": 89.2
+                    }
+                ]
+            },
+            {
+                "start": 89.54,
+                "end": 90.84,
+                "text": "wheel theory fundamentally",
+                "words": [
+                    {
+                        "word": "wheel",
+                        "start": 89.54,
+                        "end": 89.7
+                    },
+                    {
+                        "word": "theory",
+                        "start": 89.7,
+                        "end": 90.02
+                    },
+                    {
+                        "word": "fundamentally",
+                        "start": 90.02,
+                        "end": 90.84
+                    }
+                ]
+            },
+            {
+                "start": 90.84,
+                "end": 92.22,
+                "text": "destroys the distributive",
+                "words": [
+                    {
+                        "word": "destroys",
+                        "start": 90.84,
+                        "end": 91.42
+                    },
+                    {
+                        "word": "the",
+                        "start": 91.42,
+                        "end": 91.72
+                    },
+                    {
+                        "word": "distributive",
+                        "start": 91.72,
+                        "end": 92.22
+                    }
+                ]
+            },
+            {
+                "start": 92.22,
+                "end": 94.16,
+                "text": "property. yes. the most basic",
+                "words": [
+                    {
+                        "word": "property.",
+                        "start": 92.22,
+                        "end": 92.58
+                    },
+                    {
+                        "word": "yes.",
+                        "start": 92.82,
+                        "end": 93.02
+                    },
+                    {
+                        "word": "the",
+                        "start": 93.28,
+                        "end": 93.76
+                    },
+                    {
+                        "word": "most",
+                        "start": 93.76,
+                        "end": 93.92
+                    },
+                    {
+                        "word": "basic",
+                        "start": 93.92,
+                        "end": 94.16
+                    }
+                ]
+            },
+            {
+                "start": 94.16,
+                "end": 95.94,
+                "text": "rule. now, for anyone who hasn't",
+                "words": [
+                    {
+                        "word": "rule.",
+                        "start": 94.16,
+                        "end": 94.38
+                    },
+                    {
+                        "word": "now,",
+                        "start": 94.64,
+                        "end": 95.08
+                    },
+                    {
+                        "word": "for",
+                        "start": 95.24,
+                        "end": 95.34
+                    },
+                    {
+                        "word": "anyone",
+                        "start": 95.34,
+                        "end": 95.56
+                    },
+                    {
+                        "word": "who",
+                        "start": 95.56,
+                        "end": 95.72
+                    },
+                    {
+                        "word": "hasn't",
+                        "start": 95.72,
+                        "end": 95.94
+                    }
+                ]
+            },
+            {
+                "start": 95.94,
+                "end": 97.24,
+                "text": "taken algebra in a while,",
+                "words": [
+                    {
+                        "word": "taken",
+                        "start": 95.94,
+                        "end": 96.14
+                    },
+                    {
+                        "word": "algebra",
+                        "start": 96.14,
+                        "end": 96.48
+                    },
+                    {
+                        "word": "in",
+                        "start": 96.48,
+                        "end": 96.66
+                    },
+                    {
+                        "word": "a",
+                        "start": 96.66,
+                        "end": 96.72
+                    },
+                    {
+                        "word": "while,",
+                        "start": 96.72,
+                        "end": 96.94
+                    }
+                ]
+            },
+            {
+                "start": 97.24,
+                "end": 98.7,
+                "text": "the distributive property is the",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 97.24,
+                        "end": 97.46
+                    },
+                    {
+                        "word": "distributive",
+                        "start": 97.46,
+                        "end": 97.92
+                    },
+                    {
+                        "word": "property",
+                        "start": 97.92,
+                        "end": 98.3
+                    },
+                    {
+                        "word": "is",
+                        "start": 98.3,
+                        "end": 98.56
+                    },
+                    {
+                        "word": "the",
+                        "start": 98.56,
+                        "end": 98.7
+                    }
+                ]
+            },
+            {
+                "start": 98.7,
+                "end": 101.22,
+                "text": "basic bedrock rule of math that",
+                "words": [
+                    {
+                        "word": "basic",
+                        "start": 98.7,
+                        "end": 99.14
+                    },
+                    {
+                        "word": "bedrock",
+                        "start": 99.14,
+                        "end": 100.18
+                    },
+                    {
+                        "word": "rule",
+                        "start": 100.18,
+                        "end": 100.56
+                    },
+                    {
+                        "word": "of",
+                        "start": 100.56,
+                        "end": 100.76
+                    },
+                    {
+                        "word": "math",
+                        "start": 100.76,
+                        "end": 101.0
+                    },
+                    {
+                        "word": "that",
+                        "start": 101.0,
+                        "end": 101.22
+                    }
+                ]
+            },
+            {
+                "start": 101.22,
+                "end": 102.86,
+                "text": "lets us group things together.",
+                "words": [
+                    {
+                        "word": "lets",
+                        "start": 101.22,
+                        "end": 101.4
+                    },
+                    {
+                        "word": "us",
+                        "start": 101.4,
+                        "end": 101.56
+                    },
+                    {
+                        "word": "group",
+                        "start": 101.56,
+                        "end": 101.8
+                    },
+                    {
+                        "word": "things",
+                        "start": 101.8,
+                        "end": 102.04
+                    },
+                    {
+                        "word": "together.",
+                        "start": 102.04,
+                        "end": 102.32
+                    }
+                ]
+            },
+            {
+                "start": 102.86,
+                "end": 104.36,
+                "text": "it is the rule that says",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 102.86,
+                        "end": 103.34
+                    },
+                    {
+                        "word": "is",
+                        "start": 103.34,
+                        "end": 103.48
+                    },
+                    {
+                        "word": "the",
+                        "start": 103.48,
+                        "end": 103.62
+                    },
+                    {
+                        "word": "rule",
+                        "start": 103.62,
+                        "end": 103.82
+                    },
+                    {
+                        "word": "that",
+                        "start": 103.82,
+                        "end": 104.0
+                    },
+                    {
+                        "word": "says",
+                        "start": 104.0,
+                        "end": 104.36
+                    }
+                ]
+            },
+            {
+                "start": 104.36,
+                "end": 107.08,
+                "text": "a times the group of b",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 104.36,
+                        "end": 104.92
+                    },
+                    {
+                        "word": "times",
+                        "start": 104.92,
+                        "end": 106.22
+                    },
+                    {
+                        "word": "the",
+                        "start": 106.22,
+                        "end": 106.48
+                    },
+                    {
+                        "word": "group",
+                        "start": 106.48,
+                        "end": 106.74
+                    },
+                    {
+                        "word": "of",
+                        "start": 106.74,
+                        "end": 106.94
+                    },
+                    {
+                        "word": "b",
+                        "start": 106.94,
+                        "end": 107.08
+                    }
+                ]
+            },
+            {
+                "start": 107.08,
+                "end": 108.56,
+                "text": "plus c is exactly the same",
+                "words": [
+                    {
+                        "word": "plus",
+                        "start": 107.08,
+                        "end": 107.26
+                    },
+                    {
+                        "word": "c",
+                        "start": 107.26,
+                        "end": 107.48
+                    },
+                    {
+                        "word": "is",
+                        "start": 107.48,
+                        "end": 107.72
+                    },
+                    {
+                        "word": "exactly",
+                        "start": 107.72,
+                        "end": 108.12
+                    },
+                    {
+                        "word": "the",
+                        "start": 108.12,
+                        "end": 108.34
+                    },
+                    {
+                        "word": "same",
+                        "start": 108.34,
+                        "end": 108.56
+                    }
+                ]
+            },
+            {
+                "start": 108.56,
+                "end": 110.46,
+                "text": "as a times b plus a",
+                "words": [
+                    {
+                        "word": "as",
+                        "start": 108.56,
+                        "end": 108.78
+                    },
+                    {
+                        "word": "a",
+                        "start": 108.78,
+                        "end": 109.04
+                    },
+                    {
+                        "word": "times",
+                        "start": 109.04,
+                        "end": 109.32
+                    },
+                    {
+                        "word": "b",
+                        "start": 109.32,
+                        "end": 109.58
+                    },
+                    {
+                        "word": "plus",
+                        "start": 109.58,
+                        "end": 110.02
+                    },
+                    {
+                        "word": "a",
+                        "start": 110.02,
+                        "end": 110.46
+                    }
+                ]
+            },
+            {
+                "start": 110.46,
+                "end": 111.98,
+                "text": "times c. precisely.",
+                "words": [
+                    {
+                        "word": "times",
+                        "start": 110.46,
+                        "end": 110.68
+                    },
+                    {
+                        "word": "c.",
+                        "start": 110.68,
+                        "end": 110.94
+                    },
+                    {
+                        "word": "precisely.",
+                        "start": 111.24,
+                        "end": 111.72
+                    }
+                ]
+            },
+            {
+                "start": 111.98,
+                "end": 113.5,
+                "text": "it is the glue that holds",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 111.98,
+                        "end": 112.42
+                    },
+                    {
+                        "word": "is",
+                        "start": 112.42,
+                        "end": 112.52
+                    },
+                    {
+                        "word": "the",
+                        "start": 112.52,
+                        "end": 112.68
+                    },
+                    {
+                        "word": "glue",
+                        "start": 112.68,
+                        "end": 113.02
+                    },
+                    {
+                        "word": "that",
+                        "start": 113.02,
+                        "end": 113.26
+                    },
+                    {
+                        "word": "holds",
+                        "start": 113.26,
+                        "end": 113.5
+                    }
+                ]
+            },
+            {
+                "start": 113.5,
+                "end": 114.94,
+                "text": "complex arithmetic together.",
+                "words": [
+                    {
+                        "word": "complex",
+                        "start": 113.5,
+                        "end": 113.9
+                    },
+                    {
+                        "word": "arithmetic",
+                        "start": 113.9,
+                        "end": 114.3
+                    },
+                    {
+                        "word": "together.",
+                        "start": 114.3,
+                        "end": 114.72
+                    }
+                ]
+            },
+            {
+                "start": 114.94,
+                "end": 116.52,
+                "text": "right. and to show why losing",
+                "words": [
+                    {
+                        "word": "right.",
+                        "start": 114.94,
+                        "end": 115.12
+                    },
+                    {
+                        "word": "and",
+                        "start": 115.38,
+                        "end": 115.82
+                    },
+                    {
+                        "word": "to",
+                        "start": 115.82,
+                        "end": 115.92
+                    },
+                    {
+                        "word": "show",
+                        "start": 115.92,
+                        "end": 116.08
+                    },
+                    {
+                        "word": "why",
+                        "start": 116.08,
+                        "end": 116.24
+                    },
+                    {
+                        "word": "losing",
+                        "start": 116.24,
+                        "end": 116.52
+                    }
+                ]
+            },
+            {
+                "start": 116.52,
+                "end": 117.54,
+                "text": "this is insane,",
+                "words": [
+                    {
+                        "word": "this",
+                        "start": 116.52,
+                        "end": 116.74
+                    },
+                    {
+                        "word": "is",
+                        "start": 116.74,
+                        "end": 116.88
+                    },
+                    {
+                        "word": "insane,",
+                        "start": 116.88,
+                        "end": 117.32
+                    }
+                ]
+            },
+            {
+                "start": 117.54,
+                "end": 118.64,
+                "text": "imagine going to the grocery",
+                "words": [
+                    {
+                        "word": "imagine",
+                        "start": 117.54,
+                        "end": 117.84
+                    },
+                    {
+                        "word": "going",
+                        "start": 117.84,
+                        "end": 118.06
+                    },
+                    {
+                        "word": "to",
+                        "start": 118.06,
+                        "end": 118.18
+                    },
+                    {
+                        "word": "the",
+                        "start": 118.18,
+                        "end": 118.28
+                    },
+                    {
+                        "word": "grocery",
+                        "start": 118.28,
+                        "end": 118.64
+                    }
+                ]
+            },
+            {
+                "start": 118.64,
+                "end": 120.1,
+                "text": "store. okay, grocery store.",
+                "words": [
+                    {
+                        "word": "store.",
+                        "start": 118.64,
+                        "end": 119.0
+                    },
+                    {
+                        "word": "okay,",
+                        "start": 119.14,
+                        "end": 119.36
+                    },
+                    {
+                        "word": "grocery",
+                        "start": 119.42,
+                        "end": 119.64
+                    },
+                    {
+                        "word": "store.",
+                        "start": 119.64,
+                        "end": 119.92
+                    }
+                ]
+            },
+            {
+                "start": 120.1,
+                "end": 121.74,
+                "text": "you buy two bags.",
+                "words": [
+                    {
+                        "word": "you",
+                        "start": 120.1,
+                        "end": 120.34
+                    },
+                    {
+                        "word": "buy",
+                        "start": 120.34,
+                        "end": 120.52
+                    },
+                    {
+                        "word": "two",
+                        "start": 120.52,
+                        "end": 120.86
+                    },
+                    {
+                        "word": "bags.",
+                        "start": 120.86,
+                        "end": 121.22
+                    }
+                ]
+            },
+            {
+                "start": 121.74,
+                "end": 123.2,
+                "text": "inside each bag is one apple",
+                "words": [
+                    {
+                        "word": "inside",
+                        "start": 121.74,
+                        "end": 122.04
+                    },
+                    {
+                        "word": "each",
+                        "start": 122.04,
+                        "end": 122.34
+                    },
+                    {
+                        "word": "bag",
+                        "start": 122.34,
+                        "end": 122.58
+                    },
+                    {
+                        "word": "is",
+                        "start": 122.58,
+                        "end": 122.76
+                    },
+                    {
+                        "word": "one",
+                        "start": 122.76,
+                        "end": 122.98
+                    },
+                    {
+                        "word": "apple",
+                        "start": 122.98,
+                        "end": 123.2
+                    }
+                ]
+            },
+            {
+                "start": 123.2,
+                "end": 123.76,
+                "text": "and one orange.",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 123.2,
+                        "end": 123.32
+                    },
+                    {
+                        "word": "one",
+                        "start": 123.32,
+                        "end": 123.48
+                    },
+                    {
+                        "word": "orange.",
+                        "start": 123.48,
+                        "end": 123.76
+                    }
+                ]
+            },
+            {
+                "start": 123.76,
+                "end": 125.86,
+                "text": "the distributive property is the",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 123.76,
+                        "end": 124.54
+                    },
+                    {
+                        "word": "distributive",
+                        "start": 124.54,
+                        "end": 125.04
+                    },
+                    {
+                        "word": "property",
+                        "start": 125.04,
+                        "end": 125.4
+                    },
+                    {
+                        "word": "is",
+                        "start": 125.4,
+                        "end": 125.72
+                    },
+                    {
+                        "word": "the",
+                        "start": 125.72,
+                        "end": 125.86
+                    }
+                ]
+            },
+            {
+                "start": 125.86,
+                "end": 127.28,
+                "text": "logic that guarantees you can",
+                "words": [
+                    {
+                        "word": "logic",
+                        "start": 125.86,
+                        "end": 126.2
+                    },
+                    {
+                        "word": "that",
+                        "start": 126.2,
+                        "end": 126.4
+                    },
+                    {
+                        "word": "guarantees",
+                        "start": 126.4,
+                        "end": 126.88
+                    },
+                    {
+                        "word": "you",
+                        "start": 126.88,
+                        "end": 127.14
+                    },
+                    {
+                        "word": "can",
+                        "start": 127.14,
+                        "end": 127.28
+                    }
+                ]
+            },
+            {
+                "start": 127.28,
+                "end": 129.32,
+                "text": "unpack those bags and know you",
+                "words": [
+                    {
+                        "word": "unpack",
+                        "start": 127.28,
+                        "end": 127.66
+                    },
+                    {
+                        "word": "those",
+                        "start": 127.66,
+                        "end": 127.98
+                    },
+                    {
+                        "word": "bags",
+                        "start": 127.98,
+                        "end": 128.34
+                    },
+                    {
+                        "word": "and",
+                        "start": 128.34,
+                        "end": 129.02
+                    },
+                    {
+                        "word": "know",
+                        "start": 129.02,
+                        "end": 129.18
+                    },
+                    {
+                        "word": "you",
+                        "start": 129.18,
+                        "end": 129.32
+                    }
+                ]
+            },
+            {
+                "start": 129.32,
+                "end": 131.26,
+                "text": "have two apples and two oranges.",
+                "words": [
+                    {
+                        "word": "have",
+                        "start": 129.32,
+                        "end": 129.5
+                    },
+                    {
+                        "word": "two",
+                        "start": 129.5,
+                        "end": 129.72
+                    },
+                    {
+                        "word": "apples",
+                        "start": 129.72,
+                        "end": 130.06
+                    },
+                    {
+                        "word": "and",
+                        "start": 130.06,
+                        "end": 130.3
+                    },
+                    {
+                        "word": "two",
+                        "start": 130.3,
+                        "end": 130.5
+                    },
+                    {
+                        "word": "oranges.",
+                        "start": 130.5,
+                        "end": 130.88
+                    }
+                ]
+            },
+            {
+                "start": 131.26,
+                "end": 133.68,
+                "text": "it is basic physical counting.",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 131.26,
+                        "end": 131.8
+                    },
+                    {
+                        "word": "is",
+                        "start": 131.8,
+                        "end": 131.92
+                    },
+                    {
+                        "word": "basic",
+                        "start": 131.92,
+                        "end": 132.4
+                    },
+                    {
+                        "word": "physical",
+                        "start": 132.4,
+                        "end": 133.0
+                    },
+                    {
+                        "word": "counting.",
+                        "start": 133.0,
+                        "end": 133.48
+                    }
+                ]
+            },
+            {
+                "start": 133.68,
+                "end": 135.14,
+                "text": "the most fundamental math we do.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 133.68,
+                        "end": 133.94
+                    },
+                    {
+                        "word": "most",
+                        "start": 133.94,
+                        "end": 134.12
+                    },
+                    {
+                        "word": "fundamental",
+                        "start": 134.12,
+                        "end": 134.5
+                    },
+                    {
+                        "word": "math",
+                        "start": 134.5,
+                        "end": 134.8
+                    },
+                    {
+                        "word": "we",
+                        "start": 134.8,
+                        "end": 134.96
+                    },
+                    {
+                        "word": "do.",
+                        "start": 134.96,
+                        "end": 135.14
+                    }
+                ]
+            },
+            {
+                "start": 135.14,
+                "end": 137.04,
+                "text": "the foundation collapses entirely.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 135.14,
+                        "end": 135.56
+                    },
+                    {
+                        "word": "foundation",
+                        "start": 135.56,
+                        "end": 135.92
+                    },
+                    {
+                        "word": "collapses",
+                        "start": 135.92,
+                        "end": 136.38
+                    },
+                    {
+                        "word": "entirely.",
+                        "start": 136.38,
+                        "end": 136.78
+                    }
+                ]
+            },
+            {
+                "start": 137.04,
+                "end": 138.9,
+                "text": "he really highlights how dangerous",
+                "words": [
+                    {
+                        "word": "he",
+                        "start": 137.04,
+                        "end": 137.32
+                    },
+                    {
+                        "word": "really",
+                        "start": 137.32,
+                        "end": 137.6
+                    },
+                    {
+                        "word": "highlights",
+                        "start": 137.6,
+                        "end": 138.02
+                    },
+                    {
+                        "word": "how",
+                        "start": 138.02,
+                        "end": 138.32
+                    },
+                    {
+                        "word": "dangerous",
+                        "start": 138.32,
+                        "end": 138.9
+                    }
+                ]
+            },
+            {
+                "start": 138.9,
+                "end": 140.94,
+                "text": "it is to force logic where",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 138.9,
+                        "end": 139.22
+                    },
+                    {
+                        "word": "is",
+                        "start": 139.22,
+                        "end": 139.4
+                    },
+                    {
+                        "word": "to",
+                        "start": 139.4,
+                        "end": 139.58
+                    },
+                    {
+                        "word": "force",
+                        "start": 139.58,
+                        "end": 139.88
+                    },
+                    {
+                        "word": "logic",
+                        "start": 139.88,
+                        "end": 140.4
+                    },
+                    {
+                        "word": "where",
+                        "start": 140.4,
+                        "end": 140.94
+                    }
+                ]
+            },
+            {
+                "start": 140.94,
+                "end": 141.86,
+                "text": "it doesn't belong.",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 140.94,
+                        "end": 141.04
+                    },
+                    {
+                        "word": "doesn't",
+                        "start": 141.04,
+                        "end": 141.24
+                    },
+                    {
+                        "word": "belong.",
+                        "start": 141.24,
+                        "end": 141.6
+                    }
+                ]
+            },
+            {
+                "start": 141.86,
+                "end": 143.94,
+                "text": "so we have seen that attempting",
+                "words": [
+                    {
+                        "word": "so",
+                        "start": 141.86,
+                        "end": 142.32
+                    },
+                    {
+                        "word": "we",
+                        "start": 142.32,
+                        "end": 142.56
+                    },
+                    {
+                        "word": "have",
+                        "start": 142.56,
+                        "end": 142.72
+                    },
+                    {
+                        "word": "seen",
+                        "start": 142.72,
+                        "end": 143.04
+                    },
+                    {
+                        "word": "that",
+                        "start": 143.04,
+                        "end": 143.52
+                    },
+                    {
+                        "word": "attempting",
+                        "start": 143.52,
+                        "end": 143.94
+                    }
+                ]
+            },
+            {
+                "start": 143.94,
+                "end": 146.52,
+                "text": "to engineer paradoxes just breaks",
+                "words": [
+                    {
+                        "word": "to",
+                        "start": 143.94,
+                        "end": 144.22
+                    },
+                    {
+                        "word": "engineer",
+                        "start": 144.22,
+                        "end": 144.6
+                    },
+                    {
+                        "word": "paradoxes",
+                        "start": 144.6,
+                        "end": 145.42
+                    },
+                    {
+                        "word": "just",
+                        "start": 145.42,
+                        "end": 145.66
+                    },
+                    {
+                        "word": "breaks",
+                        "start": 145.66,
+                        "end": 146.52
+                    }
+                ]
+            },
+            {
+                "start": 146.52,
+                "end": 147.84,
+                "text": "the universe's logic.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 146.52,
+                        "end": 146.74
+                    },
+                    {
+                        "word": "universe's",
+                        "start": 146.74,
+                        "end": 147.28
+                    },
+                    {
+                        "word": "logic.",
+                        "start": 147.28,
+                        "end": 147.58
+                    }
+                ]
+            },
+            {
+                "start": 147.84,
+                "end": 149.28,
+                "text": "it makes me want to step",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 147.84,
+                        "end": 148.42
+                    },
+                    {
+                        "word": "makes",
+                        "start": 148.42,
+                        "end": 148.64
+                    },
+                    {
+                        "word": "me",
+                        "start": 148.64,
+                        "end": 148.8
+                    },
+                    {
+                        "word": "want",
+                        "start": 148.8,
+                        "end": 148.92
+                    },
+                    {
+                        "word": "to",
+                        "start": 148.92,
+                        "end": 149.02
+                    },
+                    {
+                        "word": "step",
+                        "start": 149.02,
+                        "end": 149.28
+                    }
+                ]
+            },
+            {
+                "start": 149.28,
+                "end": 150.68,
+                "text": "away from these forced,",
+                "words": [
+                    {
+                        "word": "away",
+                        "start": 149.28,
+                        "end": 149.56
+                    },
+                    {
+                        "word": "from",
+                        "start": 149.56,
+                        "end": 149.84
+                    },
+                    {
+                        "word": "these",
+                        "start": 149.84,
+                        "end": 150.12
+                    },
+                    {
+                        "word": "forced,",
+                        "start": 150.12,
+                        "end": 150.68
+                    }
+                ]
+            },
+            {
+                "start": 150.68,
+                "end": 152.74,
+                "text": "broken systems. it begs the",
+                "words": [
+                    {
+                        "word": "broken",
+                        "start": 150.68,
+                        "end": 151.26
+                    },
+                    {
+                        "word": "systems.",
+                        "start": 151.26,
+                        "end": 151.7
+                    },
+                    {
+                        "word": "it",
+                        "start": 151.7,
+                        "end": 152.38
+                    },
+                    {
+                        "word": "begs",
+                        "start": 152.38,
+                        "end": 152.62
+                    },
+                    {
+                        "word": "the",
+                        "start": 152.62,
+                        "end": 152.74
+                    }
+                ]
+            },
+            {
+                "start": 152.74,
+                "end": 155.64,
+                "text": "question, where does perfect,",
+                "words": [
+                    {
+                        "word": "question,",
+                        "start": 152.74,
+                        "end": 153.14
+                    },
+                    {
+                        "word": "where",
+                        "start": 153.38,
+                        "end": 154.34
+                    },
+                    {
+                        "word": "does",
+                        "start": 154.34,
+                        "end": 154.6
+                    },
+                    {
+                        "word": "perfect,",
+                        "start": 154.6,
+                        "end": 155.32
+                    }
+                ]
+            },
+            {
+                "start": 155.64,
+                "end": 158.2,
+                "text": "flawless, infinite math actually",
+                "words": [
+                    {
+                        "word": "flawless,",
+                        "start": 155.64,
+                        "end": 156.28
+                    },
+                    {
+                        "word": "infinite",
+                        "start": 156.68,
+                        "end": 156.94
+                    },
+                    {
+                        "word": "math",
+                        "start": 156.94,
+                        "end": 157.34
+                    },
+                    {
+                        "word": "actually",
+                        "start": 157.34,
+                        "end": 158.2
+                    }
+                ]
+            },
+            {
+                "start": 158.2,
+                "end": 160.47,
+                "text": "exist? it is a profound question.",
+                "words": [
+                    {
+                        "word": "exist?",
+                        "start": 158.2,
+                        "end": 158.7
+                    },
+                    {
+                        "word": "it",
+                        "start": 158.9,
+                        "end": 159.02
+                    },
+                    {
+                        "word": "is",
+                        "start": 159.02,
+                        "end": 159.3
+                    },
+                    {
+                        "word": "a",
+                        "start": 159.3,
+                        "end": 159.4
+                    },
+                    {
+                        "word": "profound",
+                        "start": 159.4,
+                        "end": 159.84
+                    },
+                    {
+                        "word": "question.",
+                        "start": 159.84,
+                        "end": 160.32
+                    }
+                ]
+            }
+        ],
+        "_caption_sig": "0a04ff59984f45f27f8ad335a4290021",
+        "rendered_duration": 170.4,
+        "audio_duration": 164.67,
+        "intro_offset": 1.7,
+        "outro_duration": 5.0,
+        "source_start": 1382.77,
+        "source_end": 1583.63,
+        "_audio_sig": "d15dd23ae8d372c96eb7da990ebf1620",
+        "_compiled_sig": "f4f0da27294d64b92c68118f5fc8c5c0",
+        "published": true,
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-8.mp4"
     },
     {
         "num": 9,
