@@ -55277,7 +55277,130 @@
         "_audio_sig": "19de407b2ff6c661e870ce8d958c6e1f",
         "_compiled_sig": "b0a044790b599056ae7b69a86042fb19",
         "published": true,
-        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-10.mp4"
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-10.mp4",
+        "infographic_scenes": [
+            {
+                "start": 0.0,
+                "end": 7.69,
+                "kind": "title",
+                "title": "Building Reality",
+                "text": "Building Reality",
+                "labels": [
+                    "BUILDING REALITY"
+                ],
+                "archetype": "fresh-title",
+                "footer_label": "TITLE",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Sacred four --> Reality Engine",
+                    "progress": 0.0,
+                    "stage_index": 0,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 7.69,
+                "end": 32.49,
+                "kind": "diagram",
+                "title": "Building Reality",
+                "text": "Sacred four --> Reality Engine",
+                "labels": [
+                    "BUILDING REALITY"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Sacred four --> Reality Engine",
+                    "progress": 0.2,
+                    "stage_index": 1,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 32.49,
+                "end": 65.04,
+                "kind": "diagram",
+                "title": "Building Reality",
+                "text": "Sacred four --> Reality Engine",
+                "labels": [
+                    "BUILDING REALITY"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Sacred four --> Reality Engine",
+                    "progress": 0.4,
+                    "stage_index": 2,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 65.04,
+                "end": 94.68,
+                "kind": "diagram",
+                "title": "Building Reality",
+                "text": "Sacred four --> Reality Engine",
+                "labels": [
+                    "BUILDING REALITY"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Sacred four --> Reality Engine",
+                    "progress": 0.6,
+                    "stage_index": 3,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 94.68,
+                "end": 128.85,
+                "kind": "diagram",
+                "title": "Building Reality",
+                "text": "Sacred four --> Reality Engine",
+                "labels": [
+                    "BUILDING REALITY"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Sacred four --> Reality Engine",
+                    "progress": 0.8,
+                    "stage_index": 4,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 128.85,
+                "end": 166.23,
+                "kind": "diagram",
+                "title": "Building Reality",
+                "text": "Sacred four --> Reality Engine",
+                "labels": [
+                    "BUILDING REALITY"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "groundzero",
+                    "diagram_text": "Sacred four --> Reality Engine",
+                    "progress": 1.0,
+                    "stage_index": 5,
+                    "stage_count": 6
+                }
+            }
+        ],
+        "infographic_ready": true
     },
     {
         "num": 11,
