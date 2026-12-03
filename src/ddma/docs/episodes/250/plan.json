@@ -44973,9 +44973,132 @@
         "source_start": 1382.77,
         "source_end": 1583.63,
         "_audio_sig": "d15dd23ae8d372c96eb7da990ebf1620",
-        "_compiled_sig": "f4f0da27294d64b92c68118f5fc8c5c0",
+        "_compiled_sig": "102d77685a818a68bbb360874540dfe6",
         "published": true,
-        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-8.mp4"
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-8.mp4",
+        "infographic_scenes": [
+            {
+                "start": 0.0,
+                "end": 8.87,
+                "kind": "title",
+                "title": "Cost Of Nullity",
+                "text": "Cost Of Nullity",
+                "labels": [
+                    "COST OF NULLITY"
+                ],
+                "archetype": "fresh-title",
+                "footer_label": "TITLE",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "Wheel Theory !",
+                    "progress": 0.0,
+                    "stage_index": 0,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 8.87,
+                "end": 35.41,
+                "kind": "diagram",
+                "title": "Cost Of Nullity",
+                "text": "Wheel Theory !",
+                "labels": [
+                    "COST OF NULLITY"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "Wheel Theory !",
+                    "progress": 0.2,
+                    "stage_index": 1,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 35.41,
+                "end": 71.66,
+                "kind": "diagram",
+                "title": "Cost Of Nullity",
+                "text": "Wheel Theory !",
+                "labels": [
+                    "COST OF NULLITY"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "Wheel Theory !",
+                    "progress": 0.4,
+                    "stage_index": 2,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 71.66,
+                "end": 114.26,
+                "kind": "diagram",
+                "title": "Cost Of Nullity",
+                "text": "Wheel Theory !",
+                "labels": [
+                    "COST OF NULLITY"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "Wheel Theory !",
+                    "progress": 0.6,
+                    "stage_index": 3,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 114.26,
+                "end": 138.8,
+                "kind": "diagram",
+                "title": "Cost Of Nullity",
+                "text": "Wheel Theory !",
+                "labels": [
+                    "COST OF NULLITY"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "Wheel Theory !",
+                    "progress": 0.8,
+                    "stage_index": 4,
+                    "stage_count": 6
+                }
+            },
+            {
+                "start": 138.8,
+                "end": 164.67,
+                "kind": "diagram",
+                "title": "Cost Of Nullity",
+                "text": "Wheel Theory !",
+                "labels": [
+                    "COST OF NULLITY"
+                ],
+                "archetype": "fresh-diagram",
+                "footer_label": "DIAGRAM",
+                "visual": {
+                    "type": "diagram",
+                    "diagram": "tunnel",
+                    "diagram_text": "Wheel Theory !",
+                    "progress": 1.0,
+                    "stage_index": 5,
+                    "stage_count": 6
+                }
+            }
+        ],
+        "infographic_ready": true
     },
     {
         "num": 9,
@@ -44989,10 +45112,10 @@
         "segments": [
             {
                 "type": "audio",
-                "start": 1583.77,
-                "end": 1593.38,
-                "duration": 9.61,
-                "text": "Clip nine, the sacred four. Unveiling the highly restrictive boundary discovered in 1898. This is one of my favorite parts of mathematical history."
+                "start": 1584.92,
+                "end": 1593.22,
+                "duration": 8.3,
+                "text": "the  sacred  four.  Unveiling  the  highly  restrictive  boundary  discovered  in  1898.  This  is  one  of  my  favorite  parts  of  mathematical  history."
             },
             {
                 "type": "music",
@@ -45024,8 +45147,4993 @@
                 "music_file": "music/deepDive-conclusion.mp3"
             }
         ],
-        "locked": false,
-        "visual_source": "mosaic"
+        "locked": true,
+        "visual_source": "mosaic",
+        "mosaic_run_id": "ca115fe7-a78e-41dc-ae47-a24b12fe8125",
+        "_caption_words": [
+            {
+                "word": "the",
+                "start": 0.0,
+                "end": 0.1
+            },
+            {
+                "word": "sacred",
+                "start": 0.1,
+                "end": 0.52
+            },
+            {
+                "word": "four.",
+                "start": 0.52,
+                "end": 0.98
+            },
+            {
+                "word": "Unveiling",
+                "start": 1.74,
+                "end": 2.3
+            },
+            {
+                "word": "the",
+                "start": 2.3,
+                "end": 2.54
+            },
+            {
+                "word": "highly",
+                "start": 2.54,
+                "end": 2.9
+            },
+            {
+                "word": "restrictive",
+                "start": 2.9,
+                "end": 3.46
+            },
+            {
+                "word": "boundary",
+                "start": 3.46,
+                "end": 4.12
+            },
+            {
+                "word": "discovered",
+                "start": 4.12,
+                "end": 4.64
+            },
+            {
+                "word": "in",
+                "start": 4.64,
+                "end": 4.86
+            },
+            {
+                "word": "1898.",
+                "start": 4.86,
+                "end": 5.52
+            },
+            {
+                "word": "This",
+                "start": 5.76,
+                "end": 5.92
+            },
+            {
+                "word": "is",
+                "start": 5.92,
+                "end": 6.06
+            },
+            {
+                "word": "one",
+                "start": 6.06,
+                "end": 6.24
+            },
+            {
+                "word": "of",
+                "start": 6.24,
+                "end": 6.32
+            },
+            {
+                "word": "my",
+                "start": 6.32,
+                "end": 6.44
+            },
+            {
+                "word": "favorite",
+                "start": 6.44,
+                "end": 6.74
+            },
+            {
+                "word": "parts",
+                "start": 6.74,
+                "end": 7.34
+            },
+            {
+                "word": "of",
+                "start": 7.34,
+                "end": 7.46
+            },
+            {
+                "word": "mathematical",
+                "start": 7.46,
+                "end": 7.82
+            },
+            {
+                "word": "history.",
+                "start": 7.82,
+                "end": 8.3
+            },
+            {
+                "word": "We",
+                "start": 13.0,
+                "end": 13.16
+            },
+            {
+                "word": "have",
+                "start": 13.16,
+                "end": 13.3
+            },
+            {
+                "word": "spent",
+                "start": 13.3,
+                "end": 13.58
+            },
+            {
+                "word": "all",
+                "start": 13.58,
+                "end": 13.78
+            },
+            {
+                "word": "this",
+                "start": 13.78,
+                "end": 13.94
+            },
+            {
+                "word": "time",
+                "start": 13.94,
+                "end": 14.12
+            },
+            {
+                "word": "talking",
+                "start": 14.12,
+                "end": 14.4
+            },
+            {
+                "word": "about",
+                "start": 14.4,
+                "end": 14.66
+            },
+            {
+                "word": "how",
+                "start": 14.66,
+                "end": 14.98
+            },
+            {
+                "word": "mathematical",
+                "start": 14.98,
+                "end": 15.5
+            },
+            {
+                "word": "systems",
+                "start": 15.5,
+                "end": 15.94
+            },
+            {
+                "word": "can",
+                "start": 15.94,
+                "end": 16.16
+            },
+            {
+                "word": "break.",
+                "start": 16.16,
+                "end": 16.38
+            },
+            {
+                "word": "We've",
+                "start": 16.96,
+                "end": 17.48
+            },
+            {
+                "word": "looked",
+                "start": 17.48,
+                "end": 17.66
+            },
+            {
+                "word": "at",
+                "start": 17.66,
+                "end": 17.82
+            },
+            {
+                "word": "how",
+                "start": 17.82,
+                "end": 17.98
+            },
+            {
+                "word": "zero",
+                "start": 17.98,
+                "end": 18.36
+            },
+            {
+                "word": "divisors",
+                "start": 18.36,
+                "end": 19.0
+            },
+            {
+                "word": "act",
+                "start": 19.0,
+                "end": 19.38
+            },
+            {
+                "word": "as",
+                "start": 19.38,
+                "end": 19.72
+            },
+            {
+                "word": "acid",
+                "start": 19.72,
+                "end": 20.52
+            },
+            {
+                "word": "vats",
+                "start": 20.52,
+                "end": 20.88
+            },
+            {
+                "word": "for",
+                "start": 20.88,
+                "end": 21.1
+            },
+            {
+                "word": "logic",
+                "start": 21.1,
+                "end": 21.42
+            },
+            {
+                "word": "and",
+                "start": 21.42,
+                "end": 21.7
+            },
+            {
+                "word": "how",
+                "start": 21.7,
+                "end": 22.24
+            },
+            {
+                "word": "forcing",
+                "start": 22.24,
+                "end": 22.6
+            },
+            {
+                "word": "solutions",
+                "start": 22.6,
+                "end": 23.04
+            },
+            {
+                "word": "like",
+                "start": 23.04,
+                "end": 23.38
+            },
+            {
+                "word": "wheel",
+                "start": 23.38,
+                "end": 23.86
+            },
+            {
+                "word": "theory",
+                "start": 23.86,
+                "end": 24.34
+            },
+            {
+                "word": "destroys",
+                "start": 24.34,
+                "end": 25.04
+            },
+            {
+                "word": "the",
+                "start": 25.04,
+                "end": 25.3
+            },
+            {
+                "word": "fundamental",
+                "start": 25.3,
+                "end": 25.74
+            },
+            {
+                "word": "laws",
+                "start": 25.74,
+                "end": 26.2
+            },
+            {
+                "word": "of",
+                "start": 26.2,
+                "end": 26.46
+            },
+            {
+                "word": "counting.",
+                "start": 26.46,
+                "end": 26.76
+            },
+            {
+                "word": "Right.",
+                "start": 27.04,
+                "end": 27.4
+            },
+            {
+                "word": "All",
+                "start": 27.5,
+                "end": 27.62
+            },
+            {
+                "word": "the",
+                "start": 27.62,
+                "end": 27.72
+            },
+            {
+                "word": "ways",
+                "start": 27.72,
+                "end": 27.88
+            },
+            {
+                "word": "it",
+                "start": 27.88,
+                "end": 28.0
+            },
+            {
+                "word": "goes",
+                "start": 28.0,
+                "end": 28.18
+            },
+            {
+                "word": "wrong.",
+                "start": 28.18,
+                "end": 28.58
+            },
+            {
+                "word": "But",
+                "start": 28.84,
+                "end": 29.24
+            },
+            {
+                "word": "if",
+                "start": 29.24,
+                "end": 29.36
+            },
+            {
+                "word": "the",
+                "start": 29.36,
+                "end": 29.46
+            },
+            {
+                "word": "universe",
+                "start": 29.46,
+                "end": 29.72
+            },
+            {
+                "word": "exists,",
+                "start": 29.72,
+                "end": 30.06
+            },
+            {
+                "word": "there",
+                "start": 30.18,
+                "end": 30.24
+            },
+            {
+                "word": "has",
+                "start": 30.24,
+                "end": 30.46
+            },
+            {
+                "word": "to",
+                "start": 30.46,
+                "end": 30.56
+            },
+            {
+                "word": "be",
+                "start": 30.56,
+                "end": 30.68
+            },
+            {
+                "word": "a",
+                "start": 30.68,
+                "end": 30.78
+            },
+            {
+                "word": "safe",
+                "start": 30.78,
+                "end": 31.0
+            },
+            {
+                "word": "haven,",
+                "start": 31.0,
+                "end": 31.28
+            },
+            {
+                "word": "right?",
+                "start": 31.4,
+                "end": 31.48
+            },
+            {
+                "word": "A",
+                "start": 31.66,
+                "end": 31.8
+            },
+            {
+                "word": "place",
+                "start": 31.8,
+                "end": 32.02
+            },
+            {
+                "word": "where",
+                "start": 32.02,
+                "end": 32.16
+            },
+            {
+                "word": "the",
+                "start": 32.16,
+                "end": 32.3
+            },
+            {
+                "word": "math",
+                "start": 32.3,
+                "end": 32.56
+            },
+            {
+                "word": "is",
+                "start": 32.56,
+                "end": 32.78
+            },
+            {
+                "word": "pure,",
+                "start": 32.78,
+                "end": 33.24
+            },
+            {
+                "word": "continuous,",
+                "start": 33.88,
+                "end": 34.32
+            },
+            {
+                "word": "and",
+                "start": 34.74,
+                "end": 34.84
+            },
+            {
+                "word": "free",
+                "start": 34.84,
+                "end": 35.04
+            },
+            {
+                "word": "of",
+                "start": 35.04,
+                "end": 35.18
+            },
+            {
+                "word": "contradictions.",
+                "start": 35.18,
+                "end": 35.74
+            },
+            {
+                "word": "There",
+                "start": 36.04,
+                "end": 36.36
+            },
+            {
+                "word": "is.",
+                "start": 36.36,
+                "end": 36.6
+            },
+            {
+                "word": "And",
+                "start": 36.74,
+                "end": 37.18
+            },
+            {
+                "word": "its",
+                "start": 37.18,
+                "end": 37.34
+            },
+            {
+                "word": "historical",
+                "start": 37.34,
+                "end": 37.74
+            },
+            {
+                "word": "discovery",
+                "start": 37.74,
+                "end": 38.18
+            },
+            {
+                "word": "is",
+                "start": 38.18,
+                "end": 38.36
+            },
+            {
+                "word": "one",
+                "start": 38.36,
+                "end": 38.46
+            },
+            {
+                "word": "of",
+                "start": 38.46,
+                "end": 38.54
+            },
+            {
+                "word": "the",
+                "start": 38.54,
+                "end": 38.6
+            },
+            {
+                "word": "most",
+                "start": 38.6,
+                "end": 38.76
+            },
+            {
+                "word": "profound",
+                "start": 38.76,
+                "end": 39.28
+            },
+            {
+                "word": "and",
+                "start": 39.28,
+                "end": 39.8
+            },
+            {
+                "word": "constraining",
+                "start": 39.8,
+                "end": 40.88
+            },
+            {
+                "word": "moments",
+                "start": 40.88,
+                "end": 41.34
+            },
+            {
+                "word": "in",
+                "start": 41.34,
+                "end": 41.5
+            },
+            {
+                "word": "mathematical",
+                "start": 41.5,
+                "end": 41.9
+            },
+            {
+                "word": "history.",
+                "start": 41.9,
+                "end": 42.34
+            },
+            {
+                "word": "Tell",
+                "start": 42.52,
+                "end": 42.82
+            },
+            {
+                "word": "us",
+                "start": 42.82,
+                "end": 42.96
+            },
+            {
+                "word": "about",
+                "start": 42.96,
+                "end": 43.14
+            },
+            {
+                "word": "it.",
+                "start": 43.14,
+                "end": 43.3
+            },
+            {
+                "word": "We",
+                "start": 43.3,
+                "end": 44.06
+            },
+            {
+                "word": "have",
+                "start": 44.06,
+                "end": 44.16
+            },
+            {
+                "word": "to",
+                "start": 44.16,
+                "end": 44.2
+            },
+            {
+                "word": "go",
+                "start": 44.2,
+                "end": 44.28
+            },
+            {
+                "word": "back",
+                "start": 44.28,
+                "end": 44.42
+            },
+            {
+                "word": "to",
+                "start": 44.42,
+                "end": 44.54
+            },
+            {
+                "word": "1898.",
+                "start": 44.54,
+                "end": 45.22
+            },
+            {
+                "word": "A",
+                "start": 45.48,
+                "end": 46.06
+            },
+            {
+                "word": "mathematician",
+                "start": 46.06,
+                "end": 46.5
+            },
+            {
+                "word": "named",
+                "start": 46.5,
+                "end": 46.84
+            },
+            {
+                "word": "Adolf",
+                "start": 46.84,
+                "end": 47.28
+            },
+            {
+                "word": "Hurwitz",
+                "start": 47.28,
+                "end": 47.9
+            },
+            {
+                "word": "was",
+                "start": 47.9,
+                "end": 48.38
+            },
+            {
+                "word": "studying",
+                "start": 48.38,
+                "end": 48.66
+            },
+            {
+                "word": "these",
+                "start": 48.66,
+                "end": 48.96
+            },
+            {
+                "word": "division",
+                "start": 48.96,
+                "end": 49.38
+            },
+            {
+                "word": "algebras,",
+                "start": 49.38,
+                "end": 49.84
+            },
+            {
+                "word": "and",
+                "start": 49.86,
+                "end": 50.78
+            },
+            {
+                "word": "he",
+                "start": 50.78,
+                "end": 50.9
+            },
+            {
+                "word": "proved",
+                "start": 50.9,
+                "end": 51.12
+            },
+            {
+                "word": "a",
+                "start": 51.12,
+                "end": 51.24
+            },
+            {
+                "word": "theorem",
+                "start": 51.24,
+                "end": 51.52
+            },
+            {
+                "word": "that",
+                "start": 51.52,
+                "end": 51.78
+            },
+            {
+                "word": "established",
+                "start": 51.78,
+                "end": 52.32
+            },
+            {
+                "word": "a",
+                "start": 52.32,
+                "end": 52.5
+            },
+            {
+                "word": "highly",
+                "start": 52.5,
+                "end": 52.9
+            },
+            {
+                "word": "restrictive,",
+                "start": 52.9,
+                "end": 53.34
+            },
+            {
+                "word": "almost",
+                "start": 53.36,
+                "end": 53.84
+            },
+            {
+                "word": "shocking",
+                "start": 53.84,
+                "end": 54.64
+            },
+            {
+                "word": "boundary",
+                "start": 54.64,
+                "end": 55.08
+            },
+            {
+                "word": "on",
+                "start": 55.08,
+                "end": 55.36
+            },
+            {
+                "word": "reality.",
+                "start": 55.36,
+                "end": 55.86
+            },
+            {
+                "word": "A",
+                "start": 56.1,
+                "end": 56.44
+            },
+            {
+                "word": "boundary",
+                "start": 56.44,
+                "end": 56.94
+            },
+            {
+                "word": "on",
+                "start": 56.94,
+                "end": 57.18
+            },
+            {
+                "word": "reality",
+                "start": 57.18,
+                "end": 57.6
+            },
+            {
+                "word": "itself.",
+                "start": 57.6,
+                "end": 58.02
+            },
+            {
+                "word": "Yes.",
+                "start": 58.26,
+                "end": 58.64
+            },
+            {
+                "word": "Hurwitz",
+                "start": 59.14,
+                "end": 59.84
+            },
+            {
+                "word": "mathematically",
+                "start": 59.84,
+                "end": 60.36
+            },
+            {
+                "word": "proved",
+                "start": 60.36,
+                "end": 60.74
+            },
+            {
+                "word": "that",
+                "start": 60.74,
+                "end": 60.88
+            },
+            {
+                "word": "out",
+                "start": 60.88,
+                "end": 61.04
+            },
+            {
+                "word": "of",
+                "start": 61.04,
+                "end": 61.16
+            },
+            {
+                "word": "all",
+                "start": 61.16,
+                "end": 61.4
+            },
+            {
+                "word": "the",
+                "start": 61.4,
+                "end": 61.58
+            },
+            {
+                "word": "infinite",
+                "start": 61.58,
+                "end": 62.1
+            },
+            {
+                "word": "possibilities",
+                "start": 62.1,
+                "end": 62.74
+            },
+            {
+                "word": "of",
+                "start": 62.74,
+                "end": 63.04
+            },
+            {
+                "word": "dimensional",
+                "start": 63.04,
+                "end": 63.4
+            },
+            {
+                "word": "spaces",
+                "start": 63.4,
+                "end": 63.86
+            },
+            {
+                "word": "you",
+                "start": 63.86,
+                "end": 64.1
+            },
+            {
+                "word": "could",
+                "start": 64.1,
+                "end": 64.26
+            },
+            {
+                "word": "possibly",
+                "start": 64.26,
+                "end": 64.84
+            },
+            {
+                "word": "conceive",
+                "start": 64.84,
+                "end": 65.28
+            },
+            {
+                "word": "of,",
+                "start": 65.28,
+                "end": 65.6
+            },
+            {
+                "word": "there",
+                "start": 65.84,
+                "end": 66.44
+            },
+            {
+                "word": "are",
+                "start": 66.44,
+                "end": 66.6
+            },
+            {
+                "word": "precisely",
+                "start": 66.6,
+                "end": 66.98
+            },
+            {
+                "word": "four,",
+                "start": 66.98,
+                "end": 67.48
+            },
+            {
+                "word": "and",
+                "start": 67.5,
+                "end": 68.08
+            },
+            {
+                "word": "absolutely",
+                "start": 68.08,
+                "end": 68.84
+            },
+            {
+                "word": "only",
+                "start": 68.84,
+                "end": 69.34
+            },
+            {
+                "word": "four,",
+                "start": 69.34,
+                "end": 69.76
+            },
+            {
+                "word": "normed",
+                "start": 70.46,
+                "end": 70.98
+            },
+            {
+                "word": "division",
+                "start": 70.98,
+                "end": 71.38
+            },
+            {
+                "word": "algebras",
+                "start": 71.38,
+                "end": 71.84
+            },
+            {
+                "word": "over",
+                "start": 71.84,
+                "end": 72.16
+            },
+            {
+                "word": "the",
+                "start": 72.16,
+                "end": 72.3
+            },
+            {
+                "word": "real",
+                "start": 72.3,
+                "end": 72.48
+            },
+            {
+                "word": "numbers.",
+                "start": 72.48,
+                "end": 72.86
+            },
+            {
+                "word": "Wait,",
+                "start": 72.86,
+                "end": 73.36
+            },
+            {
+                "word": "I",
+                "start": 73.74,
+                "end": 73.86
+            },
+            {
+                "word": "really",
+                "start": 73.86,
+                "end": 74.06
+            },
+            {
+                "word": "want",
+                "start": 74.06,
+                "end": 74.22
+            },
+            {
+                "word": "that",
+                "start": 74.22,
+                "end": 74.32
+            },
+            {
+                "word": "to",
+                "start": 74.32,
+                "end": 74.46
+            },
+            {
+                "word": "sink",
+                "start": 74.46,
+                "end": 74.62
+            },
+            {
+                "word": "in",
+                "start": 74.62,
+                "end": 74.74
+            },
+            {
+                "word": "for",
+                "start": 74.74,
+                "end": 74.88
+            },
+            {
+                "word": "the",
+                "start": 74.88,
+                "end": 74.98
+            },
+            {
+                "word": "listener.",
+                "start": 74.98,
+                "end": 75.26
+            },
+            {
+                "word": "Just",
+                "start": 75.44,
+                "end": 75.6
+            },
+            {
+                "word": "four.",
+                "start": 75.6,
+                "end": 76.1
+            },
+            {
+                "word": "Only",
+                "start": 76.54,
+                "end": 77.04
+            },
+            {
+                "word": "four.",
+                "start": 77.04,
+                "end": 77.24
+            },
+            {
+                "word": "You",
+                "start": 77.42,
+                "end": 77.6
+            },
+            {
+                "word": "have",
+                "start": 77.6,
+                "end": 77.9
+            },
+            {
+                "word": "an",
+                "start": 77.9,
+                "end": 78.06
+            },
+            {
+                "word": "infinite",
+                "start": 78.06,
+                "end": 78.4
+            },
+            {
+                "word": "number",
+                "start": 78.4,
+                "end": 78.7
+            },
+            {
+                "word": "line.",
+                "start": 78.7,
+                "end": 79.04
+            },
+            {
+                "word": "You",
+                "start": 79.2,
+                "end": 79.24
+            },
+            {
+                "word": "could",
+                "start": 79.24,
+                "end": 79.46
+            },
+            {
+                "word": "theoretically",
+                "start": 79.46,
+                "end": 80.02
+            },
+            {
+                "word": "build",
+                "start": 80.02,
+                "end": 80.4
+            },
+            {
+                "word": "mathematics",
+                "start": 80.4,
+                "end": 80.84
+            },
+            {
+                "word": "of",
+                "start": 80.84,
+                "end": 81.1
+            },
+            {
+                "word": "10",
+                "start": 81.1,
+                "end": 81.32
+            },
+            {
+                "word": "dimensions,",
+                "start": 81.32,
+                "end": 81.76
+            },
+            {
+                "word": "100",
+                "start": 81.9,
+                "end": 82.12
+            },
+            {
+                "word": "dimensions,",
+                "start": 82.12,
+                "end": 82.6
+            },
+            {
+                "word": "a",
+                "start": 82.8,
+                "end": 82.84
+            },
+            {
+                "word": "million",
+                "start": 82.8,
+                "end": 82.98
+            },
+            {
+                "word": "dimensions.",
+                "start": 82.98,
+                "end": 83.38
+            },
+            {
+                "word": "But",
+                "start": 83.68,
+                "end": 83.98
+            },
+            {
+                "word": "out",
+                "start": 83.98,
+                "end": 84.12
+            },
+            {
+                "word": "of",
+                "start": 84.12,
+                "end": 84.24
+            },
+            {
+                "word": "infinity,",
+                "start": 84.24,
+                "end": 84.64
+            },
+            {
+                "word": "there",
+                "start": 84.94,
+                "end": 85.26
+            },
+            {
+                "word": "are",
+                "start": 85.26,
+                "end": 85.38
+            },
+            {
+                "word": "only",
+                "start": 85.38,
+                "end": 85.64
+            },
+            {
+                "word": "four.",
+                "start": 85.64,
+                "end": 86.32
+            },
+            {
+                "word": "Out",
+                "start": 86.56,
+                "end": 86.82
+            },
+            {
+                "word": "of",
+                "start": 86.82,
+                "end": 86.92
+            },
+            {
+                "word": "all",
+                "start": 86.92,
+                "end": 87.14
+            },
+            {
+                "word": "infinity,",
+                "start": 87.14,
+                "end": 87.56
+            },
+            {
+                "word": "yes.",
+                "start": 87.8,
+                "end": 87.98
+            },
+            {
+                "word": "What",
+                "start": 88.18,
+                "end": 88.46
+            },
+            {
+                "word": "are",
+                "start": 88.46,
+                "end": 88.6
+            },
+            {
+                "word": "they?",
+                "start": 88.6,
+                "end": 88.76
+            },
+            {
+                "word": "They",
+                "start": 89.1,
+                "end": 89.48
+            },
+            {
+                "word": "are",
+                "start": 89.48,
+                "end": 89.64
+            },
+            {
+                "word": "exactly",
+                "start": 89.64,
+                "end": 90.04
+            },
+            {
+                "word": "this",
+                "start": 90.04,
+                "end": 90.28
+            },
+            {
+                "word": "sequence.",
+                "start": 90.28,
+                "end": 90.66
+            },
+            {
+                "word": "The",
+                "start": 90.98,
+                "end": 91.48
+            },
+            {
+                "word": "one",
+                "start": 91.48,
+                "end": 91.66
+            },
+            {
+                "word": "-dimensional",
+                "start": 91.66,
+                "end": 92.08
+            },
+            {
+                "word": "real",
+                "start": 92.08,
+                "end": 92.54
+            },
+            {
+                "word": "numbers.",
+                "start": 92.54,
+                "end": 92.94
+            },
+            {
+                "word": "Okay,",
+                "start": 93.12,
+                "end": 93.36
+            },
+            {
+                "word": "1D.",
+                "start": 93.52,
+                "end": 93.76
+            },
+            {
+                "word": "The",
+                "start": 94.02,
+                "end": 94.4
+            },
+            {
+                "word": "two",
+                "start": 94.4,
+                "end": 94.64
+            },
+            {
+                "word": "-dimensional",
+                "start": 94.64,
+                "end": 95.02
+            },
+            {
+                "word": "complex",
+                "start": 95.02,
+                "end": 95.48
+            },
+            {
+                "word": "numbers.",
+                "start": 95.48,
+                "end": 95.92
+            },
+            {
+                "word": "2D.",
+                "start": 96.18,
+                "end": 96.44
+            },
+            {
+                "word": "The",
+                "start": 96.44,
+                "end": 97.2
+            },
+            {
+                "word": "four",
+                "start": 97.2,
+                "end": 97.46
+            },
+            {
+                "word": "-dimensional",
+                "start": 97.46,
+                "end": 97.9
+            },
+            {
+                "word": "quaternions.",
+                "start": 97.9,
+                "end": 98.9
+            },
+            {
+                "word": "And",
+                "start": 99.3,
+                "end": 99.74
+            },
+            {
+                "word": "the",
+                "start": 99.74,
+                "end": 99.86
+            },
+            {
+                "word": "eight",
+                "start": 99.86,
+                "end": 100.08
+            },
+            {
+                "word": "-dimensional",
+                "start": 100.08,
+                "end": 100.52
+            },
+            {
+                "word": "octonions.",
+                "start": 100.52,
+                "end": 101.24
+            },
+            {
+                "word": "Those",
+                "start": 101.62,
+                "end": 102.06
+            },
+            {
+                "word": "are",
+                "start": 102.06,
+                "end": 102.18
+            },
+            {
+                "word": "the",
+                "start": 102.18,
+                "end": 102.26
+            },
+            {
+                "word": "sacred",
+                "start": 102.26,
+                "end": 102.54
+            },
+            {
+                "word": "four.",
+                "start": 102.54,
+                "end": 102.78
+            },
+            {
+                "word": "Wow.",
+                "start": 103.06,
+                "end": 103.5
+            },
+            {
+                "word": "And",
+                "start": 103.78,
+                "end": 104.18
+            },
+            {
+                "word": "I",
+                "start": 104.18,
+                "end": 104.3
+            },
+            {
+                "word": "want",
+                "start": 104.3,
+                "end": 104.44
+            },
+            {
+                "word": "to",
+                "start": 104.44,
+                "end": 104.5
+            },
+            {
+                "word": "remind",
+                "start": 104.5,
+                "end": 104.74
+            },
+            {
+                "word": "our",
+                "start": 104.74,
+                "end": 104.9
+            },
+            {
+                "word": "listeners,",
+                "start": 104.9,
+                "end": 105.16
+            },
+            {
+                "word": "you",
+                "start": 105.26,
+                "end": 105.44
+            },
+            {
+                "word": "do",
+                "start": 105.44,
+                "end": 105.54
+            },
+            {
+                "word": "not",
+                "start": 105.54,
+                "end": 105.76
+            },
+            {
+                "word": "need",
+                "start": 105.76,
+                "end": 105.9
+            },
+            {
+                "word": "to",
+                "start": 105.9,
+                "end": 106.04
+            },
+            {
+                "word": "memorize",
+                "start": 106.04,
+                "end": 106.38
+            },
+            {
+                "word": "or",
+                "start": 106.38,
+                "end": 106.66
+            },
+            {
+                "word": "know",
+                "start": 106.66,
+                "end": 106.8
+            },
+            {
+                "word": "the",
+                "start": 106.8,
+                "end": 106.92
+            },
+            {
+                "word": "complex",
+                "start": 106.92,
+                "end": 107.3
+            },
+            {
+                "word": "equations",
+                "start": 107.3,
+                "end": 107.8
+            },
+            {
+                "word": "for",
+                "start": 107.8,
+                "end": 108.02
+            },
+            {
+                "word": "these",
+                "start": 108.02,
+                "end": 108.2
+            },
+            {
+                "word": "to",
+                "start": 108.2,
+                "end": 108.34
+            },
+            {
+                "word": "understand",
+                "start": 108.34,
+                "end": 108.68
+            },
+            {
+                "word": "their",
+                "start": 108.68,
+                "end": 108.86
+            },
+            {
+                "word": "impact.",
+                "start": 108.86,
+                "end": 109.18
+            },
+            {
+                "word": "You",
+                "start": 109.6,
+                "end": 110.04
+            },
+            {
+                "word": "can",
+                "start": 110.04,
+                "end": 110.16
+            },
+            {
+                "word": "find",
+                "start": 110.16,
+                "end": 110.38
+            },
+            {
+                "word": "the",
+                "start": 110.38,
+                "end": 110.54
+            },
+            {
+                "word": "geometric",
+                "start": 110.54,
+                "end": 111.02
+            },
+            {
+                "word": "visual",
+                "start": 111.02,
+                "end": 111.52
+            },
+            {
+                "word": "representations",
+                "start": 111.52,
+                "end": 112.14
+            },
+            {
+                "word": "on",
+                "start": 112.14,
+                "end": 112.64
+            },
+            {
+                "word": "our",
+                "start": 112.64,
+                "end": 112.84
+            },
+            {
+                "word": "deep",
+                "start": 112.84,
+                "end": 113.04
+            },
+            {
+                "word": "dive",
+                "start": 113.04,
+                "end": 113.26
+            },
+            {
+                "word": "website.",
+                "start": 113.26,
+                "end": 113.68
+            },
+            {
+                "word": "Definitely",
+                "start": 114.32,
+                "end": 114.76
+            },
+            {
+                "word": "check",
+                "start": 114.76,
+                "end": 114.96
+            },
+            {
+                "word": "those",
+                "start": 114.96,
+                "end": 115.14
+            },
+            {
+                "word": "out.",
+                "start": 115.14,
+                "end": 115.36
+            },
+            {
+                "word": "What",
+                "start": 115.36,
+                "end": 116.02
+            },
+            {
+                "word": "you",
+                "start": 116.02,
+                "end": 116.18
+            },
+            {
+                "word": "need",
+                "start": 116.18,
+                "end": 116.38
+            },
+            {
+                "word": "to",
+                "start": 116.38,
+                "end": 116.5
+            },
+            {
+                "word": "firmly",
+                "start": 116.5,
+                "end": 116.74
+            },
+            {
+                "word": "grasp",
+                "start": 116.74,
+                "end": 117.14
+            },
+            {
+                "word": "is",
+                "start": 117.14,
+                "end": 117.36
+            },
+            {
+                "word": "simply",
+                "start": 117.36,
+                "end": 117.58
+            },
+            {
+                "word": "the",
+                "start": 117.58,
+                "end": 117.78
+            },
+            {
+                "word": "dimensional",
+                "start": 117.78,
+                "end": 118.2
+            },
+            {
+                "word": "expansion.",
+                "start": 118.2,
+                "end": 118.82
+            },
+            {
+                "word": "1D,",
+                "start": 119.2,
+                "end": 119.82
+            },
+            {
+                "word": "2D,",
+                "start": 120.16,
+                "end": 120.62
+            },
+            {
+                "word": "4D,",
+                "start": 121.02,
+                "end": 121.5
+            },
+            {
+                "word": "and",
+                "start": 121.58,
+                "end": 121.92
+            },
+            {
+                "word": "8D.",
+                "start": 121.92,
+                "end": 122.32
+            },
+            {
+                "word": "These",
+                "start": 122.66,
+                "end": 123.24
+            },
+            {
+                "word": "are",
+                "start": 123.24,
+                "end": 123.42
+            },
+            {
+                "word": "the",
+                "start": 123.42,
+                "end": 123.58
+            },
+            {
+                "word": "only",
+                "start": 123.58,
+                "end": 123.84
+            },
+            {
+                "word": "dimensional",
+                "start": 123.84,
+                "end": 124.26
+            },
+            {
+                "word": "layers",
+                "start": 124.26,
+                "end": 124.56
+            },
+            {
+                "word": "where",
+                "start": 124.56,
+                "end": 124.8
+            },
+            {
+                "word": "a",
+                "start": 124.8,
+                "end": 124.94
+            },
+            {
+                "word": "mathematical",
+                "start": 124.94,
+                "end": 125.3
+            },
+            {
+                "word": "system",
+                "start": 125.3,
+                "end": 125.76
+            },
+            {
+                "word": "is",
+                "start": 125.76,
+                "end": 126.16
+            },
+            {
+                "word": "completely",
+                "start": 126.16,
+                "end": 126.54
+            },
+            {
+                "word": "free",
+                "start": 126.54,
+                "end": 126.94
+            },
+            {
+                "word": "of",
+                "start": 126.94,
+                "end": 127.4
+            },
+            {
+                "word": "zero",
+                "start": 127.4,
+                "end": 127.62
+            },
+            {
+                "word": "divisors.",
+                "start": 127.62,
+                "end": 128.06
+            },
+            {
+                "word": "It",
+                "start": 128.06,
+                "end": 128.56
+            },
+            {
+                "word": "is",
+                "start": 128.56,
+                "end": 128.72
+            },
+            {
+                "word": "genuinely",
+                "start": 128.72,
+                "end": 129.36
+            },
+            {
+                "word": "marvelous",
+                "start": 129.36,
+                "end": 129.96
+            },
+            {
+                "word": "and",
+                "start": 129.96,
+                "end": 130.44
+            },
+            {
+                "word": "incredibly",
+                "start": 130.44,
+                "end": 131.24
+            },
+            {
+                "word": "eerie.",
+                "start": 131.24,
+                "end": 131.66
+            },
+            {
+                "word": "You",
+                "start": 131.86,
+                "end": 132.2
+            },
+            {
+                "word": "have",
+                "start": 132.2,
+                "end": 132.38
+            },
+            {
+                "word": "this",
+                "start": 132.38,
+                "end": 132.58
+            },
+            {
+                "word": "boundless",
+                "start": 132.58,
+                "end": 133.1
+            },
+            {
+                "word": "landscape",
+                "start": 133.1,
+                "end": 133.58
+            },
+            {
+                "word": "of",
+                "start": 133.58,
+                "end": 133.84
+            },
+            {
+                "word": "potential",
+                "start": 133.84,
+                "end": 134.4
+            },
+            {
+                "word": "dimensional",
+                "start": 134.4,
+                "end": 134.84
+            },
+            {
+                "word": "spaces,",
+                "start": 134.84,
+                "end": 135.42
+            },
+            {
+                "word": "but",
+                "start": 135.42,
+                "end": 136.18
+            },
+            {
+                "word": "flawless,",
+                "start": 136.18,
+                "end": 136.92
+            },
+            {
+                "word": "unbreakable",
+                "start": 137.44,
+                "end": 138.02
+            },
+            {
+                "word": "logic",
+                "start": 138.02,
+                "end": 138.38
+            },
+            {
+                "word": "is",
+                "start": 138.38,
+                "end": 138.74
+            },
+            {
+                "word": "strictly",
+                "start": 138.74,
+                "end": 139.34
+            },
+            {
+                "word": "restricted",
+                "start": 139.34,
+                "end": 139.84
+            },
+            {
+                "word": "to",
+                "start": 139.84,
+                "end": 140.04
+            },
+            {
+                "word": "just",
+                "start": 140.04,
+                "end": 140.3
+            },
+            {
+                "word": "these",
+                "start": 140.3,
+                "end": 140.58
+            },
+            {
+                "word": "four",
+                "start": 140.58,
+                "end": 141.04
+            },
+            {
+                "word": "specific",
+                "start": 141.04,
+                "end": 141.94
+            },
+            {
+                "word": "layered",
+                "start": 141.94,
+                "end": 142.32
+            },
+            {
+                "word": "architectures.",
+                "start": 142.32,
+                "end": 143.04
+            },
+            {
+                "word": "It",
+                "start": 143.18,
+                "end": 143.48
+            },
+            {
+                "word": "is.",
+                "start": 143.48,
+                "end": 143.64
+            },
+            {
+                "word": "The",
+                "start": 143.74,
+                "end": 143.88
+            },
+            {
+                "word": "purity",
+                "start": 143.88,
+                "end": 144.28
+            },
+            {
+                "word": "of",
+                "start": 144.28,
+                "end": 144.5
+            },
+            {
+                "word": "mathematics,",
+                "start": 144.5,
+                "end": 144.96
+            },
+            {
+                "word": "the",
+                "start": 144.96,
+                "end": 145.48
+            },
+            {
+                "word": "ability",
+                "start": 145.48,
+                "end": 145.88
+            },
+            {
+                "word": "to",
+                "start": 145.88,
+                "end": 146.16
+            },
+            {
+                "word": "avoid",
+                "start": 146.16,
+                "end": 146.64
+            },
+            {
+                "word": "those",
+                "start": 146.64,
+                "end": 147.02
+            },
+            {
+                "word": "logical",
+                "start": 147.02,
+                "end": 147.44
+            },
+            {
+                "word": "black",
+                "start": 147.44,
+                "end": 147.66
+            },
+            {
+                "word": "holes,",
+                "start": 147.66,
+                "end": 148.04
+            },
+            {
+                "word": "hard",
+                "start": 148.22,
+                "end": 148.52
+            },
+            {
+                "word": "stops",
+                "start": 148.52,
+                "end": 148.86
+            },
+            {
+                "word": "at",
+                "start": 148.86,
+                "end": 149.32
+            },
+            {
+                "word": "dimension",
+                "start": 149.32,
+                "end": 149.66
+            },
+            {
+                "word": "eight.",
+                "start": 149.66,
+                "end": 149.96
+            },
+            {
+                "word": "It",
+                "start": 150.14,
+                "end": 150.38
+            },
+            {
+                "word": "is",
+                "start": 150.38,
+                "end": 150.52
+            },
+            {
+                "word": "a",
+                "start": 150.52,
+                "end": 150.62
+            },
+            {
+                "word": "hard",
+                "start": 150.62,
+                "end": 150.76
+            },
+            {
+                "word": "stop.",
+                "start": 150.76,
+                "end": 151.02
+            },
+            {
+                "word": "And",
+                "start": 151.02,
+                "end": 151.84
+            },
+            {
+                "word": "as",
+                "start": 151.84,
+                "end": 152.1
+            },
+            {
+                "word": "we",
+                "start": 152.1,
+                "end": 152.24
+            },
+            {
+                "word": "are",
+                "start": 152.24,
+                "end": 152.34
+            },
+            {
+                "word": "about",
+                "start": 152.34,
+                "end": 152.5
+            },
+            {
+                "word": "to",
+                "start": 152.5,
+                "end": 152.64
+            },
+            {
+                "word": "explore,",
+                "start": 152.64,
+                "end": 153.02
+            },
+            {
+                "word": "these",
+                "start": 153.32,
+                "end": 153.9
+            },
+            {
+                "word": "four",
+                "start": 153.9,
+                "end": 154.18
+            },
+            {
+                "word": "mathematical",
+                "start": 154.18,
+                "end": 154.62
+            },
+            {
+                "word": "systems",
+                "start": 154.62,
+                "end": 155.18
+            },
+            {
+                "word": "aren't",
+                "start": 155.18,
+                "end": 155.54
+            },
+            {
+                "word": "just",
+                "start": 155.54,
+                "end": 155.7
+            },
+            {
+                "word": "abstract",
+                "start": 155.7,
+                "end": 156.14
+            },
+            {
+                "word": "ideas",
+                "start": 156.14,
+                "end": 156.74
+            },
+            {
+                "word": "existing",
+                "start": 156.74,
+                "end": 157.5
+            },
+            {
+                "word": "in",
+                "start": 157.5,
+                "end": 157.66
+            },
+            {
+                "word": "a",
+                "start": 157.66,
+                "end": 157.74
+            },
+            {
+                "word": "dusty",
+                "start": 157.74,
+                "end": 158.04
+            },
+            {
+                "word": "university",
+                "start": 158.04,
+                "end": 158.98
+            },
+            {
+                "word": "textbook.",
+                "start": 158.98,
+                "end": 159.42
+            },
+            {
+                "word": "They",
+                "start": 159.84,
+                "end": 160.4
+            },
+            {
+                "word": "are",
+                "start": 160.4,
+                "end": 160.54
+            },
+            {
+                "word": "the",
+                "start": 160.54,
+                "end": 160.72
+            },
+            {
+                "word": "exact",
+                "start": 160.72,
+                "end": 161.34
+            },
+            {
+                "word": "literal",
+                "start": 161.34,
+                "end": 162.34
+            },
+            {
+                "word": "blueprints",
+                "start": 162.34,
+                "end": 162.98
+            },
+            {
+                "word": "of",
+                "start": 162.98,
+                "end": 163.26
+            },
+            {
+                "word": "our",
+                "start": 163.26,
+                "end": 163.36
+            },
+            {
+                "word": "physical",
+                "start": 163.36,
+                "end": 163.64
+            },
+            {
+                "word": "universe.",
+                "start": 163.64,
+                "end": 164.06
+            },
+            {
+                "word": "I",
+                "start": 164.74,
+                "end": 165.02
+            },
+            {
+                "word": "can't",
+                "start": 165.02,
+                "end": 165.48
+            },
+            {
+                "word": "wait",
+                "start": 165.48,
+                "end": 165.62
+            },
+            {
+                "word": "to",
+                "start": 165.62,
+                "end": 165.74
+            },
+            {
+                "word": "get",
+                "start": 165.74,
+                "end": 165.86
+            },
+            {
+                "word": "into",
+                "start": 165.86,
+                "end": 166.04
+            },
+            {
+                "word": "this.",
+                "start": 166.04,
+                "end": 166.32
+            }
+        ],
+        "_caption_words_sig": "a949f12964b06258cb0d4babcfd6fbe2",
+        "caption_chunks": [
+            {
+                "start": 1.7,
+                "end": 3.44,
+                "text": "the sacred four.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 1.7,
+                        "end": 1.8
+                    },
+                    {
+                        "word": "sacred",
+                        "start": 1.8,
+                        "end": 2.22
+                    },
+                    {
+                        "word": "four.",
+                        "start": 2.22,
+                        "end": 2.68
+                    }
+                ]
+            },
+            {
+                "start": 3.44,
+                "end": 5.16,
+                "text": "unveiling the highly restrictive",
+                "words": [
+                    {
+                        "word": "unveiling",
+                        "start": 3.44,
+                        "end": 4.0
+                    },
+                    {
+                        "word": "the",
+                        "start": 4.0,
+                        "end": 4.24
+                    },
+                    {
+                        "word": "highly",
+                        "start": 4.24,
+                        "end": 4.6
+                    },
+                    {
+                        "word": "restrictive",
+                        "start": 4.6,
+                        "end": 5.16
+                    }
+                ]
+            },
+            {
+                "start": 5.16,
+                "end": 7.46,
+                "text": "boundary discovered in 1898.",
+                "words": [
+                    {
+                        "word": "boundary",
+                        "start": 5.16,
+                        "end": 5.82
+                    },
+                    {
+                        "word": "discovered",
+                        "start": 5.82,
+                        "end": 6.34
+                    },
+                    {
+                        "word": "in",
+                        "start": 6.34,
+                        "end": 6.56
+                    },
+                    {
+                        "word": "1898.",
+                        "start": 6.56,
+                        "end": 7.22
+                    }
+                ]
+            },
+            {
+                "start": 7.46,
+                "end": 8.44,
+                "text": "this is one of my favorite",
+                "words": [
+                    {
+                        "word": "this",
+                        "start": 7.46,
+                        "end": 7.62
+                    },
+                    {
+                        "word": "is",
+                        "start": 7.62,
+                        "end": 7.76
+                    },
+                    {
+                        "word": "one",
+                        "start": 7.76,
+                        "end": 7.94
+                    },
+                    {
+                        "word": "of",
+                        "start": 7.94,
+                        "end": 8.02
+                    },
+                    {
+                        "word": "my",
+                        "start": 8.02,
+                        "end": 8.14
+                    },
+                    {
+                        "word": "favorite",
+                        "start": 8.14,
+                        "end": 8.44
+                    }
+                ]
+            },
+            {
+                "start": 8.44,
+                "end": 14.7,
+                "text": "parts of mathematical history.",
+                "words": [
+                    {
+                        "word": "parts",
+                        "start": 8.44,
+                        "end": 9.04
+                    },
+                    {
+                        "word": "of",
+                        "start": 9.04,
+                        "end": 9.16
+                    },
+                    {
+                        "word": "mathematical",
+                        "start": 9.16,
+                        "end": 9.52
+                    },
+                    {
+                        "word": "history.",
+                        "start": 9.52,
+                        "end": 10.0
+                    }
+                ]
+            },
+            {
+                "start": 14.7,
+                "end": 15.82,
+                "text": "we have spent all this time",
+                "words": [
+                    {
+                        "word": "we",
+                        "start": 14.7,
+                        "end": 14.86
+                    },
+                    {
+                        "word": "have",
+                        "start": 14.86,
+                        "end": 15.0
+                    },
+                    {
+                        "word": "spent",
+                        "start": 15.0,
+                        "end": 15.28
+                    },
+                    {
+                        "word": "all",
+                        "start": 15.28,
+                        "end": 15.48
+                    },
+                    {
+                        "word": "this",
+                        "start": 15.48,
+                        "end": 15.64
+                    },
+                    {
+                        "word": "time",
+                        "start": 15.64,
+                        "end": 15.82
+                    }
+                ]
+            },
+            {
+                "start": 15.82,
+                "end": 17.2,
+                "text": "talking about how mathematical",
+                "words": [
+                    {
+                        "word": "talking",
+                        "start": 15.82,
+                        "end": 16.1
+                    },
+                    {
+                        "word": "about",
+                        "start": 16.1,
+                        "end": 16.36
+                    },
+                    {
+                        "word": "how",
+                        "start": 16.36,
+                        "end": 16.68
+                    },
+                    {
+                        "word": "mathematical",
+                        "start": 16.68,
+                        "end": 17.2
+                    }
+                ]
+            },
+            {
+                "start": 17.2,
+                "end": 18.66,
+                "text": "systems can break.",
+                "words": [
+                    {
+                        "word": "systems",
+                        "start": 17.2,
+                        "end": 17.64
+                    },
+                    {
+                        "word": "can",
+                        "start": 17.64,
+                        "end": 17.86
+                    },
+                    {
+                        "word": "break.",
+                        "start": 17.86,
+                        "end": 18.08
+                    }
+                ]
+            },
+            {
+                "start": 18.66,
+                "end": 20.7,
+                "text": "we've looked at how zero divisors",
+                "words": [
+                    {
+                        "word": "we've",
+                        "start": 18.66,
+                        "end": 19.18
+                    },
+                    {
+                        "word": "looked",
+                        "start": 19.18,
+                        "end": 19.36
+                    },
+                    {
+                        "word": "at",
+                        "start": 19.36,
+                        "end": 19.52
+                    },
+                    {
+                        "word": "how",
+                        "start": 19.52,
+                        "end": 19.68
+                    },
+                    {
+                        "word": "zero",
+                        "start": 19.68,
+                        "end": 20.06
+                    },
+                    {
+                        "word": "divisors",
+                        "start": 20.06,
+                        "end": 20.7
+                    }
+                ]
+            },
+            {
+                "start": 20.7,
+                "end": 23.12,
+                "text": "act as acid vats for logic",
+                "words": [
+                    {
+                        "word": "act",
+                        "start": 20.7,
+                        "end": 21.08
+                    },
+                    {
+                        "word": "as",
+                        "start": 21.08,
+                        "end": 21.42
+                    },
+                    {
+                        "word": "acid",
+                        "start": 21.42,
+                        "end": 22.22
+                    },
+                    {
+                        "word": "vats",
+                        "start": 22.22,
+                        "end": 22.58
+                    },
+                    {
+                        "word": "for",
+                        "start": 22.58,
+                        "end": 22.8
+                    },
+                    {
+                        "word": "logic",
+                        "start": 22.8,
+                        "end": 23.12
+                    }
+                ]
+            },
+            {
+                "start": 23.12,
+                "end": 25.08,
+                "text": "and how forcing solutions like",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 23.12,
+                        "end": 23.4
+                    },
+                    {
+                        "word": "how",
+                        "start": 23.4,
+                        "end": 23.94
+                    },
+                    {
+                        "word": "forcing",
+                        "start": 23.94,
+                        "end": 24.3
+                    },
+                    {
+                        "word": "solutions",
+                        "start": 24.3,
+                        "end": 24.74
+                    },
+                    {
+                        "word": "like",
+                        "start": 24.74,
+                        "end": 25.08
+                    }
+                ]
+            },
+            {
+                "start": 25.08,
+                "end": 27.0,
+                "text": "wheel theory destroys the",
+                "words": [
+                    {
+                        "word": "wheel",
+                        "start": 25.08,
+                        "end": 25.56
+                    },
+                    {
+                        "word": "theory",
+                        "start": 25.56,
+                        "end": 26.04
+                    },
+                    {
+                        "word": "destroys",
+                        "start": 26.04,
+                        "end": 26.74
+                    },
+                    {
+                        "word": "the",
+                        "start": 26.74,
+                        "end": 27.0
+                    }
+                ]
+            },
+            {
+                "start": 27.0,
+                "end": 28.74,
+                "text": "fundamental laws of counting.",
+                "words": [
+                    {
+                        "word": "fundamental",
+                        "start": 27.0,
+                        "end": 27.44
+                    },
+                    {
+                        "word": "laws",
+                        "start": 27.44,
+                        "end": 27.9
+                    },
+                    {
+                        "word": "of",
+                        "start": 27.9,
+                        "end": 28.16
+                    },
+                    {
+                        "word": "counting.",
+                        "start": 28.16,
+                        "end": 28.46
+                    }
+                ]
+            },
+            {
+                "start": 28.74,
+                "end": 29.88,
+                "text": "right. all the ways it goes",
+                "words": [
+                    {
+                        "word": "right.",
+                        "start": 28.74,
+                        "end": 29.1
+                    },
+                    {
+                        "word": "all",
+                        "start": 29.2,
+                        "end": 29.32
+                    },
+                    {
+                        "word": "the",
+                        "start": 29.32,
+                        "end": 29.42
+                    },
+                    {
+                        "word": "ways",
+                        "start": 29.42,
+                        "end": 29.58
+                    },
+                    {
+                        "word": "it",
+                        "start": 29.58,
+                        "end": 29.7
+                    },
+                    {
+                        "word": "goes",
+                        "start": 29.7,
+                        "end": 29.88
+                    }
+                ]
+            },
+            {
+                "start": 29.88,
+                "end": 31.88,
+                "text": "wrong. but if the universe exists,",
+                "words": [
+                    {
+                        "word": "wrong.",
+                        "start": 29.88,
+                        "end": 30.28
+                    },
+                    {
+                        "word": "but",
+                        "start": 30.54,
+                        "end": 30.94
+                    },
+                    {
+                        "word": "if",
+                        "start": 30.94,
+                        "end": 31.06
+                    },
+                    {
+                        "word": "the",
+                        "start": 31.06,
+                        "end": 31.16
+                    },
+                    {
+                        "word": "universe",
+                        "start": 31.16,
+                        "end": 31.42
+                    },
+                    {
+                        "word": "exists,",
+                        "start": 31.42,
+                        "end": 31.76
+                    }
+                ]
+            },
+            {
+                "start": 31.88,
+                "end": 32.7,
+                "text": "there has to be a safe",
+                "words": [
+                    {
+                        "word": "there",
+                        "start": 31.88,
+                        "end": 31.94
+                    },
+                    {
+                        "word": "has",
+                        "start": 31.94,
+                        "end": 32.16
+                    },
+                    {
+                        "word": "to",
+                        "start": 32.16,
+                        "end": 32.26
+                    },
+                    {
+                        "word": "be",
+                        "start": 32.26,
+                        "end": 32.38
+                    },
+                    {
+                        "word": "a",
+                        "start": 32.38,
+                        "end": 32.48
+                    },
+                    {
+                        "word": "safe",
+                        "start": 32.48,
+                        "end": 32.7
+                    }
+                ]
+            },
+            {
+                "start": 32.7,
+                "end": 34.0,
+                "text": "haven, right? a place where the",
+                "words": [
+                    {
+                        "word": "haven,",
+                        "start": 32.7,
+                        "end": 32.98
+                    },
+                    {
+                        "word": "right?",
+                        "start": 33.1,
+                        "end": 33.18
+                    },
+                    {
+                        "word": "a",
+                        "start": 33.36,
+                        "end": 33.5
+                    },
+                    {
+                        "word": "place",
+                        "start": 33.5,
+                        "end": 33.72
+                    },
+                    {
+                        "word": "where",
+                        "start": 33.72,
+                        "end": 33.86
+                    },
+                    {
+                        "word": "the",
+                        "start": 33.86,
+                        "end": 34.0
+                    }
+                ]
+            },
+            {
+                "start": 34.0,
+                "end": 35.58,
+                "text": "math is pure,",
+                "words": [
+                    {
+                        "word": "math",
+                        "start": 34.0,
+                        "end": 34.26
+                    },
+                    {
+                        "word": "is",
+                        "start": 34.26,
+                        "end": 34.48
+                    },
+                    {
+                        "word": "pure,",
+                        "start": 34.48,
+                        "end": 34.94
+                    }
+                ]
+            },
+            {
+                "start": 35.58,
+                "end": 36.88,
+                "text": "continuous, and free of",
+                "words": [
+                    {
+                        "word": "continuous,",
+                        "start": 35.58,
+                        "end": 36.02
+                    },
+                    {
+                        "word": "and",
+                        "start": 36.44,
+                        "end": 36.54
+                    },
+                    {
+                        "word": "free",
+                        "start": 36.54,
+                        "end": 36.74
+                    },
+                    {
+                        "word": "of",
+                        "start": 36.74,
+                        "end": 36.88
+                    }
+                ]
+            },
+            {
+                "start": 36.88,
+                "end": 38.44,
+                "text": "contradictions. there is.",
+                "words": [
+                    {
+                        "word": "contradictions.",
+                        "start": 36.88,
+                        "end": 37.44
+                    },
+                    {
+                        "word": "there",
+                        "start": 37.74,
+                        "end": 38.06
+                    },
+                    {
+                        "word": "is.",
+                        "start": 38.06,
+                        "end": 38.3
+                    }
+                ]
+            },
+            {
+                "start": 38.44,
+                "end": 40.06,
+                "text": "and its historical discovery is",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 38.44,
+                        "end": 38.88
+                    },
+                    {
+                        "word": "its",
+                        "start": 38.88,
+                        "end": 39.04
+                    },
+                    {
+                        "word": "historical",
+                        "start": 39.04,
+                        "end": 39.44
+                    },
+                    {
+                        "word": "discovery",
+                        "start": 39.44,
+                        "end": 39.88
+                    },
+                    {
+                        "word": "is",
+                        "start": 39.88,
+                        "end": 40.06
+                    }
+                ]
+            },
+            {
+                "start": 40.06,
+                "end": 41.5,
+                "text": "one of the most profound and",
+                "words": [
+                    {
+                        "word": "one",
+                        "start": 40.06,
+                        "end": 40.16
+                    },
+                    {
+                        "word": "of",
+                        "start": 40.16,
+                        "end": 40.24
+                    },
+                    {
+                        "word": "the",
+                        "start": 40.24,
+                        "end": 40.3
+                    },
+                    {
+                        "word": "most",
+                        "start": 40.3,
+                        "end": 40.46
+                    },
+                    {
+                        "word": "profound",
+                        "start": 40.46,
+                        "end": 40.98
+                    },
+                    {
+                        "word": "and",
+                        "start": 40.98,
+                        "end": 41.5
+                    }
+                ]
+            },
+            {
+                "start": 41.5,
+                "end": 43.2,
+                "text": "constraining moments in",
+                "words": [
+                    {
+                        "word": "constraining",
+                        "start": 41.5,
+                        "end": 42.58
+                    },
+                    {
+                        "word": "moments",
+                        "start": 42.58,
+                        "end": 43.04
+                    },
+                    {
+                        "word": "in",
+                        "start": 43.04,
+                        "end": 43.2
+                    }
+                ]
+            },
+            {
+                "start": 43.2,
+                "end": 44.66,
+                "text": "mathematical history. tell us",
+                "words": [
+                    {
+                        "word": "mathematical",
+                        "start": 43.2,
+                        "end": 43.6
+                    },
+                    {
+                        "word": "history.",
+                        "start": 43.6,
+                        "end": 44.04
+                    },
+                    {
+                        "word": "tell",
+                        "start": 44.22,
+                        "end": 44.52
+                    },
+                    {
+                        "word": "us",
+                        "start": 44.52,
+                        "end": 44.66
+                    }
+                ]
+            },
+            {
+                "start": 44.66,
+                "end": 45.98,
+                "text": "about it. we have to go",
+                "words": [
+                    {
+                        "word": "about",
+                        "start": 44.66,
+                        "end": 44.84
+                    },
+                    {
+                        "word": "it.",
+                        "start": 44.84,
+                        "end": 45.0
+                    },
+                    {
+                        "word": "we",
+                        "start": 45.0,
+                        "end": 45.76
+                    },
+                    {
+                        "word": "have",
+                        "start": 45.76,
+                        "end": 45.86
+                    },
+                    {
+                        "word": "to",
+                        "start": 45.86,
+                        "end": 45.9
+                    },
+                    {
+                        "word": "go",
+                        "start": 45.9,
+                        "end": 45.98
+                    }
+                ]
+            },
+            {
+                "start": 45.98,
+                "end": 47.18,
+                "text": "back to 1898.",
+                "words": [
+                    {
+                        "word": "back",
+                        "start": 45.98,
+                        "end": 46.12
+                    },
+                    {
+                        "word": "to",
+                        "start": 46.12,
+                        "end": 46.24
+                    },
+                    {
+                        "word": "1898.",
+                        "start": 46.24,
+                        "end": 46.92
+                    }
+                ]
+            },
+            {
+                "start": 47.18,
+                "end": 48.98,
+                "text": "a mathematician named adolf",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 47.18,
+                        "end": 47.76
+                    },
+                    {
+                        "word": "mathematician",
+                        "start": 47.76,
+                        "end": 48.2
+                    },
+                    {
+                        "word": "named",
+                        "start": 48.2,
+                        "end": 48.54
+                    },
+                    {
+                        "word": "adolf",
+                        "start": 48.54,
+                        "end": 48.98
+                    }
+                ]
+            },
+            {
+                "start": 48.98,
+                "end": 50.66,
+                "text": "hurwitz was studying these",
+                "words": [
+                    {
+                        "word": "hurwitz",
+                        "start": 48.98,
+                        "end": 49.6
+                    },
+                    {
+                        "word": "was",
+                        "start": 49.6,
+                        "end": 50.08
+                    },
+                    {
+                        "word": "studying",
+                        "start": 50.08,
+                        "end": 50.36
+                    },
+                    {
+                        "word": "these",
+                        "start": 50.36,
+                        "end": 50.66
+                    }
+                ]
+            },
+            {
+                "start": 50.66,
+                "end": 52.94,
+                "text": "division algebras, and he proved a",
+                "words": [
+                    {
+                        "word": "division",
+                        "start": 50.66,
+                        "end": 51.08
+                    },
+                    {
+                        "word": "algebras,",
+                        "start": 51.08,
+                        "end": 51.54
+                    },
+                    {
+                        "word": "and",
+                        "start": 51.56,
+                        "end": 52.48
+                    },
+                    {
+                        "word": "he",
+                        "start": 52.48,
+                        "end": 52.6
+                    },
+                    {
+                        "word": "proved",
+                        "start": 52.6,
+                        "end": 52.82
+                    },
+                    {
+                        "word": "a",
+                        "start": 52.82,
+                        "end": 52.94
+                    }
+                ]
+            },
+            {
+                "start": 52.94,
+                "end": 54.6,
+                "text": "theorem that established a highly",
+                "words": [
+                    {
+                        "word": "theorem",
+                        "start": 52.94,
+                        "end": 53.22
+                    },
+                    {
+                        "word": "that",
+                        "start": 53.22,
+                        "end": 53.48
+                    },
+                    {
+                        "word": "established",
+                        "start": 53.48,
+                        "end": 54.02
+                    },
+                    {
+                        "word": "a",
+                        "start": 54.02,
+                        "end": 54.2
+                    },
+                    {
+                        "word": "highly",
+                        "start": 54.2,
+                        "end": 54.6
+                    }
+                ]
+            },
+            {
+                "start": 54.6,
+                "end": 56.34,
+                "text": "restrictive, almost shocking",
+                "words": [
+                    {
+                        "word": "restrictive,",
+                        "start": 54.6,
+                        "end": 55.04
+                    },
+                    {
+                        "word": "almost",
+                        "start": 55.06,
+                        "end": 55.54
+                    },
+                    {
+                        "word": "shocking",
+                        "start": 55.54,
+                        "end": 56.34
+                    }
+                ]
+            },
+            {
+                "start": 56.34,
+                "end": 57.8,
+                "text": "boundary on reality.",
+                "words": [
+                    {
+                        "word": "boundary",
+                        "start": 56.34,
+                        "end": 56.78
+                    },
+                    {
+                        "word": "on",
+                        "start": 56.78,
+                        "end": 57.06
+                    },
+                    {
+                        "word": "reality.",
+                        "start": 57.06,
+                        "end": 57.56
+                    }
+                ]
+            },
+            {
+                "start": 57.8,
+                "end": 59.96,
+                "text": "a boundary on reality itself.",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 57.8,
+                        "end": 58.14
+                    },
+                    {
+                        "word": "boundary",
+                        "start": 58.14,
+                        "end": 58.64
+                    },
+                    {
+                        "word": "on",
+                        "start": 58.64,
+                        "end": 58.88
+                    },
+                    {
+                        "word": "reality",
+                        "start": 58.88,
+                        "end": 59.3
+                    },
+                    {
+                        "word": "itself.",
+                        "start": 59.3,
+                        "end": 59.72
+                    }
+                ]
+            },
+            {
+                "start": 59.96,
+                "end": 62.44,
+                "text": "yes. hurwitz mathematically proved",
+                "words": [
+                    {
+                        "word": "yes.",
+                        "start": 59.96,
+                        "end": 60.34
+                    },
+                    {
+                        "word": "hurwitz",
+                        "start": 60.84,
+                        "end": 61.54
+                    },
+                    {
+                        "word": "mathematically",
+                        "start": 61.54,
+                        "end": 62.06
+                    },
+                    {
+                        "word": "proved",
+                        "start": 62.06,
+                        "end": 62.44
+                    }
+                ]
+            },
+            {
+                "start": 62.44,
+                "end": 63.8,
+                "text": "that out of all the infinite",
+                "words": [
+                    {
+                        "word": "that",
+                        "start": 62.44,
+                        "end": 62.58
+                    },
+                    {
+                        "word": "out",
+                        "start": 62.58,
+                        "end": 62.74
+                    },
+                    {
+                        "word": "of",
+                        "start": 62.74,
+                        "end": 62.86
+                    },
+                    {
+                        "word": "all",
+                        "start": 62.86,
+                        "end": 63.1
+                    },
+                    {
+                        "word": "the",
+                        "start": 63.1,
+                        "end": 63.28
+                    },
+                    {
+                        "word": "infinite",
+                        "start": 63.28,
+                        "end": 63.8
+                    }
+                ]
+            },
+            {
+                "start": 63.8,
+                "end": 65.1,
+                "text": "possibilities of dimensional",
+                "words": [
+                    {
+                        "word": "possibilities",
+                        "start": 63.8,
+                        "end": 64.44
+                    },
+                    {
+                        "word": "of",
+                        "start": 64.44,
+                        "end": 64.74
+                    },
+                    {
+                        "word": "dimensional",
+                        "start": 64.74,
+                        "end": 65.1
+                    }
+                ]
+            },
+            {
+                "start": 65.1,
+                "end": 66.98,
+                "text": "spaces you could possibly conceive",
+                "words": [
+                    {
+                        "word": "spaces",
+                        "start": 65.1,
+                        "end": 65.56
+                    },
+                    {
+                        "word": "you",
+                        "start": 65.56,
+                        "end": 65.8
+                    },
+                    {
+                        "word": "could",
+                        "start": 65.8,
+                        "end": 65.96
+                    },
+                    {
+                        "word": "possibly",
+                        "start": 65.96,
+                        "end": 66.54
+                    },
+                    {
+                        "word": "conceive",
+                        "start": 66.54,
+                        "end": 66.98
+                    }
+                ]
+            },
+            {
+                "start": 66.98,
+                "end": 69.2,
+                "text": "of, there are precisely four,",
+                "words": [
+                    {
+                        "word": "of,",
+                        "start": 66.98,
+                        "end": 67.3
+                    },
+                    {
+                        "word": "there",
+                        "start": 67.54,
+                        "end": 68.14
+                    },
+                    {
+                        "word": "are",
+                        "start": 68.14,
+                        "end": 68.3
+                    },
+                    {
+                        "word": "precisely",
+                        "start": 68.3,
+                        "end": 68.68
+                    },
+                    {
+                        "word": "four,",
+                        "start": 68.68,
+                        "end": 69.18
+                    }
+                ]
+            },
+            {
+                "start": 69.2,
+                "end": 72.16,
+                "text": "and absolutely only four,",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 69.2,
+                        "end": 69.78
+                    },
+                    {
+                        "word": "absolutely",
+                        "start": 69.78,
+                        "end": 70.54
+                    },
+                    {
+                        "word": "only",
+                        "start": 70.54,
+                        "end": 71.04
+                    },
+                    {
+                        "word": "four,",
+                        "start": 71.04,
+                        "end": 71.46
+                    }
+                ]
+            },
+            {
+                "start": 72.16,
+                "end": 74.0,
+                "text": "normed division algebras over the",
+                "words": [
+                    {
+                        "word": "normed",
+                        "start": 72.16,
+                        "end": 72.68
+                    },
+                    {
+                        "word": "division",
+                        "start": 72.68,
+                        "end": 73.08
+                    },
+                    {
+                        "word": "algebras",
+                        "start": 73.08,
+                        "end": 73.54
+                    },
+                    {
+                        "word": "over",
+                        "start": 73.54,
+                        "end": 73.86
+                    },
+                    {
+                        "word": "the",
+                        "start": 73.86,
+                        "end": 74.0
+                    }
+                ]
+            },
+            {
+                "start": 74.0,
+                "end": 75.44,
+                "text": "real numbers. wait,",
+                "words": [
+                    {
+                        "word": "real",
+                        "start": 74.0,
+                        "end": 74.18
+                    },
+                    {
+                        "word": "numbers.",
+                        "start": 74.18,
+                        "end": 74.56
+                    },
+                    {
+                        "word": "wait,",
+                        "start": 74.56,
+                        "end": 75.06
+                    }
+                ]
+            },
+            {
+                "start": 75.44,
+                "end": 76.32,
+                "text": "i really want that to sink",
+                "words": [
+                    {
+                        "word": "i",
+                        "start": 75.44,
+                        "end": 75.56
+                    },
+                    {
+                        "word": "really",
+                        "start": 75.56,
+                        "end": 75.76
+                    },
+                    {
+                        "word": "want",
+                        "start": 75.76,
+                        "end": 75.92
+                    },
+                    {
+                        "word": "that",
+                        "start": 75.92,
+                        "end": 76.02
+                    },
+                    {
+                        "word": "to",
+                        "start": 76.02,
+                        "end": 76.16
+                    },
+                    {
+                        "word": "sink",
+                        "start": 76.16,
+                        "end": 76.32
+                    }
+                ]
+            },
+            {
+                "start": 76.32,
+                "end": 77.14,
+                "text": "in for the listener.",
+                "words": [
+                    {
+                        "word": "in",
+                        "start": 76.32,
+                        "end": 76.44
+                    },
+                    {
+                        "word": "for",
+                        "start": 76.44,
+                        "end": 76.58
+                    },
+                    {
+                        "word": "the",
+                        "start": 76.58,
+                        "end": 76.68
+                    },
+                    {
+                        "word": "listener.",
+                        "start": 76.68,
+                        "end": 76.96
+                    }
+                ]
+            },
+            {
+                "start": 77.14,
+                "end": 79.12,
+                "text": "just four. only four.",
+                "words": [
+                    {
+                        "word": "just",
+                        "start": 77.14,
+                        "end": 77.3
+                    },
+                    {
+                        "word": "four.",
+                        "start": 77.3,
+                        "end": 77.8
+                    },
+                    {
+                        "word": "only",
+                        "start": 78.24,
+                        "end": 78.74
+                    },
+                    {
+                        "word": "four.",
+                        "start": 78.74,
+                        "end": 78.94
+                    }
+                ]
+            },
+            {
+                "start": 79.12,
+                "end": 80.9,
+                "text": "you have an infinite number line.",
+                "words": [
+                    {
+                        "word": "you",
+                        "start": 79.12,
+                        "end": 79.3
+                    },
+                    {
+                        "word": "have",
+                        "start": 79.3,
+                        "end": 79.6
+                    },
+                    {
+                        "word": "an",
+                        "start": 79.6,
+                        "end": 79.76
+                    },
+                    {
+                        "word": "infinite",
+                        "start": 79.76,
+                        "end": 80.1
+                    },
+                    {
+                        "word": "number",
+                        "start": 80.1,
+                        "end": 80.4
+                    },
+                    {
+                        "word": "line.",
+                        "start": 80.4,
+                        "end": 80.74
+                    }
+                ]
+            },
+            {
+                "start": 80.9,
+                "end": 82.1,
+                "text": "you could theoretically build",
+                "words": [
+                    {
+                        "word": "you",
+                        "start": 80.9,
+                        "end": 80.94
+                    },
+                    {
+                        "word": "could",
+                        "start": 80.94,
+                        "end": 81.16
+                    },
+                    {
+                        "word": "theoretically",
+                        "start": 81.16,
+                        "end": 81.72
+                    },
+                    {
+                        "word": "build",
+                        "start": 81.72,
+                        "end": 82.1
+                    }
+                ]
+            },
+            {
+                "start": 82.1,
+                "end": 83.6,
+                "text": "mathematics of 10 dimensions,",
+                "words": [
+                    {
+                        "word": "mathematics",
+                        "start": 82.1,
+                        "end": 82.54
+                    },
+                    {
+                        "word": "of",
+                        "start": 82.54,
+                        "end": 82.8
+                    },
+                    {
+                        "word": "10",
+                        "start": 82.8,
+                        "end": 83.02
+                    },
+                    {
+                        "word": "dimensions,",
+                        "start": 83.02,
+                        "end": 83.46
+                    }
+                ]
+            },
+            {
+                "start": 83.6,
+                "end": 84.68,
+                "text": "100 dimensions, a million",
+                "words": [
+                    {
+                        "word": "100",
+                        "start": 83.6,
+                        "end": 83.82
+                    },
+                    {
+                        "word": "dimensions,",
+                        "start": 83.82,
+                        "end": 84.3
+                    },
+                    {
+                        "word": "a",
+                        "start": 84.5,
+                        "end": 84.54
+                    },
+                    {
+                        "word": "million",
+                        "start": 84.5,
+                        "end": 84.68
+                    }
+                ]
+            },
+            {
+                "start": 84.68,
+                "end": 86.64,
+                "text": "dimensions. but out of infinity,",
+                "words": [
+                    {
+                        "word": "dimensions.",
+                        "start": 84.68,
+                        "end": 85.08
+                    },
+                    {
+                        "word": "but",
+                        "start": 85.38,
+                        "end": 85.68
+                    },
+                    {
+                        "word": "out",
+                        "start": 85.68,
+                        "end": 85.82
+                    },
+                    {
+                        "word": "of",
+                        "start": 85.82,
+                        "end": 85.94
+                    },
+                    {
+                        "word": "infinity,",
+                        "start": 85.94,
+                        "end": 86.34
+                    }
+                ]
+            },
+            {
+                "start": 86.64,
+                "end": 88.26,
+                "text": "there are only four.",
+                "words": [
+                    {
+                        "word": "there",
+                        "start": 86.64,
+                        "end": 86.96
+                    },
+                    {
+                        "word": "are",
+                        "start": 86.96,
+                        "end": 87.08
+                    },
+                    {
+                        "word": "only",
+                        "start": 87.08,
+                        "end": 87.34
+                    },
+                    {
+                        "word": "four.",
+                        "start": 87.34,
+                        "end": 88.02
+                    }
+                ]
+            },
+            {
+                "start": 88.26,
+                "end": 89.5,
+                "text": "out of all infinity,",
+                "words": [
+                    {
+                        "word": "out",
+                        "start": 88.26,
+                        "end": 88.52
+                    },
+                    {
+                        "word": "of",
+                        "start": 88.52,
+                        "end": 88.62
+                    },
+                    {
+                        "word": "all",
+                        "start": 88.62,
+                        "end": 88.84
+                    },
+                    {
+                        "word": "infinity,",
+                        "start": 88.84,
+                        "end": 89.26
+                    }
+                ]
+            },
+            {
+                "start": 89.5,
+                "end": 90.8,
+                "text": "yes. what are they?",
+                "words": [
+                    {
+                        "word": "yes.",
+                        "start": 89.5,
+                        "end": 89.68
+                    },
+                    {
+                        "word": "what",
+                        "start": 89.88,
+                        "end": 90.16
+                    },
+                    {
+                        "word": "are",
+                        "start": 90.16,
+                        "end": 90.3
+                    },
+                    {
+                        "word": "they?",
+                        "start": 90.3,
+                        "end": 90.46
+                    }
+                ]
+            },
+            {
+                "start": 90.8,
+                "end": 92.68,
+                "text": "they are exactly this sequence.",
+                "words": [
+                    {
+                        "word": "they",
+                        "start": 90.8,
+                        "end": 91.18
+                    },
+                    {
+                        "word": "are",
+                        "start": 91.18,
+                        "end": 91.34
+                    },
+                    {
+                        "word": "exactly",
+                        "start": 91.34,
+                        "end": 91.74
+                    },
+                    {
+                        "word": "this",
+                        "start": 91.74,
+                        "end": 91.98
+                    },
+                    {
+                        "word": "sequence.",
+                        "start": 91.98,
+                        "end": 92.36
+                    }
+                ]
+            },
+            {
+                "start": 92.68,
+                "end": 94.82,
+                "text": "the one -dimensional real numbers.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 92.68,
+                        "end": 93.18
+                    },
+                    {
+                        "word": "one",
+                        "start": 93.18,
+                        "end": 93.36
+                    },
+                    {
+                        "word": "-dimensional",
+                        "start": 93.36,
+                        "end": 93.78
+                    },
+                    {
+                        "word": "real",
+                        "start": 93.78,
+                        "end": 94.24
+                    },
+                    {
+                        "word": "numbers.",
+                        "start": 94.24,
+                        "end": 94.64
+                    }
+                ]
+            },
+            {
+                "start": 94.82,
+                "end": 96.72,
+                "text": "okay, 1d. the two -dimensional",
+                "words": [
+                    {
+                        "word": "okay,",
+                        "start": 94.82,
+                        "end": 95.06
+                    },
+                    {
+                        "word": "1d.",
+                        "start": 95.22,
+                        "end": 95.46
+                    },
+                    {
+                        "word": "the",
+                        "start": 95.72,
+                        "end": 96.1
+                    },
+                    {
+                        "word": "two",
+                        "start": 96.1,
+                        "end": 96.34
+                    },
+                    {
+                        "word": "-dimensional",
+                        "start": 96.34,
+                        "end": 96.72
+                    }
+                ]
+            },
+            {
+                "start": 96.72,
+                "end": 98.14,
+                "text": "complex numbers. 2d.",
+                "words": [
+                    {
+                        "word": "complex",
+                        "start": 96.72,
+                        "end": 97.18
+                    },
+                    {
+                        "word": "numbers.",
+                        "start": 97.18,
+                        "end": 97.62
+                    },
+                    {
+                        "word": "2d.",
+                        "start": 97.88,
+                        "end": 98.14
+                    }
+                ]
+            },
+            {
+                "start": 98.14,
+                "end": 101.0,
+                "text": "the four -dimensional quaternions.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 98.14,
+                        "end": 98.9
+                    },
+                    {
+                        "word": "four",
+                        "start": 98.9,
+                        "end": 99.16
+                    },
+                    {
+                        "word": "-dimensional",
+                        "start": 99.16,
+                        "end": 99.6
+                    },
+                    {
+                        "word": "quaternions.",
+                        "start": 99.6,
+                        "end": 100.6
+                    }
+                ]
+            },
+            {
+                "start": 101.0,
+                "end": 102.22,
+                "text": "and the eight -dimensional",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 101.0,
+                        "end": 101.44
+                    },
+                    {
+                        "word": "the",
+                        "start": 101.44,
+                        "end": 101.56
+                    },
+                    {
+                        "word": "eight",
+                        "start": 101.56,
+                        "end": 101.78
+                    },
+                    {
+                        "word": "-dimensional",
+                        "start": 101.78,
+                        "end": 102.22
+                    }
+                ]
+            },
+            {
+                "start": 102.22,
+                "end": 104.24,
+                "text": "octonions. those are the sacred",
+                "words": [
+                    {
+                        "word": "octonions.",
+                        "start": 102.22,
+                        "end": 102.94
+                    },
+                    {
+                        "word": "those",
+                        "start": 103.32,
+                        "end": 103.76
+                    },
+                    {
+                        "word": "are",
+                        "start": 103.76,
+                        "end": 103.88
+                    },
+                    {
+                        "word": "the",
+                        "start": 103.88,
+                        "end": 103.96
+                    },
+                    {
+                        "word": "sacred",
+                        "start": 103.96,
+                        "end": 104.24
+                    }
+                ]
+            },
+            {
+                "start": 104.24,
+                "end": 106.2,
+                "text": "four. wow. and i want to",
+                "words": [
+                    {
+                        "word": "four.",
+                        "start": 104.24,
+                        "end": 104.48
+                    },
+                    {
+                        "word": "wow.",
+                        "start": 104.76,
+                        "end": 105.2
+                    },
+                    {
+                        "word": "and",
+                        "start": 105.48,
+                        "end": 105.88
+                    },
+                    {
+                        "word": "i",
+                        "start": 105.88,
+                        "end": 106.0
+                    },
+                    {
+                        "word": "want",
+                        "start": 106.0,
+                        "end": 106.14
+                    },
+                    {
+                        "word": "to",
+                        "start": 106.14,
+                        "end": 106.2
+                    }
+                ]
+            },
+            {
+                "start": 106.2,
+                "end": 106.96,
+                "text": "remind our listeners,",
+                "words": [
+                    {
+                        "word": "remind",
+                        "start": 106.2,
+                        "end": 106.44
+                    },
+                    {
+                        "word": "our",
+                        "start": 106.44,
+                        "end": 106.6
+                    },
+                    {
+                        "word": "listeners,",
+                        "start": 106.6,
+                        "end": 106.86
+                    }
+                ]
+            },
+            {
+                "start": 106.96,
+                "end": 108.08,
+                "text": "you do not need to memorize",
+                "words": [
+                    {
+                        "word": "you",
+                        "start": 106.96,
+                        "end": 107.14
+                    },
+                    {
+                        "word": "do",
+                        "start": 107.14,
+                        "end": 107.24
+                    },
+                    {
+                        "word": "not",
+                        "start": 107.24,
+                        "end": 107.46
+                    },
+                    {
+                        "word": "need",
+                        "start": 107.46,
+                        "end": 107.6
+                    },
+                    {
+                        "word": "to",
+                        "start": 107.6,
+                        "end": 107.74
+                    },
+                    {
+                        "word": "memorize",
+                        "start": 107.74,
+                        "end": 108.08
+                    }
+                ]
+            },
+            {
+                "start": 108.08,
+                "end": 109.72,
+                "text": "or know the complex equations for",
+                "words": [
+                    {
+                        "word": "or",
+                        "start": 108.08,
+                        "end": 108.36
+                    },
+                    {
+                        "word": "know",
+                        "start": 108.36,
+                        "end": 108.5
+                    },
+                    {
+                        "word": "the",
+                        "start": 108.5,
+                        "end": 108.62
+                    },
+                    {
+                        "word": "complex",
+                        "start": 108.62,
+                        "end": 109.0
+                    },
+                    {
+                        "word": "equations",
+                        "start": 109.0,
+                        "end": 109.5
+                    },
+                    {
+                        "word": "for",
+                        "start": 109.5,
+                        "end": 109.72
+                    }
+                ]
+            },
+            {
+                "start": 109.72,
+                "end": 111.3,
+                "text": "these to understand their impact.",
+                "words": [
+                    {
+                        "word": "these",
+                        "start": 109.72,
+                        "end": 109.9
+                    },
+                    {
+                        "word": "to",
+                        "start": 109.9,
+                        "end": 110.04
+                    },
+                    {
+                        "word": "understand",
+                        "start": 110.04,
+                        "end": 110.38
+                    },
+                    {
+                        "word": "their",
+                        "start": 110.38,
+                        "end": 110.56
+                    },
+                    {
+                        "word": "impact.",
+                        "start": 110.56,
+                        "end": 110.88
+                    }
+                ]
+            },
+            {
+                "start": 111.3,
+                "end": 113.22,
+                "text": "you can find the geometric visual",
+                "words": [
+                    {
+                        "word": "you",
+                        "start": 111.3,
+                        "end": 111.74
+                    },
+                    {
+                        "word": "can",
+                        "start": 111.74,
+                        "end": 111.86
+                    },
+                    {
+                        "word": "find",
+                        "start": 111.86,
+                        "end": 112.08
+                    },
+                    {
+                        "word": "the",
+                        "start": 112.08,
+                        "end": 112.24
+                    },
+                    {
+                        "word": "geometric",
+                        "start": 112.24,
+                        "end": 112.72
+                    },
+                    {
+                        "word": "visual",
+                        "start": 112.72,
+                        "end": 113.22
+                    }
+                ]
+            },
+            {
+                "start": 113.22,
+                "end": 114.96,
+                "text": "representations on our deep dive",
+                "words": [
+                    {
+                        "word": "representations",
+                        "start": 113.22,
+                        "end": 113.84
+                    },
+                    {
+                        "word": "on",
+                        "start": 113.84,
+                        "end": 114.34
+                    },
+                    {
+                        "word": "our",
+                        "start": 114.34,
+                        "end": 114.54
+                    },
+                    {
+                        "word": "deep",
+                        "start": 114.54,
+                        "end": 114.74
+                    },
+                    {
+                        "word": "dive",
+                        "start": 114.74,
+                        "end": 114.96
+                    }
+                ]
+            },
+            {
+                "start": 114.96,
+                "end": 116.84,
+                "text": "website. definitely check those",
+                "words": [
+                    {
+                        "word": "website.",
+                        "start": 114.96,
+                        "end": 115.38
+                    },
+                    {
+                        "word": "definitely",
+                        "start": 116.02,
+                        "end": 116.46
+                    },
+                    {
+                        "word": "check",
+                        "start": 116.46,
+                        "end": 116.66
+                    },
+                    {
+                        "word": "those",
+                        "start": 116.66,
+                        "end": 116.84
+                    }
+                ]
+            },
+            {
+                "start": 116.84,
+                "end": 118.44,
+                "text": "out. what you need to firmly",
+                "words": [
+                    {
+                        "word": "out.",
+                        "start": 116.84,
+                        "end": 117.06
+                    },
+                    {
+                        "word": "what",
+                        "start": 117.06,
+                        "end": 117.72
+                    },
+                    {
+                        "word": "you",
+                        "start": 117.72,
+                        "end": 117.88
+                    },
+                    {
+                        "word": "need",
+                        "start": 117.88,
+                        "end": 118.08
+                    },
+                    {
+                        "word": "to",
+                        "start": 118.08,
+                        "end": 118.2
+                    },
+                    {
+                        "word": "firmly",
+                        "start": 118.2,
+                        "end": 118.44
+                    }
+                ]
+            },
+            {
+                "start": 118.44,
+                "end": 119.9,
+                "text": "grasp is simply the dimensional",
+                "words": [
+                    {
+                        "word": "grasp",
+                        "start": 118.44,
+                        "end": 118.84
+                    },
+                    {
+                        "word": "is",
+                        "start": 118.84,
+                        "end": 119.06
+                    },
+                    {
+                        "word": "simply",
+                        "start": 119.06,
+                        "end": 119.28
+                    },
+                    {
+                        "word": "the",
+                        "start": 119.28,
+                        "end": 119.48
+                    },
+                    {
+                        "word": "dimensional",
+                        "start": 119.48,
+                        "end": 119.9
+                    }
+                ]
+            },
+            {
+                "start": 119.9,
+                "end": 122.72,
+                "text": "expansion. 1d, 2d,",
+                "words": [
+                    {
+                        "word": "expansion.",
+                        "start": 119.9,
+                        "end": 120.52
+                    },
+                    {
+                        "word": "1d,",
+                        "start": 120.9,
+                        "end": 121.52
+                    },
+                    {
+                        "word": "2d,",
+                        "start": 121.86,
+                        "end": 122.32
+                    }
+                ]
+            },
+            {
+                "start": 122.72,
+                "end": 124.36,
+                "text": "4d, and 8d.",
+                "words": [
+                    {
+                        "word": "4d,",
+                        "start": 122.72,
+                        "end": 123.2
+                    },
+                    {
+                        "word": "and",
+                        "start": 123.28,
+                        "end": 123.62
+                    },
+                    {
+                        "word": "8d.",
+                        "start": 123.62,
+                        "end": 124.02
+                    }
+                ]
+            },
+            {
+                "start": 124.36,
+                "end": 125.96,
+                "text": "these are the only dimensional",
+                "words": [
+                    {
+                        "word": "these",
+                        "start": 124.36,
+                        "end": 124.94
+                    },
+                    {
+                        "word": "are",
+                        "start": 124.94,
+                        "end": 125.12
+                    },
+                    {
+                        "word": "the",
+                        "start": 125.12,
+                        "end": 125.28
+                    },
+                    {
+                        "word": "only",
+                        "start": 125.28,
+                        "end": 125.54
+                    },
+                    {
+                        "word": "dimensional",
+                        "start": 125.54,
+                        "end": 125.96
+                    }
+                ]
+            },
+            {
+                "start": 125.96,
+                "end": 127.46,
+                "text": "layers where a mathematical system",
+                "words": [
+                    {
+                        "word": "layers",
+                        "start": 125.96,
+                        "end": 126.26
+                    },
+                    {
+                        "word": "where",
+                        "start": 126.26,
+                        "end": 126.5
+                    },
+                    {
+                        "word": "a",
+                        "start": 126.5,
+                        "end": 126.64
+                    },
+                    {
+                        "word": "mathematical",
+                        "start": 126.64,
+                        "end": 127.0
+                    },
+                    {
+                        "word": "system",
+                        "start": 127.0,
+                        "end": 127.46
+                    }
+                ]
+            },
+            {
+                "start": 127.46,
+                "end": 129.32,
+                "text": "is completely free of zero",
+                "words": [
+                    {
+                        "word": "is",
+                        "start": 127.46,
+                        "end": 127.86
+                    },
+                    {
+                        "word": "completely",
+                        "start": 127.86,
+                        "end": 128.24
+                    },
+                    {
+                        "word": "free",
+                        "start": 128.24,
+                        "end": 128.64
+                    },
+                    {
+                        "word": "of",
+                        "start": 128.64,
+                        "end": 129.1
+                    },
+                    {
+                        "word": "zero",
+                        "start": 129.1,
+                        "end": 129.32
+                    }
+                ]
+            },
+            {
+                "start": 129.32,
+                "end": 131.06,
+                "text": "divisors. it is genuinely",
+                "words": [
+                    {
+                        "word": "divisors.",
+                        "start": 129.32,
+                        "end": 129.76
+                    },
+                    {
+                        "word": "it",
+                        "start": 129.76,
+                        "end": 130.26
+                    },
+                    {
+                        "word": "is",
+                        "start": 130.26,
+                        "end": 130.42
+                    },
+                    {
+                        "word": "genuinely",
+                        "start": 130.42,
+                        "end": 131.06
+                    }
+                ]
+            },
+            {
+                "start": 131.06,
+                "end": 133.56,
+                "text": "marvelous and incredibly eerie.",
+                "words": [
+                    {
+                        "word": "marvelous",
+                        "start": 131.06,
+                        "end": 131.66
+                    },
+                    {
+                        "word": "and",
+                        "start": 131.66,
+                        "end": 132.14
+                    },
+                    {
+                        "word": "incredibly",
+                        "start": 132.14,
+                        "end": 132.94
+                    },
+                    {
+                        "word": "eerie.",
+                        "start": 132.94,
+                        "end": 133.36
+                    }
+                ]
+            },
+            {
+                "start": 133.56,
+                "end": 135.28,
+                "text": "you have this boundless landscape",
+                "words": [
+                    {
+                        "word": "you",
+                        "start": 133.56,
+                        "end": 133.9
+                    },
+                    {
+                        "word": "have",
+                        "start": 133.9,
+                        "end": 134.08
+                    },
+                    {
+                        "word": "this",
+                        "start": 134.08,
+                        "end": 134.28
+                    },
+                    {
+                        "word": "boundless",
+                        "start": 134.28,
+                        "end": 134.8
+                    },
+                    {
+                        "word": "landscape",
+                        "start": 134.8,
+                        "end": 135.28
+                    }
+                ]
+            },
+            {
+                "start": 135.28,
+                "end": 137.12,
+                "text": "of potential dimensional spaces,",
+                "words": [
+                    {
+                        "word": "of",
+                        "start": 135.28,
+                        "end": 135.54
+                    },
+                    {
+                        "word": "potential",
+                        "start": 135.54,
+                        "end": 136.1
+                    },
+                    {
+                        "word": "dimensional",
+                        "start": 136.1,
+                        "end": 136.54
+                    },
+                    {
+                        "word": "spaces,",
+                        "start": 136.54,
+                        "end": 137.12
+                    }
+                ]
+            },
+            {
+                "start": 137.12,
+                "end": 140.44,
+                "text": "but flawless, unbreakable logic is",
+                "words": [
+                    {
+                        "word": "but",
+                        "start": 137.12,
+                        "end": 137.88
+                    },
+                    {
+                        "word": "flawless,",
+                        "start": 137.88,
+                        "end": 138.62
+                    },
+                    {
+                        "word": "unbreakable",
+                        "start": 139.14,
+                        "end": 139.72
+                    },
+                    {
+                        "word": "logic",
+                        "start": 139.72,
+                        "end": 140.08
+                    },
+                    {
+                        "word": "is",
+                        "start": 140.08,
+                        "end": 140.44
+                    }
+                ]
+            },
+            {
+                "start": 140.44,
+                "end": 142.28,
+                "text": "strictly restricted to just these",
+                "words": [
+                    {
+                        "word": "strictly",
+                        "start": 140.44,
+                        "end": 141.04
+                    },
+                    {
+                        "word": "restricted",
+                        "start": 141.04,
+                        "end": 141.54
+                    },
+                    {
+                        "word": "to",
+                        "start": 141.54,
+                        "end": 141.74
+                    },
+                    {
+                        "word": "just",
+                        "start": 141.74,
+                        "end": 142.0
+                    },
+                    {
+                        "word": "these",
+                        "start": 142.0,
+                        "end": 142.28
+                    }
+                ]
+            },
+            {
+                "start": 142.28,
+                "end": 144.02,
+                "text": "four specific layered",
+                "words": [
+                    {
+                        "word": "four",
+                        "start": 142.28,
+                        "end": 142.74
+                    },
+                    {
+                        "word": "specific",
+                        "start": 142.74,
+                        "end": 143.64
+                    },
+                    {
+                        "word": "layered",
+                        "start": 143.64,
+                        "end": 144.02
+                    }
+                ]
+            },
+            {
+                "start": 144.02,
+                "end": 145.44,
+                "text": "architectures. it is.",
+                "words": [
+                    {
+                        "word": "architectures.",
+                        "start": 144.02,
+                        "end": 144.74
+                    },
+                    {
+                        "word": "it",
+                        "start": 144.88,
+                        "end": 145.18
+                    },
+                    {
+                        "word": "is.",
+                        "start": 145.18,
+                        "end": 145.34
+                    }
+                ]
+            },
+            {
+                "start": 145.44,
+                "end": 146.66,
+                "text": "the purity of mathematics,",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 145.44,
+                        "end": 145.58
+                    },
+                    {
+                        "word": "purity",
+                        "start": 145.58,
+                        "end": 145.98
+                    },
+                    {
+                        "word": "of",
+                        "start": 145.98,
+                        "end": 146.2
+                    },
+                    {
+                        "word": "mathematics,",
+                        "start": 146.2,
+                        "end": 146.66
+                    }
+                ]
+            },
+            {
+                "start": 146.66,
+                "end": 149.14,
+                "text": "the ability to avoid those logical",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 146.66,
+                        "end": 147.18
+                    },
+                    {
+                        "word": "ability",
+                        "start": 147.18,
+                        "end": 147.58
+                    },
+                    {
+                        "word": "to",
+                        "start": 147.58,
+                        "end": 147.86
+                    },
+                    {
+                        "word": "avoid",
+                        "start": 147.86,
+                        "end": 148.34
+                    },
+                    {
+                        "word": "those",
+                        "start": 148.34,
+                        "end": 148.72
+                    },
+                    {
+                        "word": "logical",
+                        "start": 148.72,
+                        "end": 149.14
+                    }
+                ]
+            },
+            {
+                "start": 149.14,
+                "end": 151.02,
+                "text": "black holes, hard stops at",
+                "words": [
+                    {
+                        "word": "black",
+                        "start": 149.14,
+                        "end": 149.36
+                    },
+                    {
+                        "word": "holes,",
+                        "start": 149.36,
+                        "end": 149.74
+                    },
+                    {
+                        "word": "hard",
+                        "start": 149.92,
+                        "end": 150.22
+                    },
+                    {
+                        "word": "stops",
+                        "start": 150.22,
+                        "end": 150.56
+                    },
+                    {
+                        "word": "at",
+                        "start": 150.56,
+                        "end": 151.02
+                    }
+                ]
+            },
+            {
+                "start": 151.02,
+                "end": 152.46,
+                "text": "dimension eight. it is a hard",
+                "words": [
+                    {
+                        "word": "dimension",
+                        "start": 151.02,
+                        "end": 151.36
+                    },
+                    {
+                        "word": "eight.",
+                        "start": 151.36,
+                        "end": 151.66
+                    },
+                    {
+                        "word": "it",
+                        "start": 151.84,
+                        "end": 152.08
+                    },
+                    {
+                        "word": "is",
+                        "start": 152.08,
+                        "end": 152.22
+                    },
+                    {
+                        "word": "a",
+                        "start": 152.22,
+                        "end": 152.32
+                    },
+                    {
+                        "word": "hard",
+                        "start": 152.32,
+                        "end": 152.46
+                    }
+                ]
+            },
+            {
+                "start": 152.46,
+                "end": 154.2,
+                "text": "stop. and as we are about",
+                "words": [
+                    {
+                        "word": "stop.",
+                        "start": 152.46,
+                        "end": 152.72
+                    },
+                    {
+                        "word": "and",
+                        "start": 152.72,
+                        "end": 153.54
+                    },
+                    {
+                        "word": "as",
+                        "start": 153.54,
+                        "end": 153.8
+                    },
+                    {
+                        "word": "we",
+                        "start": 153.8,
+                        "end": 153.94
+                    },
+                    {
+                        "word": "are",
+                        "start": 153.94,
+                        "end": 154.04
+                    },
+                    {
+                        "word": "about",
+                        "start": 154.04,
+                        "end": 154.2
+                    }
+                ]
+            },
+            {
+                "start": 154.2,
+                "end": 155.88,
+                "text": "to explore, these four",
+                "words": [
+                    {
+                        "word": "to",
+                        "start": 154.2,
+                        "end": 154.34
+                    },
+                    {
+                        "word": "explore,",
+                        "start": 154.34,
+                        "end": 154.72
+                    },
+                    {
+                        "word": "these",
+                        "start": 155.02,
+                        "end": 155.6
+                    },
+                    {
+                        "word": "four",
+                        "start": 155.6,
+                        "end": 155.88
+                    }
+                ]
+            },
+            {
+                "start": 155.88,
+                "end": 157.4,
+                "text": "mathematical systems aren't just",
+                "words": [
+                    {
+                        "word": "mathematical",
+                        "start": 155.88,
+                        "end": 156.32
+                    },
+                    {
+                        "word": "systems",
+                        "start": 156.32,
+                        "end": 156.88
+                    },
+                    {
+                        "word": "aren't",
+                        "start": 156.88,
+                        "end": 157.24
+                    },
+                    {
+                        "word": "just",
+                        "start": 157.24,
+                        "end": 157.4
+                    }
+                ]
+            },
+            {
+                "start": 157.4,
+                "end": 159.74,
+                "text": "abstract ideas existing in a dusty",
+                "words": [
+                    {
+                        "word": "abstract",
+                        "start": 157.4,
+                        "end": 157.84
+                    },
+                    {
+                        "word": "ideas",
+                        "start": 157.84,
+                        "end": 158.44
+                    },
+                    {
+                        "word": "existing",
+                        "start": 158.44,
+                        "end": 159.2
+                    },
+                    {
+                        "word": "in",
+                        "start": 159.2,
+                        "end": 159.36
+                    },
+                    {
+                        "word": "a",
+                        "start": 159.36,
+                        "end": 159.44
+                    },
+                    {
+                        "word": "dusty",
+                        "start": 159.44,
+                        "end": 159.74
+                    }
+                ]
+            },
+            {
+                "start": 159.74,
+                "end": 162.42,
+                "text": "university textbook. they are the",
+                "words": [
+                    {
+                        "word": "university",
+                        "start": 159.74,
+                        "end": 160.68
+                    },
+                    {
+                        "word": "textbook.",
+                        "start": 160.68,
+                        "end": 161.12
+                    },
+                    {
+                        "word": "they",
+                        "start": 161.54,
+                        "end": 162.1
+                    },
+                    {
+                        "word": "are",
+                        "start": 162.1,
+                        "end": 162.24
+                    },
+                    {
+                        "word": "the",
+                        "start": 162.24,
+                        "end": 162.42
+                    }
+                ]
+            },
+            {
+                "start": 162.42,
+                "end": 165.06,
+                "text": "exact literal blueprints of our",
+                "words": [
+                    {
+                        "word": "exact",
+                        "start": 162.42,
+                        "end": 163.04
+                    },
+                    {
+                        "word": "literal",
+                        "start": 163.04,
+                        "end": 164.04
+                    },
+                    {
+                        "word": "blueprints",
+                        "start": 164.04,
+                        "end": 164.68
+                    },
+                    {
+                        "word": "of",
+                        "start": 164.68,
+                        "end": 164.96
+                    },
+                    {
+                        "word": "our",
+                        "start": 164.96,
+                        "end": 165.06
+                    }
+                ]
+            },
+            {
+                "start": 165.06,
+                "end": 167.44,
+                "text": "physical universe. i can't wait to",
+                "words": [
+                    {
+                        "word": "physical",
+                        "start": 165.06,
+                        "end": 165.34
+                    },
+                    {
+                        "word": "universe.",
+                        "start": 165.34,
+                        "end": 165.76
+                    },
+                    {
+                        "word": "i",
+                        "start": 166.44,
+                        "end": 166.72
+                    },
+                    {
+                        "word": "can't",
+                        "start": 166.72,
+                        "end": 167.18
+                    },
+                    {
+                        "word": "wait",
+                        "start": 167.18,
+                        "end": 167.32
+                    },
+                    {
+                        "word": "to",
+                        "start": 167.32,
+                        "end": 167.44
+                    }
+                ]
+            },
+            {
+                "start": 167.44,
+                "end": 168.17,
+                "text": "get into this.",
+                "words": [
+                    {
+                        "word": "get",
+                        "start": 167.44,
+                        "end": 167.56
+                    },
+                    {
+                        "word": "into",
+                        "start": 167.56,
+                        "end": 167.74
+                    },
+                    {
+                        "word": "this.",
+                        "start": 167.74,
+                        "end": 168.02
+                    }
+                ]
+            }
+        ],
+        "_caption_sig": "2490f1a3325d17397a94621e1fd3b573",
+        "rendered_duration": 178.0,
+        "audio_duration": 172.27,
+        "intro_offset": 1.7,
+        "outro_duration": 5.0,
+        "source_start": 1583.77,
+        "source_end": 1746.8,
+        "_audio_sig": "a949f12964b06258cb0d4babcfd6fbe2",
+        "_compiled_sig": "25d76d128490b5aa4b5c154af7b7a369",
+        "published": true,
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/250/clips/250-9.mp4"
     },
     {
         "num": 10,
