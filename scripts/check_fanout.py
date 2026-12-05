@@ -37,6 +37,9 @@ def mirror_tree_files(sub):
 PAIRS = (
     [(WORKBENCH / "ingest" / f, MDINGEST / "ingest" / f) for f in mirror_tree_files("ingest")]
     + [(WORKBENCH / "ddma" / f, MDINGEST / "ddma" / f) for f in mirror_tree_files("ddma")]
+    + [(WORKBENCH / "rclone" / f, MDINGEST / "rclone" / f) for f in (
+        "bisync-filters.txt", "disable-sync.sh", "sync-gdrive.sh", "sync-lease.sh",
+    )]
     + [(WORKBENCH / "scripts" / "verify_post_push.py", MDINGEST / "scripts" / "verify_post_push.py")]
     + [(WORKBENCH / "settings.template.json", MDINGEST / "settings.template.json")]
 )
