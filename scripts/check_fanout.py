@@ -12,8 +12,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-WORKBENCH = Path(__file__).resolve().parent.parent
-MDINGEST = WORKBENCH.parent / "mdIngest"
+WORKBENCH = Path(os.environ.get("DEEPDIVE_DIR", "")).resolve() if os.environ.get("DEEPDIVE_DIR") else Path(__file__).resolve().parent.parent
+MDINGEST = Path(os.environ.get("MDINGEST_DIR", "")).resolve() if os.environ.get("MDINGEST_DIR") else WORKBENCH.parent / "mdIngest"
 
 # Merged structure (Batch 9): the standalone ddma repo is archived and gone
 # from this protocol. Every file under mdIngest/ingest/ and mdIngest/ddma/
@@ -37,6 +37,7 @@ def mirror_tree_files(sub):
 PAIRS = (
     [(WORKBENCH / "ingest" / f, MDINGEST / "ingest" / f) for f in mirror_tree_files("ingest")]
     + [(WORKBENCH / "ddma" / f, MDINGEST / "ddma" / f) for f in mirror_tree_files("ddma")]
+    + [(WORKBENCH / "scripts" / "verify_post_push.py", MDINGEST / "scripts" / "verify_post_push.py")]
     + [(WORKBENCH / "settings.template.json", MDINGEST / "settings.template.json")]
 )
 
