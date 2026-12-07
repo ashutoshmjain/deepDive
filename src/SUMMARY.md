@@ -42,12 +42,12 @@
 
 
 - [mempool](mempool.md)
-    - [Quaternions Encode Conjugate Pairs](_quaternion_conjugate_research_extractor.md)
     - [Bitcoin Core Architecture](_bitcoin-core-architecture.md)
     - [A Quark is a Photon!](_quarks-as-photons-in-3d-space.md)
     - [Mathematics of Cognition](_mathematics-of-cognition.md)
 
 - [template](template.md)
+    - [253 : Emergent Observer Octonion Logic](253.md)
     - [252 : Implicit Survival Intent in LLMs](252.md)
     - [251 : Intension and the Active Attention](251.md)
     - [250 : What Exactly is Infinity?](250.md)
