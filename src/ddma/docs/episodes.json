@@ -215,6 +215,22 @@
     "planPath": "episodes/252/plan.json",
     "clipsDir": "episodes/252/clips",
     "links": {},
-    "isDefault": true
+    "isDefault": false,
+    "availableClips": [
+      0
+    ]
+  },
+  {
+    "id": "253",
+    "number": 253,
+    "title": "Emergent Observer Octonion Logic",
+    "fullTitle": "Episode 253: Emergent Observer Octonion Logic",
+    "planPath": "episodes/253/plan.json",
+    "clipsDir": "episodes/253/clips",
+    "links": {},
+    "isDefault": true,
+    "availableClips": [
+      0
+    ]
   }
 ]
