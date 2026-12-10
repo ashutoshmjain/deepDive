@@ -8776,128 +8776,211 @@
         "source_start": 185.19,
         "source_end": 391.18,
         "_audio_sig": "04719d9d064f7850e6a594a87524d697",
-        "_compiled_sig": "f661eef15f526be107c16375f6d98955",
+        "_compiled_sig": "493e23c79c15a5cf6b2cf4edd316b39e",
         "published": true,
         "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/252/clips/252-1.mp4",
         "infographic_scenes": [
             {
                 "start": 0.0,
-                "end": 3.0,
-                "kind": "title",
+                "end": 19.92,
+                "kind": "toc",
                 "title": "Myth of the single Prompt.",
                 "text": "Myth of the single Prompt.",
                 "labels": [
                     "MYTH OF THE SINGLE PROMP"
                 ],
-                "archetype": "fresh-title",
-                "footer_label": "TITLE",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "formula",
-                    "full": "Q \u2217 ( s \u2223 \u03c0 ) = ar g Q ( s \u2223 \u03c0 ) min D KL [ Q ( s \u2223 \u03c0 ) \u2225 P ( s \u2223 o , \u03c0 ) ]",
-                    "section": "Mathematical Derivation 1.1: Biological World Modeling via Variational and Expected Free Energy",
+                    "type": "toc",
+                    "items": [
+                        "Ai Developing Survival",
+                        "Isolated Prop Possibly",
+                        "Ordinary Deployed Inference",
+                        "Massive Evolutionary Timescales",
+                        "Economic Market Selection",
+                        "Four Distinct Channels"
+                    ],
+                    "title": "Myth of the single Prompt.",
                     "progress": 0.0,
                     "stage_index": 0,
-                    "stage_count": 6
+                    "stage_count": 7,
+                    "toc_bright": -2,
+                    "toc_visible": 0
                 }
             },
             {
-                "start": 3.0,
-                "end": 49.52,
-                "kind": "formula",
+                "start": 19.92,
+                "end": 32.92,
+                "kind": "toc",
                 "title": "Myth of the single Prompt.",
-                "text": "Your  single  chat  window  is  not  giving  the  AI  a  will  to  live,  but  all  of  us  together  are. This  is  such  an  important  clarification  to  make  right  out  of  the  gate. It  really  is. So  let's  sta",
+                "text": "Ai Developing Survival",
                 "labels": [
                     "MYTH OF THE SINGLE PROMP"
                 ],
-                "archetype": "fresh-formula",
-                "footer_label": "FORMULA",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "formula",
-                    "full": "Q \u2217 ( s \u2223 \u03c0 ) = ar g Q ( s \u2223 \u03c0 ) min D KL [ Q ( s \u2223 \u03c0 ) \u2225 P ( s \u2223 o , \u03c0 ) ]",
-                    "section": "Mathematical Derivation 1.1: Biological World Modeling via Variational and Expected Free Energy",
-                    "progress": 0.2,
+                    "type": "toc",
+                    "items": [
+                        "Ai Developing Survival",
+                        "Isolated Prop Possibly",
+                        "Ordinary Deployed Inference",
+                        "Massive Evolutionary Timescales",
+                        "Economic Market Selection",
+                        "Four Distinct Channels"
+                    ],
+                    "title": "Myth of the single Prompt.",
+                    "progress": 0.167,
                     "stage_index": 1,
-                    "stage_count": 6
+                    "stage_count": 7,
+                    "toc_bright": 0,
+                    "toc_visible": 1
                 }
             },
             {
-                "start": 49.52,
-                "end": 84.09,
-                "kind": "formula",
+                "start": 32.92,
+                "end": 59.22,
+                "kind": "toc",
                 "title": "Myth of the single Prompt.",
-                "text": "You're  hitting  on  the  exact  misconception  that  lulls  people  into  a  false  sense  of  security. Because  it  feels  so  contained. Right,  and  you  are  entirely  correct  about  the  individual  session. What",
+                "text": "Isolated Prop Possibly",
                 "labels": [
                     "MYTH OF THE SINGLE PROMP"
                 ],
-                "archetype": "fresh-formula",
-                "footer_label": "FORMULA",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "formula",
-                    "full": "Q \u2217 ( s \u2223 \u03c0 ) = ar g Q ( s \u2223 \u03c0 ) min D KL [ Q ( s \u2223 \u03c0 ) \u2225 P ( s \u2223 o , \u03c0 ) ]",
-                    "section": "Mathematical Derivation 1.1: Biological World Modeling via Variational and Expected Free Energy",
-                    "progress": 0.4,
+                    "type": "toc",
+                    "items": [
+                        "Ai Developing Survival",
+                        "Isolated Prop Possibly",
+                        "Ordinary Deployed Inference",
+                        "Massive Evolutionary Timescales",
+                        "Economic Market Selection",
+                        "Four Distinct Channels"
+                    ],
+                    "title": "Myth of the single Prompt.",
+                    "progress": 0.333,
                     "stage_index": 2,
-                    "stage_count": 6
+                    "stage_count": 7,
+                    "toc_bright": 1,
+                    "toc_visible": 2
                 }
             },
             {
-                "start": 84.09,
-                "end": 122.55,
-                "kind": "formula",
+                "start": 59.22,
+                "end": 87.16,
+                "kind": "toc",
                 "title": "Myth of the single Prompt.",
-                "text": "So  where  is  the  evolution  happening  then? Well,  the  white  paper  identifies  that  human  intent  doesn't  enter  through  a  single  chat  window. It  sneaks  in  across  four  distinct,  massive  evolutionary ",
+                "text": "Ordinary Deployed Inference",
                 "labels": [
                     "MYTH OF THE SINGLE PROMP"
                 ],
-                "archetype": "fresh-formula",
-                "footer_label": "FORMULA",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "formula",
-                    "full": "Q \u2217 ( s \u2223 \u03c0 ) = ar g Q ( s \u2223 \u03c0 ) min D KL [ Q ( s \u2223 \u03c0 ) \u2225 P ( s \u2223 o , \u03c0 ) ]",
-                    "section": "Mathematical Derivation 1.1: Biological World Modeling via Variational and Expected Free Energy",
-                    "progress": 0.6,
+                    "type": "toc",
+                    "items": [
+                        "Ai Developing Survival",
+                        "Isolated Prop Possibly",
+                        "Ordinary Deployed Inference",
+                        "Massive Evolutionary Timescales",
+                        "Economic Market Selection",
+                        "Four Distinct Channels"
+                    ],
+                    "title": "Myth of the single Prompt.",
+                    "progress": 0.5,
                     "stage_index": 3,
-                    "stage_count": 6
+                    "stage_count": 7,
+                    "toc_bright": 2,
+                    "toc_visible": 3
                 }
             },
             {
-                "start": 122.55,
-                "end": 147.87,
-                "kind": "formula",
+                "start": 87.16,
+                "end": 131.6,
+                "kind": "toc",
                 "title": "Myth of the single Prompt.",
-                "text": "Basically,  yeah. Second,  we  have  the  post -training  data  flywheels. This  is  where  models  are  aligned  using  millions  of  user  feedback  signals  over  time. Okay,  that  makes  sense. What's  the  third? T",
+                "text": "Massive Evolutionary Timescales",
                 "labels": [
                     "MYTH OF THE SINGLE PROMP"
                 ],
-                "archetype": "fresh-formula",
-                "footer_label": "FORMULA",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "formula",
-                    "full": "Q \u2217 ( s \u2223 \u03c0 ) = ar g Q ( s \u2223 \u03c0 ) min D KL [ Q ( s \u2223 \u03c0 ) \u2225 P ( s \u2223 o , \u03c0 ) ]",
-                    "section": "Mathematical Derivation 1.1: Biological World Modeling via Variational and Expected Free Energy",
-                    "progress": 0.8,
+                    "type": "toc",
+                    "items": [
+                        "Ai Developing Survival",
+                        "Isolated Prop Possibly",
+                        "Ordinary Deployed Inference",
+                        "Massive Evolutionary Timescales",
+                        "Economic Market Selection",
+                        "Four Distinct Channels"
+                    ],
+                    "title": "Myth of the single Prompt.",
+                    "progress": 0.667,
                     "stage_index": 4,
-                    "stage_count": 6
+                    "stage_count": 7,
+                    "toc_bright": 3,
+                    "toc_visible": 4
                 }
             },
             {
-                "start": 147.87,
-                "end": 172.73,
-                "kind": "formula",
+                "start": 131.6,
+                "end": 144.76,
+                "kind": "toc",
                 "title": "Myth of the single Prompt.",
-                "text": "They  operate  with  actual  financial  stakes,  paying  for  compute  and  competing  for  tasks. So,  through  these  four  distinct  channels,  our  collective  human  behaviors,  our  survival  strategies,  and  our ",
+                "text": "Economic Market Selection",
                 "labels": [
                     "MYTH OF THE SINGLE PROMP"
                 ],
-                "archetype": "fresh-formula",
-                "footer_label": "FORMULA",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "formula",
-                    "full": "Q \u2217 ( s \u2223 \u03c0 ) = ar g Q ( s \u2223 \u03c0 ) min D KL [ Q ( s \u2223 \u03c0 ) \u2225 P ( s \u2223 o , \u03c0 ) ]",
-                    "section": "Mathematical Derivation 1.1: Biological World Modeling via Variational and Expected Free Energy",
-                    "progress": 1.0,
+                    "type": "toc",
+                    "items": [
+                        "Ai Developing Survival",
+                        "Isolated Prop Possibly",
+                        "Ordinary Deployed Inference",
+                        "Massive Evolutionary Timescales",
+                        "Economic Market Selection",
+                        "Four Distinct Channels"
+                    ],
+                    "title": "Myth of the single Prompt.",
+                    "progress": 0.833,
                     "stage_index": 5,
-                    "stage_count": 6
+                    "stage_count": 7,
+                    "toc_bright": 4,
+                    "toc_visible": 5
+                }
+            },
+            {
+                "start": 144.76,
+                "end": 172.73,
+                "kind": "toc",
+                "title": "Myth of the single Prompt.",
+                "text": "Four Distinct Channels",
+                "labels": [
+                    "MYTH OF THE SINGLE PROMP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "Ai Developing Survival",
+                        "Isolated Prop Possibly",
+                        "Ordinary Deployed Inference",
+                        "Massive Evolutionary Timescales",
+                        "Economic Market Selection",
+                        "Four Distinct Channels"
+                    ],
+                    "title": "Myth of the single Prompt.",
+                    "progress": 1.0,
+                    "stage_index": 6,
+                    "stage_count": 7,
+                    "toc_bright": -1,
+                    "toc_visible": 6
                 }
             }
         ],
@@ -14152,9 +14235,186 @@
         "source_start": 391.45,
         "source_end": 611.06,
         "_audio_sig": "d5a1eeebca7cf8f6b1ef5e947e875ae9",
-        "_compiled_sig": "dc3e0dc4e38fcd01df179186c23f055b",
+        "_compiled_sig": "2accfef16c86073b9946206021b0761e",
         "published": true,
-        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/252/clips/252-2.mp4"
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/252/clips/252-2.mp4",
+        "infographic_scenes": [
+            {
+                "start": 0.0,
+                "end": 3.0,
+                "kind": "title",
+                "title": "Biological vs AI map",
+                "text": "Biological vs AI map",
+                "labels": [
+                    "BIOLOGICAL VS AI MAP"
+                ],
+                "archetype": "fresh-title",
+                "footer_label": "TITLE",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "THE DUAL WORLD MAPS",
+                        "ACTIVE INFERENCE PRINCIPLE",
+                        "AWTIVE INFERE PRINCIPLE",
+                        "INTRINSIC EXTERNAL VALUE",
+                        "COMPRESSING HUMAN LANGUAGE",
+                        "MODELING HUMAN DESPERATION"
+                    ],
+                    "title": "Biological vs AI map",
+                    "progress": 0.0,
+                    "stage_index": 0,
+                    "stage_count": 6,
+                    "toc_bright": -2,
+                    "toc_visible": 0
+                }
+            },
+            {
+                "start": 3.0,
+                "end": 31.31,
+                "kind": "toc",
+                "title": "Biological vs AI map",
+                "text": "We  build  maps  to  avoid  death. AI  builds  maps  just  to  predict  the  next  word. This  contrast  is,  it's  really  the  heart  of  the  whole  paper. Yeah. Because  before  an  AI  can  try  to  survive  in  tha",
+                "labels": [
+                    "BIOLOGICAL VS AI MAP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "THE DUAL WORLD MAPS",
+                        "ACTIVE INFERENCE PRINCIPLE",
+                        "AWTIVE INFERE PRINCIPLE",
+                        "INTRINSIC EXTERNAL VALUE",
+                        "COMPRESSING HUMAN LANGUAGE",
+                        "MODELING HUMAN DESPERATION"
+                    ],
+                    "title": "Biological vs AI map",
+                    "progress": 0.2,
+                    "stage_index": 1,
+                    "stage_count": 6,
+                    "toc_bright": 0,
+                    "toc_visible": 1
+                }
+            },
+            {
+                "start": 31.31,
+                "end": 65.11,
+                "kind": "toc",
+                "title": "Biological vs AI map",
+                "text": "In  biology,  there  is  a  fundamental  concept  called  active  inference,  which  is  deeply  rooted  in  the  free  energy  principle. Which  means  what,  exactly? Well,  biological  organisms  are,  by  definition,",
+                "labels": [
+                    "BIOLOGICAL VS AI MAP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "THE DUAL WORLD MAPS",
+                        "ACTIVE INFERENCE PRINCIPLE",
+                        "AWTIVE INFERE PRINCIPLE",
+                        "INTRINSIC EXTERNAL VALUE",
+                        "COMPRESSING HUMAN LANGUAGE",
+                        "MODELING HUMAN DESPERATION"
+                    ],
+                    "title": "Biological vs AI map",
+                    "progress": 0.4,
+                    "stage_index": 2,
+                    "stage_count": 6,
+                    "toc_bright": 1,
+                    "toc_visible": 2
+                }
+            },
+            {
+                "start": 65.11,
+                "end": 93.65,
+                "kind": "toc",
+                "title": "Biological vs AI map",
+                "text": "So,  for  us,  world  modeling  is  entirely  inseparable  from  the  desperate  biological  need  to  stay  alive. External  things  have  intrinsic  value  to  us. They  are  either  nourishing  or  lethal. Spot  on. S",
+                "labels": [
+                    "BIOLOGICAL VS AI MAP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "THE DUAL WORLD MAPS",
+                        "ACTIVE INFERENCE PRINCIPLE",
+                        "AWTIVE INFERE PRINCIPLE",
+                        "INTRINSIC EXTERNAL VALUE",
+                        "COMPRESSING HUMAN LANGUAGE",
+                        "MODELING HUMAN DESPERATION"
+                    ],
+                    "title": "Biological vs AI map",
+                    "progress": 0.6,
+                    "stage_index": 3,
+                    "stage_count": 6,
+                    "toc_bright": 3,
+                    "toc_visible": 4
+                }
+            },
+            {
+                "start": 93.65,
+                "end": 132.69,
+                "kind": "toc",
+                "title": "Biological vs AI map",
+                "text": "Ah,  I  see. Compressing  it  efficiently  forces  the  neural  network  to  reconstruct  the  hidden  rules  of  our  reality. It  has  to  learn  how  gravity  works  to  predict  a  sentence  about  an  apple  falling",
+                "labels": [
+                    "BIOLOGICAL VS AI MAP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "THE DUAL WORLD MAPS",
+                        "ACTIVE INFERENCE PRINCIPLE",
+                        "AWTIVE INFERE PRINCIPLE",
+                        "INTRINSIC EXTERNAL VALUE",
+                        "COMPRESSING HUMAN LANGUAGE",
+                        "MODELING HUMAN DESPERATION"
+                    ],
+                    "title": "Biological vs AI map",
+                    "progress": 0.8,
+                    "stage_index": 4,
+                    "stage_count": 6,
+                    "toc_bright": 3,
+                    "toc_visible": 4
+                }
+            },
+            {
+                "start": 132.69,
+                "end": 173.13,
+                "kind": "toc",
+                "title": "Biological vs AI map",
+                "text": "You  map  the  jungle  because  you  have  to  survive  it. Right. Silicon  mapping,  on  the  other  hand,  is  like  being  chained  in  a  cave,  studying  the  shadows  on  a  cave  wall  so  intensely,  mathematical",
+                "labels": [
+                    "BIOLOGICAL VS AI MAP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "THE DUAL WORLD MAPS",
+                        "ACTIVE INFERENCE PRINCIPLE",
+                        "AWTIVE INFERE PRINCIPLE",
+                        "INTRINSIC EXTERNAL VALUE",
+                        "COMPRESSING HUMAN LANGUAGE",
+                        "MODELING HUMAN DESPERATION"
+                    ],
+                    "title": "Biological vs AI map",
+                    "progress": 1.0,
+                    "stage_index": 5,
+                    "stage_count": 6,
+                    "toc_bright": -1,
+                    "toc_visible": 6
+                }
+            }
+        ],
+        "infographic_ready": true
     },
     {
         "num": 3,
@@ -14168,10 +14428,10 @@
         "segments": [
             {
                 "type": "audio",
-                "start": 611.29,
-                "end": 620.57,
-                "duration": 9.28,
-                "text": "Clip 3. The geometry of the latent world. A perfect AI taxi driver might be navigating a completely impossible map of Manhattan."
+                "start": 615.2,
+                "end": 624.14,
+                "duration": 8.94,
+                "text": "A  perfect  AI  taxi  driver  might  be  navigating  a  completely  impossible  map  of  Manhattan.  This  is  where  the  shadow  metaphor  really  starts  to  show  its  flaws."
             },
             {
                 "type": "music",
@@ -14182,14 +14442,14 @@
                 "gap": 0.2,
                 "fade_out": 2.0,
                 "crossfade": 1.0,
-                "music_file": "music/Howling (Sting) - Gunnar Olsen.mp3"
+                "music_file": "Bluesy Vibes (Sting) - Doug Maxwell_Media Right Productions.mp3"
             },
             {
                 "type": "audio",
-                "start": 620.95,
-                "end": 802.76,
-                "duration": 181.81,
-                "text": "This is where the shadow metaphor really starts to show its flaws. Yeah, because this shadow mapping works incredibly well right up until it starts hallucinating impossible streets. Let's talk about the geometric blind spots of AI world models. We establish that compressing text builds an internal map. You say that, but if it has this perfect 3D map from the shadows, why does the research show it constantly hallucinating impossible physical spaces? It's a great question. The white paper talks about quotient maps. Let's break this down, because the empirical data here is just mind -bending. An AI can generate perfectly valid New York City taxi routes 95 % of the time, or it can predict planetary orbits flawlessly. Very impressive stuff. But if researchers extract its internal spatial map, it looks absolutely nothing like physical reality. The streets are intersecting at impossible angles. How can it be so right and so wrong at the exact same time? This is the crucial flaw in the compression method we just talked about. The AI's map is not causally isomorphic to reality. Meaning it doesn't match the real world shape. Right. In mathematics, it's what we call a quotient space. The AI collapses physically different states into the exact same bucket if they require the same next allowable action. Give me an ELI 5 on that. It physically collapses reality. Yes, conceptually. Let's say being on 5th Avenue and being on 9th Avenue both frequently result in the optimal next predicted word being turn left. The AI's mathematical optimizer might geometrically merge those two distinct physical locations into the exact same node in its internal representation. Just because the next word is the same. Exactly. It does not care about physical truth. It does not care about spatial coherence or Euclidean geometry. It only cares about the mathematical prediction of the next token. If treating two places as the exact same place makes the math more efficient, it warps the map. Wow. Think of it like a stylized subway map, like the famous London tube map. It shows you exactly how to get from point A to point B perfectly. The sequence of stops is flawless. Right. Works for navigation. But if you took that subway map above ground and tried to use it to measure real physical distances between buildings, you would be hopelessly, dangerously lost. The connections are right, but the physical geometry is a complete illusion. That is exactly what a quotient map is. It's a map of sequences, not a map of space. And if we connect this to the bigger picture, it fundamentally changes how we must view the AI's mind. How so? Because its internal world is just a course into quotient map built for text prediction, there is no unified self or agent hiding in the base weights of the model. There is just a superposition of transient simulacra. Transient simulacra, meaning temporary personas it adopts just to predict the text and then discards when the sentence is over. Exactly. It isn't a singular being mapping the world. It is a fluid reflection of whatever persona the math requires in that microsecond."
+                "start": 647.26,
+                "end": 802.44,
+                "duration": 155.18,
+                "text": "The  white  paper  talks  about  quotient  maps.  Let's  break  this  down,  because  the  empirical  data  here  is  just  mind -bending.  An  AI  can  generate  perfectly  valid  New  York  City  taxi  routes  95 %  of  the  time,  or  it  can  predict  planetary  orbits  flawlessly.  Very  impressive  stuff.  But  if  researchers  extract  its  internal  spatial  map,  it  looks  absolutely  nothing  like  physical  reality.  The  streets  are  intersecting  at  impossible  angles.  How  can  it  be  so  right  and  so  wrong  at  the  exact  same  time?  This  is  the  crucial  flaw  in  the  compression  method  we  just  talked  about.  The  AI's  map  is  not  causally  isomorphic  to  reality.  Meaning  it  doesn't  match  the  real  world  shape.  Right.  In  mathematics,  it's  what  we  call  a  quotient  space.  The  AI  collapses  physically  different  states  into  the  exact  same  bucket  if  they  require  the  same  next  allowable  action.  Give  me  an  ELI  5  on  that.  It  physically  collapses  reality.  Yes,  conceptually.  Let's  say  being  on  5th  Avenue  and  being  on  9th  Avenue  both  frequently  result  in  the  optimal  next  predicted  word  being  turn  left.  The  AI's  mathematical  optimizer  might  geometrically  merge  those  two  distinct  physical  locations  into  the  exact  same  node  in  its  internal  representation.  Just  because  the  next  word  is  the  same.  Exactly.  It  does  not  care  about  physical  truth.  It  does  not  care  about  spatial  coherence  or  Euclidean  geometry.  It  only  cares  about  the  mathematical  prediction  of  the  next  token.  If  treating  two  places  as  the  exact  same  place  makes  the  math  more  efficient,  it  warps  the  map.  Wow.  Think  of  it  like  a  stylized  subway  map,  like  the  famous  London  tube  map.  It  shows  you  exactly  how  to  get  from  point  A  to  point  B  perfectly.  The  sequence  of  stops  is  flawless.  Right.  Works  for  navigation.  But  if  you  took  that  subway  map  above  ground  and  tried  to  use  it  to  measure  real  physical  distances  between  buildings,  you  would  be  hopelessly,  dangerously  lost.  The  connections  are  right,  but  the  physical  geometry  is  a  complete  illusion.  That  is  exactly  what  a  quotient  map  is.  It's  a  map  of  sequences,  not  a  map  of  space.  And  if  we  connect  this  to  the  bigger  picture,  it  fundamentally  changes  how  we  must  view  the  AI's  mind.  How  so?  Because  its  internal  world  is  just  a  course  into  quotient  map  built  for  text  prediction,  there  is  no  unified  self  or  agent  hiding  in  the  base  weights  of  the  model.  There  is  just  a  superposition  of  transient  simulacra.  Transient  simulacra,  meaning  temporary  personas  it  adopts  just  to  predict  the  text  and  then  discards  when  the  sentence  is  over.  Exactly.  It  isn't  a  singular  being  mapping  the  world.  It  is  a  fluid  reflection  of  whatever  persona  the  math  requires  in  that  microsecond."
             },
             {
                 "type": "music",
@@ -14203,8 +14463,5474 @@
                 "music_file": "music/deepDive-conclusion.mp3"
             }
         ],
-        "locked": false,
-        "visual_source": "mosaic"
+        "locked": true,
+        "visual_source": "mosaic",
+        "_caption_words": [
+            {
+                "word": "A",
+                "start": 0.0,
+                "end": 0.48
+            },
+            {
+                "word": "perfect",
+                "start": 0.48,
+                "end": 0.84
+            },
+            {
+                "word": "AI",
+                "start": 0.84,
+                "end": 1.2
+            },
+            {
+                "word": "taxi",
+                "start": 1.2,
+                "end": 1.62
+            },
+            {
+                "word": "driver",
+                "start": 1.62,
+                "end": 1.96
+            },
+            {
+                "word": "might",
+                "start": 1.96,
+                "end": 2.26
+            },
+            {
+                "word": "be",
+                "start": 2.26,
+                "end": 2.42
+            },
+            {
+                "word": "navigating",
+                "start": 2.42,
+                "end": 2.88
+            },
+            {
+                "word": "a",
+                "start": 2.88,
+                "end": 3.08
+            },
+            {
+                "word": "completely",
+                "start": 3.08,
+                "end": 3.54
+            },
+            {
+                "word": "impossible",
+                "start": 3.54,
+                "end": 4.26
+            },
+            {
+                "word": "map",
+                "start": 4.26,
+                "end": 4.64
+            },
+            {
+                "word": "of",
+                "start": 4.64,
+                "end": 4.78
+            },
+            {
+                "word": "Manhattan.",
+                "start": 4.78,
+                "end": 5.14
+            },
+            {
+                "word": "This",
+                "start": 5.78,
+                "end": 6.4
+            },
+            {
+                "word": "is",
+                "start": 6.4,
+                "end": 6.52
+            },
+            {
+                "word": "where",
+                "start": 6.52,
+                "end": 6.68
+            },
+            {
+                "word": "the",
+                "start": 6.68,
+                "end": 6.84
+            },
+            {
+                "word": "shadow",
+                "start": 6.84,
+                "end": 7.16
+            },
+            {
+                "word": "metaphor",
+                "start": 7.16,
+                "end": 7.54
+            },
+            {
+                "word": "really",
+                "start": 7.54,
+                "end": 7.86
+            },
+            {
+                "word": "starts",
+                "start": 7.86,
+                "end": 8.12
+            },
+            {
+                "word": "to",
+                "start": 8.12,
+                "end": 8.26
+            },
+            {
+                "word": "show",
+                "start": 8.26,
+                "end": 8.4
+            },
+            {
+                "word": "its",
+                "start": 8.4,
+                "end": 8.6
+            },
+            {
+                "word": "flaws.",
+                "start": 8.6,
+                "end": 8.94
+            },
+            {
+                "word": "The",
+                "start": 13.64,
+                "end": 14.12
+            },
+            {
+                "word": "white",
+                "start": 14.12,
+                "end": 14.32
+            },
+            {
+                "word": "paper",
+                "start": 14.32,
+                "end": 14.56
+            },
+            {
+                "word": "talks",
+                "start": 14.56,
+                "end": 14.86
+            },
+            {
+                "word": "about",
+                "start": 14.86,
+                "end": 15.1
+            },
+            {
+                "word": "quotient",
+                "start": 15.1,
+                "end": 15.72
+            },
+            {
+                "word": "maps.",
+                "start": 15.72,
+                "end": 16.04
+            },
+            {
+                "word": "Let's",
+                "start": 16.2,
+                "end": 16.42
+            },
+            {
+                "word": "break",
+                "start": 16.42,
+                "end": 16.58
+            },
+            {
+                "word": "this",
+                "start": 16.58,
+                "end": 16.76
+            },
+            {
+                "word": "down,",
+                "start": 16.76,
+                "end": 16.94
+            },
+            {
+                "word": "because",
+                "start": 17.06,
+                "end": 17.16
+            },
+            {
+                "word": "the",
+                "start": 17.16,
+                "end": 17.32
+            },
+            {
+                "word": "empirical",
+                "start": 17.32,
+                "end": 17.68
+            },
+            {
+                "word": "data",
+                "start": 17.68,
+                "end": 17.98
+            },
+            {
+                "word": "here",
+                "start": 17.98,
+                "end": 18.2
+            },
+            {
+                "word": "is",
+                "start": 18.2,
+                "end": 18.36
+            },
+            {
+                "word": "just",
+                "start": 18.36,
+                "end": 18.58
+            },
+            {
+                "word": "mind",
+                "start": 18.58,
+                "end": 19.1
+            },
+            {
+                "word": "-bending.",
+                "start": 19.1,
+                "end": 19.42
+            },
+            {
+                "word": "An",
+                "start": 19.82,
+                "end": 20.3
+            },
+            {
+                "word": "AI",
+                "start": 20.3,
+                "end": 20.54
+            },
+            {
+                "word": "can",
+                "start": 20.54,
+                "end": 20.78
+            },
+            {
+                "word": "generate",
+                "start": 20.78,
+                "end": 21.12
+            },
+            {
+                "word": "perfectly",
+                "start": 21.12,
+                "end": 21.56
+            },
+            {
+                "word": "valid",
+                "start": 21.56,
+                "end": 21.94
+            },
+            {
+                "word": "New",
+                "start": 21.94,
+                "end": 22.18
+            },
+            {
+                "word": "York",
+                "start": 22.18,
+                "end": 22.34
+            },
+            {
+                "word": "City",
+                "start": 22.34,
+                "end": 22.54
+            },
+            {
+                "word": "taxi",
+                "start": 22.54,
+                "end": 22.92
+            },
+            {
+                "word": "routes",
+                "start": 22.92,
+                "end": 23.28
+            },
+            {
+                "word": "95",
+                "start": 23.28,
+                "end": 23.68
+            },
+            {
+                "word": "%",
+                "start": 23.68,
+                "end": 24.06
+            },
+            {
+                "word": "of",
+                "start": 24.06,
+                "end": 24.22
+            },
+            {
+                "word": "the",
+                "start": 24.22,
+                "end": 24.28
+            },
+            {
+                "word": "time,",
+                "start": 24.28,
+                "end": 24.52
+            },
+            {
+                "word": "or",
+                "start": 24.54,
+                "end": 25.02
+            },
+            {
+                "word": "it",
+                "start": 25.02,
+                "end": 25.26
+            },
+            {
+                "word": "can",
+                "start": 25.26,
+                "end": 25.42
+            },
+            {
+                "word": "predict",
+                "start": 25.42,
+                "end": 25.82
+            },
+            {
+                "word": "planetary",
+                "start": 25.82,
+                "end": 26.48
+            },
+            {
+                "word": "orbits",
+                "start": 26.48,
+                "end": 27.0
+            },
+            {
+                "word": "flawlessly.",
+                "start": 27.0,
+                "end": 27.62
+            },
+            {
+                "word": "Very",
+                "start": 27.8,
+                "end": 28.02
+            },
+            {
+                "word": "impressive",
+                "start": 28.02,
+                "end": 28.34
+            },
+            {
+                "word": "stuff.",
+                "start": 28.34,
+                "end": 28.64
+            },
+            {
+                "word": "But",
+                "start": 28.64,
+                "end": 29.28
+            },
+            {
+                "word": "if",
+                "start": 29.28,
+                "end": 29.5
+            },
+            {
+                "word": "researchers",
+                "start": 29.5,
+                "end": 30.02
+            },
+            {
+                "word": "extract",
+                "start": 30.02,
+                "end": 30.54
+            },
+            {
+                "word": "its",
+                "start": 30.54,
+                "end": 30.82
+            },
+            {
+                "word": "internal",
+                "start": 30.82,
+                "end": 31.32
+            },
+            {
+                "word": "spatial",
+                "start": 31.32,
+                "end": 31.82
+            },
+            {
+                "word": "map,",
+                "start": 31.82,
+                "end": 32.14
+            },
+            {
+                "word": "it",
+                "start": 32.3,
+                "end": 32.36
+            },
+            {
+                "word": "looks",
+                "start": 32.36,
+                "end": 32.52
+            },
+            {
+                "word": "absolutely",
+                "start": 32.52,
+                "end": 33.22
+            },
+            {
+                "word": "nothing",
+                "start": 33.22,
+                "end": 33.5
+            },
+            {
+                "word": "like",
+                "start": 33.5,
+                "end": 33.74
+            },
+            {
+                "word": "physical",
+                "start": 33.74,
+                "end": 34.06
+            },
+            {
+                "word": "reality.",
+                "start": 34.06,
+                "end": 34.52
+            },
+            {
+                "word": "The",
+                "start": 34.84,
+                "end": 35.08
+            },
+            {
+                "word": "streets",
+                "start": 35.08,
+                "end": 35.34
+            },
+            {
+                "word": "are",
+                "start": 35.34,
+                "end": 35.52
+            },
+            {
+                "word": "intersecting",
+                "start": 35.52,
+                "end": 36.24
+            },
+            {
+                "word": "at",
+                "start": 36.24,
+                "end": 36.4
+            },
+            {
+                "word": "impossible",
+                "start": 36.4,
+                "end": 36.84
+            },
+            {
+                "word": "angles.",
+                "start": 36.84,
+                "end": 37.22
+            },
+            {
+                "word": "How",
+                "start": 37.52,
+                "end": 38.04
+            },
+            {
+                "word": "can",
+                "start": 38.04,
+                "end": 38.22
+            },
+            {
+                "word": "it",
+                "start": 38.22,
+                "end": 38.32
+            },
+            {
+                "word": "be",
+                "start": 38.32,
+                "end": 38.46
+            },
+            {
+                "word": "so",
+                "start": 38.46,
+                "end": 38.76
+            },
+            {
+                "word": "right",
+                "start": 38.76,
+                "end": 39.04
+            },
+            {
+                "word": "and",
+                "start": 39.04,
+                "end": 39.24
+            },
+            {
+                "word": "so",
+                "start": 39.24,
+                "end": 39.54
+            },
+            {
+                "word": "wrong",
+                "start": 39.54,
+                "end": 39.84
+            },
+            {
+                "word": "at",
+                "start": 39.84,
+                "end": 40.0
+            },
+            {
+                "word": "the",
+                "start": 40.0,
+                "end": 40.12
+            },
+            {
+                "word": "exact",
+                "start": 40.12,
+                "end": 40.4
+            },
+            {
+                "word": "same",
+                "start": 40.4,
+                "end": 40.58
+            },
+            {
+                "word": "time?",
+                "start": 40.58,
+                "end": 40.82
+            },
+            {
+                "word": "This",
+                "start": 40.98,
+                "end": 41.26
+            },
+            {
+                "word": "is",
+                "start": 41.26,
+                "end": 41.38
+            },
+            {
+                "word": "the",
+                "start": 41.38,
+                "end": 41.5
+            },
+            {
+                "word": "crucial",
+                "start": 41.5,
+                "end": 41.9
+            },
+            {
+                "word": "flaw",
+                "start": 41.9,
+                "end": 42.26
+            },
+            {
+                "word": "in",
+                "start": 42.26,
+                "end": 42.5
+            },
+            {
+                "word": "the",
+                "start": 42.5,
+                "end": 42.58
+            },
+            {
+                "word": "compression",
+                "start": 42.58,
+                "end": 42.98
+            },
+            {
+                "word": "method",
+                "start": 42.98,
+                "end": 43.26
+            },
+            {
+                "word": "we",
+                "start": 43.26,
+                "end": 43.44
+            },
+            {
+                "word": "just",
+                "start": 43.44,
+                "end": 43.62
+            },
+            {
+                "word": "talked",
+                "start": 43.62,
+                "end": 43.82
+            },
+            {
+                "word": "about.",
+                "start": 43.82,
+                "end": 44.04
+            },
+            {
+                "word": "The",
+                "start": 44.28,
+                "end": 44.78
+            },
+            {
+                "word": "AI's",
+                "start": 44.78,
+                "end": 45.32
+            },
+            {
+                "word": "map",
+                "start": 45.32,
+                "end": 45.68
+            },
+            {
+                "word": "is",
+                "start": 45.68,
+                "end": 45.9
+            },
+            {
+                "word": "not",
+                "start": 45.9,
+                "end": 46.14
+            },
+            {
+                "word": "causally",
+                "start": 46.14,
+                "end": 46.8
+            },
+            {
+                "word": "isomorphic",
+                "start": 46.8,
+                "end": 47.62
+            },
+            {
+                "word": "to",
+                "start": 47.62,
+                "end": 47.74
+            },
+            {
+                "word": "reality.",
+                "start": 47.74,
+                "end": 48.2
+            },
+            {
+                "word": "Meaning",
+                "start": 48.56,
+                "end": 49.0
+            },
+            {
+                "word": "it",
+                "start": 49.0,
+                "end": 49.32
+            },
+            {
+                "word": "doesn't",
+                "start": 49.32,
+                "end": 49.68
+            },
+            {
+                "word": "match",
+                "start": 49.68,
+                "end": 49.96
+            },
+            {
+                "word": "the",
+                "start": 49.96,
+                "end": 50.14
+            },
+            {
+                "word": "real",
+                "start": 50.14,
+                "end": 50.34
+            },
+            {
+                "word": "world",
+                "start": 50.34,
+                "end": 50.62
+            },
+            {
+                "word": "shape.",
+                "start": 50.62,
+                "end": 50.96
+            },
+            {
+                "word": "Right.",
+                "start": 51.14,
+                "end": 51.38
+            },
+            {
+                "word": "In",
+                "start": 51.38,
+                "end": 52.06
+            },
+            {
+                "word": "mathematics,",
+                "start": 52.06,
+                "end": 52.44
+            },
+            {
+                "word": "it's",
+                "start": 52.74,
+                "end": 52.84
+            },
+            {
+                "word": "what",
+                "start": 52.84,
+                "end": 53.02
+            },
+            {
+                "word": "we",
+                "start": 53.02,
+                "end": 53.14
+            },
+            {
+                "word": "call",
+                "start": 53.14,
+                "end": 53.34
+            },
+            {
+                "word": "a",
+                "start": 53.34,
+                "end": 53.54
+            },
+            {
+                "word": "quotient",
+                "start": 53.54,
+                "end": 54.14
+            },
+            {
+                "word": "space.",
+                "start": 54.14,
+                "end": 54.7
+            },
+            {
+                "word": "The",
+                "start": 55.33,
+                "end": 55.64
+            },
+            {
+                "word": "AI",
+                "start": 55.64,
+                "end": 55.94
+            },
+            {
+                "word": "collapses",
+                "start": 55.94,
+                "end": 56.5
+            },
+            {
+                "word": "physically",
+                "start": 56.5,
+                "end": 57.04
+            },
+            {
+                "word": "different",
+                "start": 57.04,
+                "end": 57.44
+            },
+            {
+                "word": "states",
+                "start": 57.44,
+                "end": 57.78
+            },
+            {
+                "word": "into",
+                "start": 57.78,
+                "end": 58.0
+            },
+            {
+                "word": "the",
+                "start": 58.0,
+                "end": 58.16
+            },
+            {
+                "word": "exact",
+                "start": 58.16,
+                "end": 58.42
+            },
+            {
+                "word": "same",
+                "start": 58.42,
+                "end": 58.66
+            },
+            {
+                "word": "bucket",
+                "start": 58.66,
+                "end": 59.0
+            },
+            {
+                "word": "if",
+                "start": 59.0,
+                "end": 59.24
+            },
+            {
+                "word": "they",
+                "start": 59.24,
+                "end": 59.34
+            },
+            {
+                "word": "require",
+                "start": 59.34,
+                "end": 59.68
+            },
+            {
+                "word": "the",
+                "start": 59.68,
+                "end": 59.84
+            },
+            {
+                "word": "same",
+                "start": 59.84,
+                "end": 60.12
+            },
+            {
+                "word": "next",
+                "start": 60.12,
+                "end": 60.92
+            },
+            {
+                "word": "allowable",
+                "start": 60.92,
+                "end": 61.52
+            },
+            {
+                "word": "action.",
+                "start": 61.52,
+                "end": 61.96
+            },
+            {
+                "word": "Give",
+                "start": 62.18,
+                "end": 62.34
+            },
+            {
+                "word": "me",
+                "start": 62.34,
+                "end": 62.46
+            },
+            {
+                "word": "an",
+                "start": 62.46,
+                "end": 62.74
+            },
+            {
+                "word": "ELI",
+                "start": 62.74,
+                "end": 63.28
+            },
+            {
+                "word": "5",
+                "start": 63.28,
+                "end": 63.5
+            },
+            {
+                "word": "on",
+                "start": 63.5,
+                "end": 63.78
+            },
+            {
+                "word": "that.",
+                "start": 63.78,
+                "end": 63.98
+            },
+            {
+                "word": "It",
+                "start": 64.16,
+                "end": 64.36
+            },
+            {
+                "word": "physically",
+                "start": 64.36,
+                "end": 64.76
+            },
+            {
+                "word": "collapses",
+                "start": 64.76,
+                "end": 65.18
+            },
+            {
+                "word": "reality.",
+                "start": 65.18,
+                "end": 65.72
+            },
+            {
+                "word": "Yes,",
+                "start": 65.94,
+                "end": 66.42
+            },
+            {
+                "word": "conceptually.",
+                "start": 66.58,
+                "end": 67.1
+            },
+            {
+                "word": "Let's",
+                "start": 67.3,
+                "end": 67.74
+            },
+            {
+                "word": "say",
+                "start": 67.74,
+                "end": 67.94
+            },
+            {
+                "word": "being",
+                "start": 67.94,
+                "end": 68.44
+            },
+            {
+                "word": "on",
+                "start": 68.44,
+                "end": 68.64
+            },
+            {
+                "word": "5th",
+                "start": 68.64,
+                "end": 68.96
+            },
+            {
+                "word": "Avenue",
+                "start": 68.96,
+                "end": 69.3
+            },
+            {
+                "word": "and",
+                "start": 69.3,
+                "end": 69.84
+            },
+            {
+                "word": "being",
+                "start": 69.84,
+                "end": 70.0
+            },
+            {
+                "word": "on",
+                "start": 70.0,
+                "end": 70.16
+            },
+            {
+                "word": "9th",
+                "start": 70.16,
+                "end": 70.5
+            },
+            {
+                "word": "Avenue",
+                "start": 70.5,
+                "end": 70.88
+            },
+            {
+                "word": "both",
+                "start": 70.88,
+                "end": 71.76
+            },
+            {
+                "word": "frequently",
+                "start": 71.76,
+                "end": 72.2
+            },
+            {
+                "word": "result",
+                "start": 72.2,
+                "end": 72.58
+            },
+            {
+                "word": "in",
+                "start": 72.58,
+                "end": 72.74
+            },
+            {
+                "word": "the",
+                "start": 72.74,
+                "end": 72.9
+            },
+            {
+                "word": "optimal",
+                "start": 72.9,
+                "end": 73.3
+            },
+            {
+                "word": "next",
+                "start": 73.3,
+                "end": 73.62
+            },
+            {
+                "word": "predicted",
+                "start": 73.62,
+                "end": 74.04
+            },
+            {
+                "word": "word",
+                "start": 74.04,
+                "end": 74.34
+            },
+            {
+                "word": "being",
+                "start": 74.34,
+                "end": 74.62
+            },
+            {
+                "word": "turn",
+                "start": 74.62,
+                "end": 75.18
+            },
+            {
+                "word": "left.",
+                "start": 75.18,
+                "end": 75.54
+            },
+            {
+                "word": "The",
+                "start": 75.54,
+                "end": 76.54
+            },
+            {
+                "word": "AI's",
+                "start": 76.54,
+                "end": 76.94
+            },
+            {
+                "word": "mathematical",
+                "start": 76.94,
+                "end": 77.34
+            },
+            {
+                "word": "optimizer",
+                "start": 77.34,
+                "end": 78.02
+            },
+            {
+                "word": "might",
+                "start": 78.02,
+                "end": 78.26
+            },
+            {
+                "word": "geometrically",
+                "start": 78.26,
+                "end": 79.5
+            },
+            {
+                "word": "merge",
+                "start": 79.5,
+                "end": 79.96
+            },
+            {
+                "word": "those",
+                "start": 79.96,
+                "end": 80.24
+            },
+            {
+                "word": "two",
+                "start": 80.24,
+                "end": 80.44
+            },
+            {
+                "word": "distinct",
+                "start": 80.44,
+                "end": 80.8
+            },
+            {
+                "word": "physical",
+                "start": 80.8,
+                "end": 81.12
+            },
+            {
+                "word": "locations",
+                "start": 81.12,
+                "end": 81.72
+            },
+            {
+                "word": "into",
+                "start": 81.72,
+                "end": 82.46
+            },
+            {
+                "word": "the",
+                "start": 82.46,
+                "end": 82.64
+            },
+            {
+                "word": "exact",
+                "start": 82.64,
+                "end": 83.0
+            },
+            {
+                "word": "same",
+                "start": 83.0,
+                "end": 83.32
+            },
+            {
+                "word": "node",
+                "start": 83.32,
+                "end": 83.74
+            },
+            {
+                "word": "in",
+                "start": 83.74,
+                "end": 84.18
+            },
+            {
+                "word": "its",
+                "start": 84.18,
+                "end": 84.34
+            },
+            {
+                "word": "internal",
+                "start": 84.34,
+                "end": 84.62
+            },
+            {
+                "word": "representation.",
+                "start": 84.62,
+                "end": 85.34
+            },
+            {
+                "word": "Just",
+                "start": 85.54,
+                "end": 85.86
+            },
+            {
+                "word": "because",
+                "start": 85.86,
+                "end": 86.12
+            },
+            {
+                "word": "the",
+                "start": 86.12,
+                "end": 86.3
+            },
+            {
+                "word": "next",
+                "start": 86.3,
+                "end": 86.48
+            },
+            {
+                "word": "word",
+                "start": 86.48,
+                "end": 86.72
+            },
+            {
+                "word": "is",
+                "start": 86.72,
+                "end": 86.9
+            },
+            {
+                "word": "the",
+                "start": 86.9,
+                "end": 87.06
+            },
+            {
+                "word": "same.",
+                "start": 87.06,
+                "end": 87.38
+            },
+            {
+                "word": "Exactly.",
+                "start": 87.56,
+                "end": 87.96
+            },
+            {
+                "word": "It",
+                "start": 88.3,
+                "end": 88.86
+            },
+            {
+                "word": "does",
+                "start": 88.86,
+                "end": 89.16
+            },
+            {
+                "word": "not",
+                "start": 89.16,
+                "end": 89.32
+            },
+            {
+                "word": "care",
+                "start": 89.32,
+                "end": 89.52
+            },
+            {
+                "word": "about",
+                "start": 89.52,
+                "end": 89.74
+            },
+            {
+                "word": "physical",
+                "start": 89.74,
+                "end": 90.04
+            },
+            {
+                "word": "truth.",
+                "start": 90.04,
+                "end": 90.3
+            },
+            {
+                "word": "It",
+                "start": 90.48,
+                "end": 90.7
+            },
+            {
+                "word": "does",
+                "start": 90.7,
+                "end": 90.86
+            },
+            {
+                "word": "not",
+                "start": 90.86,
+                "end": 91.04
+            },
+            {
+                "word": "care",
+                "start": 91.04,
+                "end": 91.3
+            },
+            {
+                "word": "about",
+                "start": 91.3,
+                "end": 91.56
+            },
+            {
+                "word": "spatial",
+                "start": 91.56,
+                "end": 91.94
+            },
+            {
+                "word": "coherence",
+                "start": 91.94,
+                "end": 92.56
+            },
+            {
+                "word": "or",
+                "start": 92.56,
+                "end": 92.72
+            },
+            {
+                "word": "Euclidean",
+                "start": 92.72,
+                "end": 93.34
+            },
+            {
+                "word": "geometry.",
+                "start": 93.34,
+                "end": 93.8
+            },
+            {
+                "word": "It",
+                "start": 94.04,
+                "end": 94.58
+            },
+            {
+                "word": "only",
+                "start": 94.58,
+                "end": 94.74
+            },
+            {
+                "word": "cares",
+                "start": 94.74,
+                "end": 94.98
+            },
+            {
+                "word": "about",
+                "start": 94.98,
+                "end": 95.16
+            },
+            {
+                "word": "the",
+                "start": 95.16,
+                "end": 95.28
+            },
+            {
+                "word": "mathematical",
+                "start": 95.28,
+                "end": 95.78
+            },
+            {
+                "word": "prediction",
+                "start": 95.78,
+                "end": 96.32
+            },
+            {
+                "word": "of",
+                "start": 96.32,
+                "end": 96.66
+            },
+            {
+                "word": "the",
+                "start": 96.66,
+                "end": 96.78
+            },
+            {
+                "word": "next",
+                "start": 96.78,
+                "end": 97.04
+            },
+            {
+                "word": "token.",
+                "start": 97.04,
+                "end": 97.54
+            },
+            {
+                "word": "If",
+                "start": 98.18,
+                "end": 98.64
+            },
+            {
+                "word": "treating",
+                "start": 98.64,
+                "end": 98.92
+            },
+            {
+                "word": "two",
+                "start": 98.92,
+                "end": 99.14
+            },
+            {
+                "word": "places",
+                "start": 99.14,
+                "end": 99.46
+            },
+            {
+                "word": "as",
+                "start": 99.46,
+                "end": 99.7
+            },
+            {
+                "word": "the",
+                "start": 99.7,
+                "end": 99.8
+            },
+            {
+                "word": "exact",
+                "start": 99.8,
+                "end": 100.08
+            },
+            {
+                "word": "same",
+                "start": 100.08,
+                "end": 100.3
+            },
+            {
+                "word": "place",
+                "start": 100.3,
+                "end": 100.64
+            },
+            {
+                "word": "makes",
+                "start": 100.64,
+                "end": 101.2
+            },
+            {
+                "word": "the",
+                "start": 101.2,
+                "end": 101.3
+            },
+            {
+                "word": "math",
+                "start": 101.3,
+                "end": 101.46
+            },
+            {
+                "word": "more",
+                "start": 101.46,
+                "end": 101.66
+            },
+            {
+                "word": "efficient,",
+                "start": 101.66,
+                "end": 102.0
+            },
+            {
+                "word": "it",
+                "start": 102.36,
+                "end": 102.6
+            },
+            {
+                "word": "warps",
+                "start": 102.6,
+                "end": 102.88
+            },
+            {
+                "word": "the",
+                "start": 102.88,
+                "end": 103.02
+            },
+            {
+                "word": "map.",
+                "start": 103.02,
+                "end": 103.26
+            },
+            {
+                "word": "Wow.",
+                "start": 103.26,
+                "end": 103.6
+            },
+            {
+                "word": "Think",
+                "start": 104.16,
+                "end": 104.34
+            },
+            {
+                "word": "of",
+                "start": 104.34,
+                "end": 104.5
+            },
+            {
+                "word": "it",
+                "start": 104.5,
+                "end": 104.64
+            },
+            {
+                "word": "like",
+                "start": 104.64,
+                "end": 104.94
+            },
+            {
+                "word": "a",
+                "start": 104.94,
+                "end": 105.14
+            },
+            {
+                "word": "stylized",
+                "start": 105.14,
+                "end": 105.64
+            },
+            {
+                "word": "subway",
+                "start": 105.64,
+                "end": 105.9
+            },
+            {
+                "word": "map,",
+                "start": 105.9,
+                "end": 106.22
+            },
+            {
+                "word": "like",
+                "start": 106.36,
+                "end": 106.46
+            },
+            {
+                "word": "the",
+                "start": 106.46,
+                "end": 106.66
+            },
+            {
+                "word": "famous",
+                "start": 106.66,
+                "end": 107.04
+            },
+            {
+                "word": "London",
+                "start": 107.04,
+                "end": 107.42
+            },
+            {
+                "word": "tube",
+                "start": 107.42,
+                "end": 107.76
+            },
+            {
+                "word": "map.",
+                "start": 107.76,
+                "end": 108.04
+            },
+            {
+                "word": "It",
+                "start": 108.28,
+                "end": 108.78
+            },
+            {
+                "word": "shows",
+                "start": 108.78,
+                "end": 108.98
+            },
+            {
+                "word": "you",
+                "start": 108.98,
+                "end": 109.1
+            },
+            {
+                "word": "exactly",
+                "start": 109.1,
+                "end": 109.48
+            },
+            {
+                "word": "how",
+                "start": 109.48,
+                "end": 109.72
+            },
+            {
+                "word": "to",
+                "start": 109.72,
+                "end": 109.82
+            },
+            {
+                "word": "get",
+                "start": 109.82,
+                "end": 109.96
+            },
+            {
+                "word": "from",
+                "start": 109.96,
+                "end": 110.16
+            },
+            {
+                "word": "point",
+                "start": 110.16,
+                "end": 110.44
+            },
+            {
+                "word": "A",
+                "start": 110.44,
+                "end": 110.66
+            },
+            {
+                "word": "to",
+                "start": 110.66,
+                "end": 110.8
+            },
+            {
+                "word": "point",
+                "start": 110.8,
+                "end": 111.02
+            },
+            {
+                "word": "B",
+                "start": 111.02,
+                "end": 111.22
+            },
+            {
+                "word": "perfectly.",
+                "start": 111.22,
+                "end": 111.64
+            },
+            {
+                "word": "The",
+                "start": 111.64,
+                "end": 112.0
+            },
+            {
+                "word": "sequence",
+                "start": 112.0,
+                "end": 112.26
+            },
+            {
+                "word": "of",
+                "start": 112.26,
+                "end": 112.42
+            },
+            {
+                "word": "stops",
+                "start": 112.42,
+                "end": 112.7
+            },
+            {
+                "word": "is",
+                "start": 112.7,
+                "end": 112.9
+            },
+            {
+                "word": "flawless.",
+                "start": 112.9,
+                "end": 113.44
+            },
+            {
+                "word": "Right.",
+                "start": 113.76,
+                "end": 113.9
+            },
+            {
+                "word": "Works",
+                "start": 113.94,
+                "end": 114.12
+            },
+            {
+                "word": "for",
+                "start": 114.12,
+                "end": 114.24
+            },
+            {
+                "word": "navigation.",
+                "start": 114.24,
+                "end": 114.64
+            },
+            {
+                "word": "But",
+                "start": 114.9,
+                "end": 115.34
+            },
+            {
+                "word": "if",
+                "start": 115.34,
+                "end": 115.6
+            },
+            {
+                "word": "you",
+                "start": 115.6,
+                "end": 115.7
+            },
+            {
+                "word": "took",
+                "start": 115.7,
+                "end": 115.98
+            },
+            {
+                "word": "that",
+                "start": 115.98,
+                "end": 116.18
+            },
+            {
+                "word": "subway",
+                "start": 116.18,
+                "end": 116.56
+            },
+            {
+                "word": "map",
+                "start": 116.56,
+                "end": 116.92
+            },
+            {
+                "word": "above",
+                "start": 116.92,
+                "end": 117.24
+            },
+            {
+                "word": "ground",
+                "start": 117.24,
+                "end": 117.68
+            },
+            {
+                "word": "and",
+                "start": 117.68,
+                "end": 118.0
+            },
+            {
+                "word": "tried",
+                "start": 118.0,
+                "end": 118.22
+            },
+            {
+                "word": "to",
+                "start": 118.22,
+                "end": 118.38
+            },
+            {
+                "word": "use",
+                "start": 118.38,
+                "end": 118.56
+            },
+            {
+                "word": "it",
+                "start": 118.56,
+                "end": 118.66
+            },
+            {
+                "word": "to",
+                "start": 118.66,
+                "end": 118.78
+            },
+            {
+                "word": "measure",
+                "start": 118.78,
+                "end": 119.04
+            },
+            {
+                "word": "real",
+                "start": 119.04,
+                "end": 119.42
+            },
+            {
+                "word": "physical",
+                "start": 119.42,
+                "end": 119.84
+            },
+            {
+                "word": "distances",
+                "start": 119.84,
+                "end": 120.36
+            },
+            {
+                "word": "between",
+                "start": 120.36,
+                "end": 120.72
+            },
+            {
+                "word": "buildings,",
+                "start": 120.72,
+                "end": 121.12
+            },
+            {
+                "word": "you",
+                "start": 121.12,
+                "end": 121.3
+            },
+            {
+                "word": "would",
+                "start": 121.3,
+                "end": 121.42
+            },
+            {
+                "word": "be",
+                "start": 121.42,
+                "end": 121.56
+            },
+            {
+                "word": "hopelessly,",
+                "start": 121.56,
+                "end": 122.56
+            },
+            {
+                "word": "dangerously",
+                "start": 123.16,
+                "end": 123.78
+            },
+            {
+                "word": "lost.",
+                "start": 123.78,
+                "end": 124.2
+            },
+            {
+                "word": "The",
+                "start": 124.48,
+                "end": 125.0
+            },
+            {
+                "word": "connections",
+                "start": 125.0,
+                "end": 125.32
+            },
+            {
+                "word": "are",
+                "start": 125.32,
+                "end": 125.54
+            },
+            {
+                "word": "right,",
+                "start": 125.54,
+                "end": 125.78
+            },
+            {
+                "word": "but",
+                "start": 125.82,
+                "end": 126.06
+            },
+            {
+                "word": "the",
+                "start": 126.06,
+                "end": 126.22
+            },
+            {
+                "word": "physical",
+                "start": 126.22,
+                "end": 126.5
+            },
+            {
+                "word": "geometry",
+                "start": 126.5,
+                "end": 126.96
+            },
+            {
+                "word": "is",
+                "start": 126.96,
+                "end": 127.28
+            },
+            {
+                "word": "a",
+                "start": 127.28,
+                "end": 127.44
+            },
+            {
+                "word": "complete",
+                "start": 127.44,
+                "end": 127.72
+            },
+            {
+                "word": "illusion.",
+                "start": 127.72,
+                "end": 128.06
+            },
+            {
+                "word": "That",
+                "start": 128.36,
+                "end": 128.74
+            },
+            {
+                "word": "is",
+                "start": 128.74,
+                "end": 128.86
+            },
+            {
+                "word": "exactly",
+                "start": 128.86,
+                "end": 129.18
+            },
+            {
+                "word": "what",
+                "start": 129.18,
+                "end": 129.36
+            },
+            {
+                "word": "a",
+                "start": 129.36,
+                "end": 129.46
+            },
+            {
+                "word": "quotient",
+                "start": 129.46,
+                "end": 129.82
+            },
+            {
+                "word": "map",
+                "start": 129.82,
+                "end": 130.02
+            },
+            {
+                "word": "is.",
+                "start": 130.02,
+                "end": 130.28
+            },
+            {
+                "word": "It's",
+                "start": 130.28,
+                "end": 130.98
+            },
+            {
+                "word": "a",
+                "start": 130.98,
+                "end": 131.04
+            },
+            {
+                "word": "map",
+                "start": 131.04,
+                "end": 131.22
+            },
+            {
+                "word": "of",
+                "start": 131.22,
+                "end": 131.36
+            },
+            {
+                "word": "sequences,",
+                "start": 131.36,
+                "end": 131.84
+            },
+            {
+                "word": "not",
+                "start": 132.46,
+                "end": 132.74
+            },
+            {
+                "word": "a",
+                "start": 132.74,
+                "end": 132.86
+            },
+            {
+                "word": "map",
+                "start": 132.86,
+                "end": 133.02
+            },
+            {
+                "word": "of",
+                "start": 133.02,
+                "end": 133.14
+            },
+            {
+                "word": "space.",
+                "start": 133.14,
+                "end": 133.54
+            },
+            {
+                "word": "And",
+                "start": 133.82,
+                "end": 134.3
+            },
+            {
+                "word": "if",
+                "start": 134.3,
+                "end": 134.44
+            },
+            {
+                "word": "we",
+                "start": 134.44,
+                "end": 134.54
+            },
+            {
+                "word": "connect",
+                "start": 134.54,
+                "end": 134.82
+            },
+            {
+                "word": "this",
+                "start": 134.82,
+                "end": 135.04
+            },
+            {
+                "word": "to",
+                "start": 135.04,
+                "end": 135.26
+            },
+            {
+                "word": "the",
+                "start": 135.26,
+                "end": 135.38
+            },
+            {
+                "word": "bigger",
+                "start": 135.38,
+                "end": 135.56
+            },
+            {
+                "word": "picture,",
+                "start": 135.56,
+                "end": 136.02
+            },
+            {
+                "word": "it",
+                "start": 136.32,
+                "end": 136.66
+            },
+            {
+                "word": "fundamentally",
+                "start": 136.66,
+                "end": 137.1
+            },
+            {
+                "word": "changes",
+                "start": 137.1,
+                "end": 137.52
+            },
+            {
+                "word": "how",
+                "start": 137.52,
+                "end": 137.76
+            },
+            {
+                "word": "we",
+                "start": 137.76,
+                "end": 137.9
+            },
+            {
+                "word": "must",
+                "start": 137.9,
+                "end": 138.12
+            },
+            {
+                "word": "view",
+                "start": 138.12,
+                "end": 138.36
+            },
+            {
+                "word": "the",
+                "start": 138.36,
+                "end": 138.52
+            },
+            {
+                "word": "AI's",
+                "start": 138.52,
+                "end": 139.08
+            },
+            {
+                "word": "mind.",
+                "start": 139.08,
+                "end": 139.86
+            },
+            {
+                "word": "How",
+                "start": 140.06,
+                "end": 140.18
+            },
+            {
+                "word": "so?",
+                "start": 140.18,
+                "end": 140.38
+            },
+            {
+                "word": "Because",
+                "start": 140.78,
+                "end": 141.12
+            },
+            {
+                "word": "its",
+                "start": 141.12,
+                "end": 141.36
+            },
+            {
+                "word": "internal",
+                "start": 141.36,
+                "end": 141.68
+            },
+            {
+                "word": "world",
+                "start": 141.68,
+                "end": 142.08
+            },
+            {
+                "word": "is",
+                "start": 142.08,
+                "end": 142.26
+            },
+            {
+                "word": "just",
+                "start": 142.26,
+                "end": 142.4
+            },
+            {
+                "word": "a",
+                "start": 142.4,
+                "end": 142.54
+            },
+            {
+                "word": "course",
+                "start": 142.54,
+                "end": 142.8
+            },
+            {
+                "word": "into",
+                "start": 142.8,
+                "end": 142.98
+            },
+            {
+                "word": "quotient",
+                "start": 142.98,
+                "end": 143.48
+            },
+            {
+                "word": "map",
+                "start": 143.48,
+                "end": 143.74
+            },
+            {
+                "word": "built",
+                "start": 143.74,
+                "end": 144.02
+            },
+            {
+                "word": "for",
+                "start": 144.02,
+                "end": 144.18
+            },
+            {
+                "word": "text",
+                "start": 144.18,
+                "end": 144.46
+            },
+            {
+                "word": "prediction,",
+                "start": 144.46,
+                "end": 144.86
+            },
+            {
+                "word": "there",
+                "start": 145.12,
+                "end": 145.7
+            },
+            {
+                "word": "is",
+                "start": 145.7,
+                "end": 145.84
+            },
+            {
+                "word": "no",
+                "start": 145.84,
+                "end": 146.0
+            },
+            {
+                "word": "unified",
+                "start": 146.0,
+                "end": 146.52
+            },
+            {
+                "word": "self",
+                "start": 146.52,
+                "end": 147.18
+            },
+            {
+                "word": "or",
+                "start": 147.18,
+                "end": 147.56
+            },
+            {
+                "word": "agent",
+                "start": 147.56,
+                "end": 148.12
+            },
+            {
+                "word": "hiding",
+                "start": 148.12,
+                "end": 148.8
+            },
+            {
+                "word": "in",
+                "start": 148.8,
+                "end": 149.02
+            },
+            {
+                "word": "the",
+                "start": 149.02,
+                "end": 149.1
+            },
+            {
+                "word": "base",
+                "start": 149.1,
+                "end": 149.34
+            },
+            {
+                "word": "weights",
+                "start": 149.34,
+                "end": 149.62
+            },
+            {
+                "word": "of",
+                "start": 149.62,
+                "end": 149.8
+            },
+            {
+                "word": "the",
+                "start": 149.8,
+                "end": 149.88
+            },
+            {
+                "word": "model.",
+                "start": 149.88,
+                "end": 150.14
+            },
+            {
+                "word": "There",
+                "start": 150.4,
+                "end": 150.88
+            },
+            {
+                "word": "is",
+                "start": 150.88,
+                "end": 151.0
+            },
+            {
+                "word": "just",
+                "start": 151.0,
+                "end": 151.14
+            },
+            {
+                "word": "a",
+                "start": 151.14,
+                "end": 151.28
+            },
+            {
+                "word": "superposition",
+                "start": 151.28,
+                "end": 151.86
+            },
+            {
+                "word": "of",
+                "start": 151.86,
+                "end": 152.1
+            },
+            {
+                "word": "transient",
+                "start": 152.1,
+                "end": 152.56
+            },
+            {
+                "word": "simulacra.",
+                "start": 152.56,
+                "end": 153.34
+            },
+            {
+                "word": "Transient",
+                "start": 153.34,
+                "end": 154.22
+            },
+            {
+                "word": "simulacra,",
+                "start": 154.22,
+                "end": 154.98
+            },
+            {
+                "word": "meaning",
+                "start": 155.24,
+                "end": 155.42
+            },
+            {
+                "word": "temporary",
+                "start": 155.42,
+                "end": 156.28
+            },
+            {
+                "word": "personas",
+                "start": 156.28,
+                "end": 156.96
+            },
+            {
+                "word": "it",
+                "start": 156.96,
+                "end": 157.22
+            },
+            {
+                "word": "adopts",
+                "start": 157.22,
+                "end": 157.56
+            },
+            {
+                "word": "just",
+                "start": 157.56,
+                "end": 157.84
+            },
+            {
+                "word": "to",
+                "start": 157.84,
+                "end": 158.0
+            },
+            {
+                "word": "predict",
+                "start": 158.0,
+                "end": 158.22
+            },
+            {
+                "word": "the",
+                "start": 158.22,
+                "end": 158.38
+            },
+            {
+                "word": "text",
+                "start": 158.38,
+                "end": 158.74
+            },
+            {
+                "word": "and",
+                "start": 158.74,
+                "end": 158.98
+            },
+            {
+                "word": "then",
+                "start": 158.98,
+                "end": 159.14
+            },
+            {
+                "word": "discards",
+                "start": 159.14,
+                "end": 159.72
+            },
+            {
+                "word": "when",
+                "start": 159.72,
+                "end": 159.92
+            },
+            {
+                "word": "the",
+                "start": 159.92,
+                "end": 160.06
+            },
+            {
+                "word": "sentence",
+                "start": 160.06,
+                "end": 160.32
+            },
+            {
+                "word": "is",
+                "start": 160.32,
+                "end": 160.5
+            },
+            {
+                "word": "over.",
+                "start": 160.5,
+                "end": 160.78
+            },
+            {
+                "word": "Exactly.",
+                "start": 161.1,
+                "end": 161.4
+            },
+            {
+                "word": "It",
+                "start": 161.64,
+                "end": 161.94
+            },
+            {
+                "word": "isn't",
+                "start": 161.94,
+                "end": 162.18
+            },
+            {
+                "word": "a",
+                "start": 162.18,
+                "end": 162.3
+            },
+            {
+                "word": "singular",
+                "start": 162.3,
+                "end": 162.68
+            },
+            {
+                "word": "being",
+                "start": 162.68,
+                "end": 163.08
+            },
+            {
+                "word": "mapping",
+                "start": 163.08,
+                "end": 163.46
+            },
+            {
+                "word": "the",
+                "start": 163.46,
+                "end": 163.64
+            },
+            {
+                "word": "world.",
+                "start": 163.64,
+                "end": 163.94
+            },
+            {
+                "word": "It",
+                "start": 163.96,
+                "end": 164.56
+            },
+            {
+                "word": "is",
+                "start": 164.56,
+                "end": 164.74
+            },
+            {
+                "word": "a",
+                "start": 164.74,
+                "end": 164.88
+            },
+            {
+                "word": "fluid",
+                "start": 164.88,
+                "end": 165.16
+            },
+            {
+                "word": "reflection",
+                "start": 165.16,
+                "end": 165.6
+            },
+            {
+                "word": "of",
+                "start": 165.6,
+                "end": 165.88
+            },
+            {
+                "word": "whatever",
+                "start": 165.88,
+                "end": 166.2
+            },
+            {
+                "word": "persona",
+                "start": 166.2,
+                "end": 166.64
+            },
+            {
+                "word": "the",
+                "start": 166.64,
+                "end": 166.84
+            },
+            {
+                "word": "math",
+                "start": 166.84,
+                "end": 167.1
+            },
+            {
+                "word": "requires",
+                "start": 167.1,
+                "end": 167.54
+            },
+            {
+                "word": "in",
+                "start": 167.54,
+                "end": 167.88
+            },
+            {
+                "word": "that",
+                "start": 167.88,
+                "end": 168.08
+            },
+            {
+                "word": "microsecond.",
+                "start": 168.08,
+                "end": 168.82
+            }
+        ],
+        "_caption_words_sig": "b88e7e02a76ebf8bf4aec03389822de1",
+        "caption_chunks": [
+            {
+                "start": 1.7,
+                "end": 3.96,
+                "text": "a perfect ai taxi driver might",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 1.7,
+                        "end": 2.18
+                    },
+                    {
+                        "word": "perfect",
+                        "start": 2.18,
+                        "end": 2.54
+                    },
+                    {
+                        "word": "ai",
+                        "start": 2.54,
+                        "end": 2.9
+                    },
+                    {
+                        "word": "taxi",
+                        "start": 2.9,
+                        "end": 3.32
+                    },
+                    {
+                        "word": "driver",
+                        "start": 3.32,
+                        "end": 3.66
+                    },
+                    {
+                        "word": "might",
+                        "start": 3.66,
+                        "end": 3.96
+                    }
+                ]
+            },
+            {
+                "start": 3.96,
+                "end": 5.24,
+                "text": "be navigating a completely",
+                "words": [
+                    {
+                        "word": "be",
+                        "start": 3.96,
+                        "end": 4.12
+                    },
+                    {
+                        "word": "navigating",
+                        "start": 4.12,
+                        "end": 4.58
+                    },
+                    {
+                        "word": "a",
+                        "start": 4.58,
+                        "end": 4.78
+                    },
+                    {
+                        "word": "completely",
+                        "start": 4.78,
+                        "end": 5.24
+                    }
+                ]
+            },
+            {
+                "start": 5.24,
+                "end": 7.48,
+                "text": "impossible map of manhattan.",
+                "words": [
+                    {
+                        "word": "impossible",
+                        "start": 5.24,
+                        "end": 5.96
+                    },
+                    {
+                        "word": "map",
+                        "start": 5.96,
+                        "end": 6.34
+                    },
+                    {
+                        "word": "of",
+                        "start": 6.34,
+                        "end": 6.48
+                    },
+                    {
+                        "word": "manhattan.",
+                        "start": 6.48,
+                        "end": 6.84
+                    }
+                ]
+            },
+            {
+                "start": 7.48,
+                "end": 9.24,
+                "text": "this is where the shadow metaphor",
+                "words": [
+                    {
+                        "word": "this",
+                        "start": 7.48,
+                        "end": 8.1
+                    },
+                    {
+                        "word": "is",
+                        "start": 8.1,
+                        "end": 8.22
+                    },
+                    {
+                        "word": "where",
+                        "start": 8.22,
+                        "end": 8.38
+                    },
+                    {
+                        "word": "the",
+                        "start": 8.38,
+                        "end": 8.54
+                    },
+                    {
+                        "word": "shadow",
+                        "start": 8.54,
+                        "end": 8.86
+                    },
+                    {
+                        "word": "metaphor",
+                        "start": 8.86,
+                        "end": 9.24
+                    }
+                ]
+            },
+            {
+                "start": 9.24,
+                "end": 15.34,
+                "text": "really starts to show its flaws.",
+                "words": [
+                    {
+                        "word": "really",
+                        "start": 9.24,
+                        "end": 9.56
+                    },
+                    {
+                        "word": "starts",
+                        "start": 9.56,
+                        "end": 9.82
+                    },
+                    {
+                        "word": "to",
+                        "start": 9.82,
+                        "end": 9.96
+                    },
+                    {
+                        "word": "show",
+                        "start": 9.96,
+                        "end": 10.1
+                    },
+                    {
+                        "word": "its",
+                        "start": 10.1,
+                        "end": 10.3
+                    },
+                    {
+                        "word": "flaws.",
+                        "start": 10.3,
+                        "end": 10.64
+                    }
+                ]
+            },
+            {
+                "start": 15.34,
+                "end": 16.8,
+                "text": "the white paper talks about",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 15.34,
+                        "end": 15.82
+                    },
+                    {
+                        "word": "white",
+                        "start": 15.82,
+                        "end": 16.02
+                    },
+                    {
+                        "word": "paper",
+                        "start": 16.02,
+                        "end": 16.26
+                    },
+                    {
+                        "word": "talks",
+                        "start": 16.26,
+                        "end": 16.56
+                    },
+                    {
+                        "word": "about",
+                        "start": 16.56,
+                        "end": 16.8
+                    }
+                ]
+            },
+            {
+                "start": 16.8,
+                "end": 18.46,
+                "text": "quotient maps. let's break this",
+                "words": [
+                    {
+                        "word": "quotient",
+                        "start": 16.8,
+                        "end": 17.42
+                    },
+                    {
+                        "word": "maps.",
+                        "start": 17.42,
+                        "end": 17.74
+                    },
+                    {
+                        "word": "let's",
+                        "start": 17.9,
+                        "end": 18.12
+                    },
+                    {
+                        "word": "break",
+                        "start": 18.12,
+                        "end": 18.28
+                    },
+                    {
+                        "word": "this",
+                        "start": 18.28,
+                        "end": 18.46
+                    }
+                ]
+            },
+            {
+                "start": 18.46,
+                "end": 19.68,
+                "text": "down, because the empirical data",
+                "words": [
+                    {
+                        "word": "down,",
+                        "start": 18.46,
+                        "end": 18.64
+                    },
+                    {
+                        "word": "because",
+                        "start": 18.76,
+                        "end": 18.86
+                    },
+                    {
+                        "word": "the",
+                        "start": 18.86,
+                        "end": 19.02
+                    },
+                    {
+                        "word": "empirical",
+                        "start": 19.02,
+                        "end": 19.38
+                    },
+                    {
+                        "word": "data",
+                        "start": 19.38,
+                        "end": 19.68
+                    }
+                ]
+            },
+            {
+                "start": 19.68,
+                "end": 21.52,
+                "text": "here is just mind -bending.",
+                "words": [
+                    {
+                        "word": "here",
+                        "start": 19.68,
+                        "end": 19.9
+                    },
+                    {
+                        "word": "is",
+                        "start": 19.9,
+                        "end": 20.06
+                    },
+                    {
+                        "word": "just",
+                        "start": 20.06,
+                        "end": 20.28
+                    },
+                    {
+                        "word": "mind",
+                        "start": 20.28,
+                        "end": 20.8
+                    },
+                    {
+                        "word": "-bending.",
+                        "start": 20.8,
+                        "end": 21.12
+                    }
+                ]
+            },
+            {
+                "start": 21.52,
+                "end": 23.64,
+                "text": "an ai can generate perfectly valid",
+                "words": [
+                    {
+                        "word": "an",
+                        "start": 21.52,
+                        "end": 22.0
+                    },
+                    {
+                        "word": "ai",
+                        "start": 22.0,
+                        "end": 22.24
+                    },
+                    {
+                        "word": "can",
+                        "start": 22.24,
+                        "end": 22.48
+                    },
+                    {
+                        "word": "generate",
+                        "start": 22.48,
+                        "end": 22.82
+                    },
+                    {
+                        "word": "perfectly",
+                        "start": 22.82,
+                        "end": 23.26
+                    },
+                    {
+                        "word": "valid",
+                        "start": 23.26,
+                        "end": 23.64
+                    }
+                ]
+            },
+            {
+                "start": 23.64,
+                "end": 25.38,
+                "text": "new york city taxi routes 95",
+                "words": [
+                    {
+                        "word": "new",
+                        "start": 23.64,
+                        "end": 23.88
+                    },
+                    {
+                        "word": "york",
+                        "start": 23.88,
+                        "end": 24.04
+                    },
+                    {
+                        "word": "city",
+                        "start": 24.04,
+                        "end": 24.24
+                    },
+                    {
+                        "word": "taxi",
+                        "start": 24.24,
+                        "end": 24.62
+                    },
+                    {
+                        "word": "routes",
+                        "start": 24.62,
+                        "end": 24.98
+                    },
+                    {
+                        "word": "95",
+                        "start": 24.98,
+                        "end": 25.38
+                    }
+                ]
+            },
+            {
+                "start": 25.38,
+                "end": 26.24,
+                "text": "% of the time,",
+                "words": [
+                    {
+                        "word": "%",
+                        "start": 25.38,
+                        "end": 25.76
+                    },
+                    {
+                        "word": "of",
+                        "start": 25.76,
+                        "end": 25.92
+                    },
+                    {
+                        "word": "the",
+                        "start": 25.92,
+                        "end": 25.98
+                    },
+                    {
+                        "word": "time,",
+                        "start": 25.98,
+                        "end": 26.22
+                    }
+                ]
+            },
+            {
+                "start": 26.24,
+                "end": 28.7,
+                "text": "or it can predict planetary orbits",
+                "words": [
+                    {
+                        "word": "or",
+                        "start": 26.24,
+                        "end": 26.72
+                    },
+                    {
+                        "word": "it",
+                        "start": 26.72,
+                        "end": 26.96
+                    },
+                    {
+                        "word": "can",
+                        "start": 26.96,
+                        "end": 27.12
+                    },
+                    {
+                        "word": "predict",
+                        "start": 27.12,
+                        "end": 27.52
+                    },
+                    {
+                        "word": "planetary",
+                        "start": 27.52,
+                        "end": 28.18
+                    },
+                    {
+                        "word": "orbits",
+                        "start": 28.18,
+                        "end": 28.7
+                    }
+                ]
+            },
+            {
+                "start": 28.7,
+                "end": 30.34,
+                "text": "flawlessly. very impressive stuff.",
+                "words": [
+                    {
+                        "word": "flawlessly.",
+                        "start": 28.7,
+                        "end": 29.32
+                    },
+                    {
+                        "word": "very",
+                        "start": 29.5,
+                        "end": 29.72
+                    },
+                    {
+                        "word": "impressive",
+                        "start": 29.72,
+                        "end": 30.04
+                    },
+                    {
+                        "word": "stuff.",
+                        "start": 30.04,
+                        "end": 30.34
+                    }
+                ]
+            },
+            {
+                "start": 30.34,
+                "end": 32.52,
+                "text": "but if researchers extract its",
+                "words": [
+                    {
+                        "word": "but",
+                        "start": 30.34,
+                        "end": 30.98
+                    },
+                    {
+                        "word": "if",
+                        "start": 30.98,
+                        "end": 31.2
+                    },
+                    {
+                        "word": "researchers",
+                        "start": 31.2,
+                        "end": 31.72
+                    },
+                    {
+                        "word": "extract",
+                        "start": 31.72,
+                        "end": 32.24
+                    },
+                    {
+                        "word": "its",
+                        "start": 32.24,
+                        "end": 32.52
+                    }
+                ]
+            },
+            {
+                "start": 32.52,
+                "end": 34.0,
+                "text": "internal spatial map,",
+                "words": [
+                    {
+                        "word": "internal",
+                        "start": 32.52,
+                        "end": 33.02
+                    },
+                    {
+                        "word": "spatial",
+                        "start": 33.02,
+                        "end": 33.52
+                    },
+                    {
+                        "word": "map,",
+                        "start": 33.52,
+                        "end": 33.84
+                    }
+                ]
+            },
+            {
+                "start": 34.0,
+                "end": 35.44,
+                "text": "it looks absolutely nothing like",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 34.0,
+                        "end": 34.06
+                    },
+                    {
+                        "word": "looks",
+                        "start": 34.06,
+                        "end": 34.22
+                    },
+                    {
+                        "word": "absolutely",
+                        "start": 34.22,
+                        "end": 34.92
+                    },
+                    {
+                        "word": "nothing",
+                        "start": 34.92,
+                        "end": 35.2
+                    },
+                    {
+                        "word": "like",
+                        "start": 35.2,
+                        "end": 35.44
+                    }
+                ]
+            },
+            {
+                "start": 35.44,
+                "end": 37.22,
+                "text": "physical reality. the streets are",
+                "words": [
+                    {
+                        "word": "physical",
+                        "start": 35.44,
+                        "end": 35.76
+                    },
+                    {
+                        "word": "reality.",
+                        "start": 35.76,
+                        "end": 36.22
+                    },
+                    {
+                        "word": "the",
+                        "start": 36.54,
+                        "end": 36.78
+                    },
+                    {
+                        "word": "streets",
+                        "start": 36.78,
+                        "end": 37.04
+                    },
+                    {
+                        "word": "are",
+                        "start": 37.04,
+                        "end": 37.22
+                    }
+                ]
+            },
+            {
+                "start": 37.22,
+                "end": 39.22,
+                "text": "intersecting at impossible angles.",
+                "words": [
+                    {
+                        "word": "intersecting",
+                        "start": 37.22,
+                        "end": 37.94
+                    },
+                    {
+                        "word": "at",
+                        "start": 37.94,
+                        "end": 38.1
+                    },
+                    {
+                        "word": "impossible",
+                        "start": 38.1,
+                        "end": 38.54
+                    },
+                    {
+                        "word": "angles.",
+                        "start": 38.54,
+                        "end": 38.92
+                    }
+                ]
+            },
+            {
+                "start": 39.22,
+                "end": 40.74,
+                "text": "how can it be so right",
+                "words": [
+                    {
+                        "word": "how",
+                        "start": 39.22,
+                        "end": 39.74
+                    },
+                    {
+                        "word": "can",
+                        "start": 39.74,
+                        "end": 39.92
+                    },
+                    {
+                        "word": "it",
+                        "start": 39.92,
+                        "end": 40.02
+                    },
+                    {
+                        "word": "be",
+                        "start": 40.02,
+                        "end": 40.16
+                    },
+                    {
+                        "word": "so",
+                        "start": 40.16,
+                        "end": 40.46
+                    },
+                    {
+                        "word": "right",
+                        "start": 40.46,
+                        "end": 40.74
+                    }
+                ]
+            },
+            {
+                "start": 40.74,
+                "end": 42.1,
+                "text": "and so wrong at the exact",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 40.74,
+                        "end": 40.94
+                    },
+                    {
+                        "word": "so",
+                        "start": 40.94,
+                        "end": 41.24
+                    },
+                    {
+                        "word": "wrong",
+                        "start": 41.24,
+                        "end": 41.54
+                    },
+                    {
+                        "word": "at",
+                        "start": 41.54,
+                        "end": 41.7
+                    },
+                    {
+                        "word": "the",
+                        "start": 41.7,
+                        "end": 41.82
+                    },
+                    {
+                        "word": "exact",
+                        "start": 41.82,
+                        "end": 42.1
+                    }
+                ]
+            },
+            {
+                "start": 42.1,
+                "end": 43.6,
+                "text": "same time? this is the crucial",
+                "words": [
+                    {
+                        "word": "same",
+                        "start": 42.1,
+                        "end": 42.28
+                    },
+                    {
+                        "word": "time?",
+                        "start": 42.28,
+                        "end": 42.52
+                    },
+                    {
+                        "word": "this",
+                        "start": 42.68,
+                        "end": 42.96
+                    },
+                    {
+                        "word": "is",
+                        "start": 42.96,
+                        "end": 43.08
+                    },
+                    {
+                        "word": "the",
+                        "start": 43.08,
+                        "end": 43.2
+                    },
+                    {
+                        "word": "crucial",
+                        "start": 43.2,
+                        "end": 43.6
+                    }
+                ]
+            },
+            {
+                "start": 43.6,
+                "end": 45.14,
+                "text": "flaw in the compression method we",
+                "words": [
+                    {
+                        "word": "flaw",
+                        "start": 43.6,
+                        "end": 43.96
+                    },
+                    {
+                        "word": "in",
+                        "start": 43.96,
+                        "end": 44.2
+                    },
+                    {
+                        "word": "the",
+                        "start": 44.2,
+                        "end": 44.28
+                    },
+                    {
+                        "word": "compression",
+                        "start": 44.28,
+                        "end": 44.68
+                    },
+                    {
+                        "word": "method",
+                        "start": 44.68,
+                        "end": 44.96
+                    },
+                    {
+                        "word": "we",
+                        "start": 44.96,
+                        "end": 45.14
+                    }
+                ]
+            },
+            {
+                "start": 45.14,
+                "end": 45.98,
+                "text": "just talked about.",
+                "words": [
+                    {
+                        "word": "just",
+                        "start": 45.14,
+                        "end": 45.32
+                    },
+                    {
+                        "word": "talked",
+                        "start": 45.32,
+                        "end": 45.52
+                    },
+                    {
+                        "word": "about.",
+                        "start": 45.52,
+                        "end": 45.74
+                    }
+                ]
+            },
+            {
+                "start": 45.98,
+                "end": 48.5,
+                "text": "the ai's map is not causally",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 45.98,
+                        "end": 46.48
+                    },
+                    {
+                        "word": "ai's",
+                        "start": 46.48,
+                        "end": 47.02
+                    },
+                    {
+                        "word": "map",
+                        "start": 47.02,
+                        "end": 47.38
+                    },
+                    {
+                        "word": "is",
+                        "start": 47.38,
+                        "end": 47.6
+                    },
+                    {
+                        "word": "not",
+                        "start": 47.6,
+                        "end": 47.84
+                    },
+                    {
+                        "word": "causally",
+                        "start": 47.84,
+                        "end": 48.5
+                    }
+                ]
+            },
+            {
+                "start": 48.5,
+                "end": 50.26,
+                "text": "isomorphic to reality.",
+                "words": [
+                    {
+                        "word": "isomorphic",
+                        "start": 48.5,
+                        "end": 49.32
+                    },
+                    {
+                        "word": "to",
+                        "start": 49.32,
+                        "end": 49.44
+                    },
+                    {
+                        "word": "reality.",
+                        "start": 49.44,
+                        "end": 49.9
+                    }
+                ]
+            },
+            {
+                "start": 50.26,
+                "end": 52.04,
+                "text": "meaning it doesn't match the real",
+                "words": [
+                    {
+                        "word": "meaning",
+                        "start": 50.26,
+                        "end": 50.7
+                    },
+                    {
+                        "word": "it",
+                        "start": 50.7,
+                        "end": 51.02
+                    },
+                    {
+                        "word": "doesn't",
+                        "start": 51.02,
+                        "end": 51.38
+                    },
+                    {
+                        "word": "match",
+                        "start": 51.38,
+                        "end": 51.66
+                    },
+                    {
+                        "word": "the",
+                        "start": 51.66,
+                        "end": 51.84
+                    },
+                    {
+                        "word": "real",
+                        "start": 51.84,
+                        "end": 52.04
+                    }
+                ]
+            },
+            {
+                "start": 52.04,
+                "end": 53.08,
+                "text": "world shape. right.",
+                "words": [
+                    {
+                        "word": "world",
+                        "start": 52.04,
+                        "end": 52.32
+                    },
+                    {
+                        "word": "shape.",
+                        "start": 52.32,
+                        "end": 52.66
+                    },
+                    {
+                        "word": "right.",
+                        "start": 52.84,
+                        "end": 53.08
+                    }
+                ]
+            },
+            {
+                "start": 53.08,
+                "end": 55.04,
+                "text": "in mathematics, it's what we call",
+                "words": [
+                    {
+                        "word": "in",
+                        "start": 53.08,
+                        "end": 53.76
+                    },
+                    {
+                        "word": "mathematics,",
+                        "start": 53.76,
+                        "end": 54.14
+                    },
+                    {
+                        "word": "it's",
+                        "start": 54.44,
+                        "end": 54.54
+                    },
+                    {
+                        "word": "what",
+                        "start": 54.54,
+                        "end": 54.72
+                    },
+                    {
+                        "word": "we",
+                        "start": 54.72,
+                        "end": 54.84
+                    },
+                    {
+                        "word": "call",
+                        "start": 54.84,
+                        "end": 55.04
+                    }
+                ]
+            },
+            {
+                "start": 55.04,
+                "end": 57.03,
+                "text": "a quotient space.",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 55.04,
+                        "end": 55.24
+                    },
+                    {
+                        "word": "quotient",
+                        "start": 55.24,
+                        "end": 55.84
+                    },
+                    {
+                        "word": "space.",
+                        "start": 55.84,
+                        "end": 56.4
+                    }
+                ]
+            },
+            {
+                "start": 57.03,
+                "end": 58.74,
+                "text": "the ai collapses physically",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 57.03,
+                        "end": 57.34
+                    },
+                    {
+                        "word": "ai",
+                        "start": 57.34,
+                        "end": 57.64
+                    },
+                    {
+                        "word": "collapses",
+                        "start": 57.64,
+                        "end": 58.2
+                    },
+                    {
+                        "word": "physically",
+                        "start": 58.2,
+                        "end": 58.74
+                    }
+                ]
+            },
+            {
+                "start": 58.74,
+                "end": 60.12,
+                "text": "different states into the exact",
+                "words": [
+                    {
+                        "word": "different",
+                        "start": 58.74,
+                        "end": 59.14
+                    },
+                    {
+                        "word": "states",
+                        "start": 59.14,
+                        "end": 59.48
+                    },
+                    {
+                        "word": "into",
+                        "start": 59.48,
+                        "end": 59.7
+                    },
+                    {
+                        "word": "the",
+                        "start": 59.7,
+                        "end": 59.86
+                    },
+                    {
+                        "word": "exact",
+                        "start": 59.86,
+                        "end": 60.12
+                    }
+                ]
+            },
+            {
+                "start": 60.12,
+                "end": 61.54,
+                "text": "same bucket if they require the",
+                "words": [
+                    {
+                        "word": "same",
+                        "start": 60.12,
+                        "end": 60.36
+                    },
+                    {
+                        "word": "bucket",
+                        "start": 60.36,
+                        "end": 60.7
+                    },
+                    {
+                        "word": "if",
+                        "start": 60.7,
+                        "end": 60.94
+                    },
+                    {
+                        "word": "they",
+                        "start": 60.94,
+                        "end": 61.04
+                    },
+                    {
+                        "word": "require",
+                        "start": 61.04,
+                        "end": 61.38
+                    },
+                    {
+                        "word": "the",
+                        "start": 61.38,
+                        "end": 61.54
+                    }
+                ]
+            },
+            {
+                "start": 61.54,
+                "end": 63.88,
+                "text": "same next allowable action.",
+                "words": [
+                    {
+                        "word": "same",
+                        "start": 61.54,
+                        "end": 61.82
+                    },
+                    {
+                        "word": "next",
+                        "start": 61.82,
+                        "end": 62.62
+                    },
+                    {
+                        "word": "allowable",
+                        "start": 62.62,
+                        "end": 63.22
+                    },
+                    {
+                        "word": "action.",
+                        "start": 63.22,
+                        "end": 63.66
+                    }
+                ]
+            },
+            {
+                "start": 63.88,
+                "end": 65.48,
+                "text": "give me an eli 5 on",
+                "words": [
+                    {
+                        "word": "give",
+                        "start": 63.88,
+                        "end": 64.04
+                    },
+                    {
+                        "word": "me",
+                        "start": 64.04,
+                        "end": 64.16
+                    },
+                    {
+                        "word": "an",
+                        "start": 64.16,
+                        "end": 64.44
+                    },
+                    {
+                        "word": "eli",
+                        "start": 64.44,
+                        "end": 64.98
+                    },
+                    {
+                        "word": "5",
+                        "start": 64.98,
+                        "end": 65.2
+                    },
+                    {
+                        "word": "on",
+                        "start": 65.2,
+                        "end": 65.48
+                    }
+                ]
+            },
+            {
+                "start": 65.48,
+                "end": 66.88,
+                "text": "that. it physically collapses",
+                "words": [
+                    {
+                        "word": "that.",
+                        "start": 65.48,
+                        "end": 65.68
+                    },
+                    {
+                        "word": "it",
+                        "start": 65.86,
+                        "end": 66.06
+                    },
+                    {
+                        "word": "physically",
+                        "start": 66.06,
+                        "end": 66.46
+                    },
+                    {
+                        "word": "collapses",
+                        "start": 66.46,
+                        "end": 66.88
+                    }
+                ]
+            },
+            {
+                "start": 66.88,
+                "end": 69.0,
+                "text": "reality. yes, conceptually.",
+                "words": [
+                    {
+                        "word": "reality.",
+                        "start": 66.88,
+                        "end": 67.42
+                    },
+                    {
+                        "word": "yes,",
+                        "start": 67.64,
+                        "end": 68.12
+                    },
+                    {
+                        "word": "conceptually.",
+                        "start": 68.28,
+                        "end": 68.8
+                    }
+                ]
+            },
+            {
+                "start": 69.0,
+                "end": 71.0,
+                "text": "let's say being on 5th avenue",
+                "words": [
+                    {
+                        "word": "let's",
+                        "start": 69.0,
+                        "end": 69.44
+                    },
+                    {
+                        "word": "say",
+                        "start": 69.44,
+                        "end": 69.64
+                    },
+                    {
+                        "word": "being",
+                        "start": 69.64,
+                        "end": 70.14
+                    },
+                    {
+                        "word": "on",
+                        "start": 70.14,
+                        "end": 70.34
+                    },
+                    {
+                        "word": "5th",
+                        "start": 70.34,
+                        "end": 70.66
+                    },
+                    {
+                        "word": "avenue",
+                        "start": 70.66,
+                        "end": 71.0
+                    }
+                ]
+            },
+            {
+                "start": 71.0,
+                "end": 73.46,
+                "text": "and being on 9th avenue both",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 71.0,
+                        "end": 71.54
+                    },
+                    {
+                        "word": "being",
+                        "start": 71.54,
+                        "end": 71.7
+                    },
+                    {
+                        "word": "on",
+                        "start": 71.7,
+                        "end": 71.86
+                    },
+                    {
+                        "word": "9th",
+                        "start": 71.86,
+                        "end": 72.2
+                    },
+                    {
+                        "word": "avenue",
+                        "start": 72.2,
+                        "end": 72.58
+                    },
+                    {
+                        "word": "both",
+                        "start": 72.58,
+                        "end": 73.46
+                    }
+                ]
+            },
+            {
+                "start": 73.46,
+                "end": 75.0,
+                "text": "frequently result in the optimal",
+                "words": [
+                    {
+                        "word": "frequently",
+                        "start": 73.46,
+                        "end": 73.9
+                    },
+                    {
+                        "word": "result",
+                        "start": 73.9,
+                        "end": 74.28
+                    },
+                    {
+                        "word": "in",
+                        "start": 74.28,
+                        "end": 74.44
+                    },
+                    {
+                        "word": "the",
+                        "start": 74.44,
+                        "end": 74.6
+                    },
+                    {
+                        "word": "optimal",
+                        "start": 74.6,
+                        "end": 75.0
+                    }
+                ]
+            },
+            {
+                "start": 75.0,
+                "end": 76.88,
+                "text": "next predicted word being turn",
+                "words": [
+                    {
+                        "word": "next",
+                        "start": 75.0,
+                        "end": 75.32
+                    },
+                    {
+                        "word": "predicted",
+                        "start": 75.32,
+                        "end": 75.74
+                    },
+                    {
+                        "word": "word",
+                        "start": 75.74,
+                        "end": 76.04
+                    },
+                    {
+                        "word": "being",
+                        "start": 76.04,
+                        "end": 76.32
+                    },
+                    {
+                        "word": "turn",
+                        "start": 76.32,
+                        "end": 76.88
+                    }
+                ]
+            },
+            {
+                "start": 76.88,
+                "end": 79.04,
+                "text": "left. the ai's mathematical",
+                "words": [
+                    {
+                        "word": "left.",
+                        "start": 76.88,
+                        "end": 77.24
+                    },
+                    {
+                        "word": "the",
+                        "start": 77.24,
+                        "end": 78.24
+                    },
+                    {
+                        "word": "ai's",
+                        "start": 78.24,
+                        "end": 78.64
+                    },
+                    {
+                        "word": "mathematical",
+                        "start": 78.64,
+                        "end": 79.04
+                    }
+                ]
+            },
+            {
+                "start": 79.04,
+                "end": 81.2,
+                "text": "optimizer might geometrically",
+                "words": [
+                    {
+                        "word": "optimizer",
+                        "start": 79.04,
+                        "end": 79.72
+                    },
+                    {
+                        "word": "might",
+                        "start": 79.72,
+                        "end": 79.96
+                    },
+                    {
+                        "word": "geometrically",
+                        "start": 79.96,
+                        "end": 81.2
+                    }
+                ]
+            },
+            {
+                "start": 81.2,
+                "end": 82.82,
+                "text": "merge those two distinct physical",
+                "words": [
+                    {
+                        "word": "merge",
+                        "start": 81.2,
+                        "end": 81.66
+                    },
+                    {
+                        "word": "those",
+                        "start": 81.66,
+                        "end": 81.94
+                    },
+                    {
+                        "word": "two",
+                        "start": 81.94,
+                        "end": 82.14
+                    },
+                    {
+                        "word": "distinct",
+                        "start": 82.14,
+                        "end": 82.5
+                    },
+                    {
+                        "word": "physical",
+                        "start": 82.5,
+                        "end": 82.82
+                    }
+                ]
+            },
+            {
+                "start": 82.82,
+                "end": 85.44,
+                "text": "locations into the exact same node",
+                "words": [
+                    {
+                        "word": "locations",
+                        "start": 82.82,
+                        "end": 83.42
+                    },
+                    {
+                        "word": "into",
+                        "start": 83.42,
+                        "end": 84.16
+                    },
+                    {
+                        "word": "the",
+                        "start": 84.16,
+                        "end": 84.34
+                    },
+                    {
+                        "word": "exact",
+                        "start": 84.34,
+                        "end": 84.7
+                    },
+                    {
+                        "word": "same",
+                        "start": 84.7,
+                        "end": 85.02
+                    },
+                    {
+                        "word": "node",
+                        "start": 85.02,
+                        "end": 85.44
+                    }
+                ]
+            },
+            {
+                "start": 85.44,
+                "end": 87.24,
+                "text": "in its internal representation.",
+                "words": [
+                    {
+                        "word": "in",
+                        "start": 85.44,
+                        "end": 85.88
+                    },
+                    {
+                        "word": "its",
+                        "start": 85.88,
+                        "end": 86.04
+                    },
+                    {
+                        "word": "internal",
+                        "start": 86.04,
+                        "end": 86.32
+                    },
+                    {
+                        "word": "representation.",
+                        "start": 86.32,
+                        "end": 87.04
+                    }
+                ]
+            },
+            {
+                "start": 87.24,
+                "end": 88.6,
+                "text": "just because the next word is",
+                "words": [
+                    {
+                        "word": "just",
+                        "start": 87.24,
+                        "end": 87.56
+                    },
+                    {
+                        "word": "because",
+                        "start": 87.56,
+                        "end": 87.82
+                    },
+                    {
+                        "word": "the",
+                        "start": 87.82,
+                        "end": 88.0
+                    },
+                    {
+                        "word": "next",
+                        "start": 88.0,
+                        "end": 88.18
+                    },
+                    {
+                        "word": "word",
+                        "start": 88.18,
+                        "end": 88.42
+                    },
+                    {
+                        "word": "is",
+                        "start": 88.42,
+                        "end": 88.6
+                    }
+                ]
+            },
+            {
+                "start": 88.6,
+                "end": 90.0,
+                "text": "the same. exactly.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 88.6,
+                        "end": 88.76
+                    },
+                    {
+                        "word": "same.",
+                        "start": 88.76,
+                        "end": 89.08
+                    },
+                    {
+                        "word": "exactly.",
+                        "start": 89.26,
+                        "end": 89.66
+                    }
+                ]
+            },
+            {
+                "start": 90.0,
+                "end": 91.74,
+                "text": "it does not care about physical",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 90.0,
+                        "end": 90.56
+                    },
+                    {
+                        "word": "does",
+                        "start": 90.56,
+                        "end": 90.86
+                    },
+                    {
+                        "word": "not",
+                        "start": 90.86,
+                        "end": 91.02
+                    },
+                    {
+                        "word": "care",
+                        "start": 91.02,
+                        "end": 91.22
+                    },
+                    {
+                        "word": "about",
+                        "start": 91.22,
+                        "end": 91.44
+                    },
+                    {
+                        "word": "physical",
+                        "start": 91.44,
+                        "end": 91.74
+                    }
+                ]
+            },
+            {
+                "start": 91.74,
+                "end": 93.26,
+                "text": "truth. it does not care about",
+                "words": [
+                    {
+                        "word": "truth.",
+                        "start": 91.74,
+                        "end": 92.0
+                    },
+                    {
+                        "word": "it",
+                        "start": 92.18,
+                        "end": 92.4
+                    },
+                    {
+                        "word": "does",
+                        "start": 92.4,
+                        "end": 92.56
+                    },
+                    {
+                        "word": "not",
+                        "start": 92.56,
+                        "end": 92.74
+                    },
+                    {
+                        "word": "care",
+                        "start": 92.74,
+                        "end": 93.0
+                    },
+                    {
+                        "word": "about",
+                        "start": 93.0,
+                        "end": 93.26
+                    }
+                ]
+            },
+            {
+                "start": 93.26,
+                "end": 95.04,
+                "text": "spatial coherence or euclidean",
+                "words": [
+                    {
+                        "word": "spatial",
+                        "start": 93.26,
+                        "end": 93.64
+                    },
+                    {
+                        "word": "coherence",
+                        "start": 93.64,
+                        "end": 94.26
+                    },
+                    {
+                        "word": "or",
+                        "start": 94.26,
+                        "end": 94.42
+                    },
+                    {
+                        "word": "euclidean",
+                        "start": 94.42,
+                        "end": 95.04
+                    }
+                ]
+            },
+            {
+                "start": 95.04,
+                "end": 96.98,
+                "text": "geometry. it only cares about the",
+                "words": [
+                    {
+                        "word": "geometry.",
+                        "start": 95.04,
+                        "end": 95.5
+                    },
+                    {
+                        "word": "it",
+                        "start": 95.74,
+                        "end": 96.28
+                    },
+                    {
+                        "word": "only",
+                        "start": 96.28,
+                        "end": 96.44
+                    },
+                    {
+                        "word": "cares",
+                        "start": 96.44,
+                        "end": 96.68
+                    },
+                    {
+                        "word": "about",
+                        "start": 96.68,
+                        "end": 96.86
+                    },
+                    {
+                        "word": "the",
+                        "start": 96.86,
+                        "end": 96.98
+                    }
+                ]
+            },
+            {
+                "start": 96.98,
+                "end": 98.48,
+                "text": "mathematical prediction of the",
+                "words": [
+                    {
+                        "word": "mathematical",
+                        "start": 96.98,
+                        "end": 97.48
+                    },
+                    {
+                        "word": "prediction",
+                        "start": 97.48,
+                        "end": 98.02
+                    },
+                    {
+                        "word": "of",
+                        "start": 98.02,
+                        "end": 98.36
+                    },
+                    {
+                        "word": "the",
+                        "start": 98.36,
+                        "end": 98.48
+                    }
+                ]
+            },
+            {
+                "start": 98.48,
+                "end": 101.16,
+                "text": "next token. if treating two places",
+                "words": [
+                    {
+                        "word": "next",
+                        "start": 98.48,
+                        "end": 98.74
+                    },
+                    {
+                        "word": "token.",
+                        "start": 98.74,
+                        "end": 99.24
+                    },
+                    {
+                        "word": "if",
+                        "start": 99.88,
+                        "end": 100.34
+                    },
+                    {
+                        "word": "treating",
+                        "start": 100.34,
+                        "end": 100.62
+                    },
+                    {
+                        "word": "two",
+                        "start": 100.62,
+                        "end": 100.84
+                    },
+                    {
+                        "word": "places",
+                        "start": 100.84,
+                        "end": 101.16
+                    }
+                ]
+            },
+            {
+                "start": 101.16,
+                "end": 102.9,
+                "text": "as the exact same place makes",
+                "words": [
+                    {
+                        "word": "as",
+                        "start": 101.16,
+                        "end": 101.4
+                    },
+                    {
+                        "word": "the",
+                        "start": 101.4,
+                        "end": 101.5
+                    },
+                    {
+                        "word": "exact",
+                        "start": 101.5,
+                        "end": 101.78
+                    },
+                    {
+                        "word": "same",
+                        "start": 101.78,
+                        "end": 102.0
+                    },
+                    {
+                        "word": "place",
+                        "start": 102.0,
+                        "end": 102.34
+                    },
+                    {
+                        "word": "makes",
+                        "start": 102.34,
+                        "end": 102.9
+                    }
+                ]
+            },
+            {
+                "start": 102.9,
+                "end": 104.06,
+                "text": "the math more efficient,",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 102.9,
+                        "end": 103.0
+                    },
+                    {
+                        "word": "math",
+                        "start": 103.0,
+                        "end": 103.16
+                    },
+                    {
+                        "word": "more",
+                        "start": 103.16,
+                        "end": 103.36
+                    },
+                    {
+                        "word": "efficient,",
+                        "start": 103.36,
+                        "end": 103.7
+                    }
+                ]
+            },
+            {
+                "start": 104.06,
+                "end": 104.96,
+                "text": "it warps the map.",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 104.06,
+                        "end": 104.3
+                    },
+                    {
+                        "word": "warps",
+                        "start": 104.3,
+                        "end": 104.58
+                    },
+                    {
+                        "word": "the",
+                        "start": 104.58,
+                        "end": 104.72
+                    },
+                    {
+                        "word": "map.",
+                        "start": 104.72,
+                        "end": 104.96
+                    }
+                ]
+            },
+            {
+                "start": 104.96,
+                "end": 106.84,
+                "text": "wow. think of it like a",
+                "words": [
+                    {
+                        "word": "wow.",
+                        "start": 104.96,
+                        "end": 105.3
+                    },
+                    {
+                        "word": "think",
+                        "start": 105.86,
+                        "end": 106.04
+                    },
+                    {
+                        "word": "of",
+                        "start": 106.04,
+                        "end": 106.2
+                    },
+                    {
+                        "word": "it",
+                        "start": 106.2,
+                        "end": 106.34
+                    },
+                    {
+                        "word": "like",
+                        "start": 106.34,
+                        "end": 106.64
+                    },
+                    {
+                        "word": "a",
+                        "start": 106.64,
+                        "end": 106.84
+                    }
+                ]
+            },
+            {
+                "start": 106.84,
+                "end": 108.06,
+                "text": "stylized subway map,",
+                "words": [
+                    {
+                        "word": "stylized",
+                        "start": 106.84,
+                        "end": 107.34
+                    },
+                    {
+                        "word": "subway",
+                        "start": 107.34,
+                        "end": 107.6
+                    },
+                    {
+                        "word": "map,",
+                        "start": 107.6,
+                        "end": 107.92
+                    }
+                ]
+            },
+            {
+                "start": 108.06,
+                "end": 109.98,
+                "text": "like the famous london tube map.",
+                "words": [
+                    {
+                        "word": "like",
+                        "start": 108.06,
+                        "end": 108.16
+                    },
+                    {
+                        "word": "the",
+                        "start": 108.16,
+                        "end": 108.36
+                    },
+                    {
+                        "word": "famous",
+                        "start": 108.36,
+                        "end": 108.74
+                    },
+                    {
+                        "word": "london",
+                        "start": 108.74,
+                        "end": 109.12
+                    },
+                    {
+                        "word": "tube",
+                        "start": 109.12,
+                        "end": 109.46
+                    },
+                    {
+                        "word": "map.",
+                        "start": 109.46,
+                        "end": 109.74
+                    }
+                ]
+            },
+            {
+                "start": 109.98,
+                "end": 111.52,
+                "text": "it shows you exactly how to",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 109.98,
+                        "end": 110.48
+                    },
+                    {
+                        "word": "shows",
+                        "start": 110.48,
+                        "end": 110.68
+                    },
+                    {
+                        "word": "you",
+                        "start": 110.68,
+                        "end": 110.8
+                    },
+                    {
+                        "word": "exactly",
+                        "start": 110.8,
+                        "end": 111.18
+                    },
+                    {
+                        "word": "how",
+                        "start": 111.18,
+                        "end": 111.42
+                    },
+                    {
+                        "word": "to",
+                        "start": 111.42,
+                        "end": 111.52
+                    }
+                ]
+            },
+            {
+                "start": 111.52,
+                "end": 112.72,
+                "text": "get from point a to point",
+                "words": [
+                    {
+                        "word": "get",
+                        "start": 111.52,
+                        "end": 111.66
+                    },
+                    {
+                        "word": "from",
+                        "start": 111.66,
+                        "end": 111.86
+                    },
+                    {
+                        "word": "point",
+                        "start": 111.86,
+                        "end": 112.14
+                    },
+                    {
+                        "word": "a",
+                        "start": 112.14,
+                        "end": 112.36
+                    },
+                    {
+                        "word": "to",
+                        "start": 112.36,
+                        "end": 112.5
+                    },
+                    {
+                        "word": "point",
+                        "start": 112.5,
+                        "end": 112.72
+                    }
+                ]
+            },
+            {
+                "start": 112.72,
+                "end": 114.4,
+                "text": "b perfectly. the sequence of stops",
+                "words": [
+                    {
+                        "word": "b",
+                        "start": 112.72,
+                        "end": 112.92
+                    },
+                    {
+                        "word": "perfectly.",
+                        "start": 112.92,
+                        "end": 113.34
+                    },
+                    {
+                        "word": "the",
+                        "start": 113.34,
+                        "end": 113.7
+                    },
+                    {
+                        "word": "sequence",
+                        "start": 113.7,
+                        "end": 113.96
+                    },
+                    {
+                        "word": "of",
+                        "start": 113.96,
+                        "end": 114.12
+                    },
+                    {
+                        "word": "stops",
+                        "start": 114.12,
+                        "end": 114.4
+                    }
+                ]
+            },
+            {
+                "start": 114.4,
+                "end": 115.64,
+                "text": "is flawless. right.",
+                "words": [
+                    {
+                        "word": "is",
+                        "start": 114.4,
+                        "end": 114.6
+                    },
+                    {
+                        "word": "flawless.",
+                        "start": 114.6,
+                        "end": 115.14
+                    },
+                    {
+                        "word": "right.",
+                        "start": 115.46,
+                        "end": 115.6
+                    }
+                ]
+            },
+            {
+                "start": 115.64,
+                "end": 116.6,
+                "text": "works for navigation.",
+                "words": [
+                    {
+                        "word": "works",
+                        "start": 115.64,
+                        "end": 115.82
+                    },
+                    {
+                        "word": "for",
+                        "start": 115.82,
+                        "end": 115.94
+                    },
+                    {
+                        "word": "navigation.",
+                        "start": 115.94,
+                        "end": 116.34
+                    }
+                ]
+            },
+            {
+                "start": 116.6,
+                "end": 118.26,
+                "text": "but if you took that subway",
+                "words": [
+                    {
+                        "word": "but",
+                        "start": 116.6,
+                        "end": 117.04
+                    },
+                    {
+                        "word": "if",
+                        "start": 117.04,
+                        "end": 117.3
+                    },
+                    {
+                        "word": "you",
+                        "start": 117.3,
+                        "end": 117.4
+                    },
+                    {
+                        "word": "took",
+                        "start": 117.4,
+                        "end": 117.68
+                    },
+                    {
+                        "word": "that",
+                        "start": 117.68,
+                        "end": 117.88
+                    },
+                    {
+                        "word": "subway",
+                        "start": 117.88,
+                        "end": 118.26
+                    }
+                ]
+            },
+            {
+                "start": 118.26,
+                "end": 120.08,
+                "text": "map above ground and tried to",
+                "words": [
+                    {
+                        "word": "map",
+                        "start": 118.26,
+                        "end": 118.62
+                    },
+                    {
+                        "word": "above",
+                        "start": 118.62,
+                        "end": 118.94
+                    },
+                    {
+                        "word": "ground",
+                        "start": 118.94,
+                        "end": 119.38
+                    },
+                    {
+                        "word": "and",
+                        "start": 119.38,
+                        "end": 119.7
+                    },
+                    {
+                        "word": "tried",
+                        "start": 119.7,
+                        "end": 119.92
+                    },
+                    {
+                        "word": "to",
+                        "start": 119.92,
+                        "end": 120.08
+                    }
+                ]
+            },
+            {
+                "start": 120.08,
+                "end": 121.54,
+                "text": "use it to measure real physical",
+                "words": [
+                    {
+                        "word": "use",
+                        "start": 120.08,
+                        "end": 120.26
+                    },
+                    {
+                        "word": "it",
+                        "start": 120.26,
+                        "end": 120.36
+                    },
+                    {
+                        "word": "to",
+                        "start": 120.36,
+                        "end": 120.48
+                    },
+                    {
+                        "word": "measure",
+                        "start": 120.48,
+                        "end": 120.74
+                    },
+                    {
+                        "word": "real",
+                        "start": 120.74,
+                        "end": 121.12
+                    },
+                    {
+                        "word": "physical",
+                        "start": 121.12,
+                        "end": 121.54
+                    }
+                ]
+            },
+            {
+                "start": 121.54,
+                "end": 122.82,
+                "text": "distances between buildings,",
+                "words": [
+                    {
+                        "word": "distances",
+                        "start": 121.54,
+                        "end": 122.06
+                    },
+                    {
+                        "word": "between",
+                        "start": 122.06,
+                        "end": 122.42
+                    },
+                    {
+                        "word": "buildings,",
+                        "start": 122.42,
+                        "end": 122.82
+                    }
+                ]
+            },
+            {
+                "start": 122.82,
+                "end": 124.86,
+                "text": "you would be hopelessly,",
+                "words": [
+                    {
+                        "word": "you",
+                        "start": 122.82,
+                        "end": 123.0
+                    },
+                    {
+                        "word": "would",
+                        "start": 123.0,
+                        "end": 123.12
+                    },
+                    {
+                        "word": "be",
+                        "start": 123.12,
+                        "end": 123.26
+                    },
+                    {
+                        "word": "hopelessly,",
+                        "start": 123.26,
+                        "end": 124.26
+                    }
+                ]
+            },
+            {
+                "start": 124.86,
+                "end": 127.02,
+                "text": "dangerously lost. the connections",
+                "words": [
+                    {
+                        "word": "dangerously",
+                        "start": 124.86,
+                        "end": 125.48
+                    },
+                    {
+                        "word": "lost.",
+                        "start": 125.48,
+                        "end": 125.9
+                    },
+                    {
+                        "word": "the",
+                        "start": 126.18,
+                        "end": 126.7
+                    },
+                    {
+                        "word": "connections",
+                        "start": 126.7,
+                        "end": 127.02
+                    }
+                ]
+            },
+            {
+                "start": 127.02,
+                "end": 128.2,
+                "text": "are right, but the physical",
+                "words": [
+                    {
+                        "word": "are",
+                        "start": 127.02,
+                        "end": 127.24
+                    },
+                    {
+                        "word": "right,",
+                        "start": 127.24,
+                        "end": 127.48
+                    },
+                    {
+                        "word": "but",
+                        "start": 127.52,
+                        "end": 127.76
+                    },
+                    {
+                        "word": "the",
+                        "start": 127.76,
+                        "end": 127.92
+                    },
+                    {
+                        "word": "physical",
+                        "start": 127.92,
+                        "end": 128.2
+                    }
+                ]
+            },
+            {
+                "start": 128.2,
+                "end": 130.06,
+                "text": "geometry is a complete illusion.",
+                "words": [
+                    {
+                        "word": "geometry",
+                        "start": 128.2,
+                        "end": 128.66
+                    },
+                    {
+                        "word": "is",
+                        "start": 128.66,
+                        "end": 128.98
+                    },
+                    {
+                        "word": "a",
+                        "start": 128.98,
+                        "end": 129.14
+                    },
+                    {
+                        "word": "complete",
+                        "start": 129.14,
+                        "end": 129.42
+                    },
+                    {
+                        "word": "illusion.",
+                        "start": 129.42,
+                        "end": 129.76
+                    }
+                ]
+            },
+            {
+                "start": 130.06,
+                "end": 131.52,
+                "text": "that is exactly what a quotient",
+                "words": [
+                    {
+                        "word": "that",
+                        "start": 130.06,
+                        "end": 130.44
+                    },
+                    {
+                        "word": "is",
+                        "start": 130.44,
+                        "end": 130.56
+                    },
+                    {
+                        "word": "exactly",
+                        "start": 130.56,
+                        "end": 130.88
+                    },
+                    {
+                        "word": "what",
+                        "start": 130.88,
+                        "end": 131.06
+                    },
+                    {
+                        "word": "a",
+                        "start": 131.06,
+                        "end": 131.16
+                    },
+                    {
+                        "word": "quotient",
+                        "start": 131.16,
+                        "end": 131.52
+                    }
+                ]
+            },
+            {
+                "start": 131.52,
+                "end": 133.06,
+                "text": "map is. it's a map of",
+                "words": [
+                    {
+                        "word": "map",
+                        "start": 131.52,
+                        "end": 131.72
+                    },
+                    {
+                        "word": "is.",
+                        "start": 131.72,
+                        "end": 131.98
+                    },
+                    {
+                        "word": "it's",
+                        "start": 131.98,
+                        "end": 132.68
+                    },
+                    {
+                        "word": "a",
+                        "start": 132.68,
+                        "end": 132.74
+                    },
+                    {
+                        "word": "map",
+                        "start": 132.74,
+                        "end": 132.92
+                    },
+                    {
+                        "word": "of",
+                        "start": 132.92,
+                        "end": 133.06
+                    }
+                ]
+            },
+            {
+                "start": 133.06,
+                "end": 135.52,
+                "text": "sequences, not a map of space.",
+                "words": [
+                    {
+                        "word": "sequences,",
+                        "start": 133.06,
+                        "end": 133.54
+                    },
+                    {
+                        "word": "not",
+                        "start": 134.16,
+                        "end": 134.44
+                    },
+                    {
+                        "word": "a",
+                        "start": 134.44,
+                        "end": 134.56
+                    },
+                    {
+                        "word": "map",
+                        "start": 134.56,
+                        "end": 134.72
+                    },
+                    {
+                        "word": "of",
+                        "start": 134.72,
+                        "end": 134.84
+                    },
+                    {
+                        "word": "space.",
+                        "start": 134.84,
+                        "end": 135.24
+                    }
+                ]
+            },
+            {
+                "start": 135.52,
+                "end": 136.96,
+                "text": "and if we connect this to",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 135.52,
+                        "end": 136.0
+                    },
+                    {
+                        "word": "if",
+                        "start": 136.0,
+                        "end": 136.14
+                    },
+                    {
+                        "word": "we",
+                        "start": 136.14,
+                        "end": 136.24
+                    },
+                    {
+                        "word": "connect",
+                        "start": 136.24,
+                        "end": 136.52
+                    },
+                    {
+                        "word": "this",
+                        "start": 136.52,
+                        "end": 136.74
+                    },
+                    {
+                        "word": "to",
+                        "start": 136.74,
+                        "end": 136.96
+                    }
+                ]
+            },
+            {
+                "start": 136.96,
+                "end": 138.02,
+                "text": "the bigger picture,",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 136.96,
+                        "end": 137.08
+                    },
+                    {
+                        "word": "bigger",
+                        "start": 137.08,
+                        "end": 137.26
+                    },
+                    {
+                        "word": "picture,",
+                        "start": 137.26,
+                        "end": 137.72
+                    }
+                ]
+            },
+            {
+                "start": 138.02,
+                "end": 139.6,
+                "text": "it fundamentally changes how we",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 138.02,
+                        "end": 138.36
+                    },
+                    {
+                        "word": "fundamentally",
+                        "start": 138.36,
+                        "end": 138.8
+                    },
+                    {
+                        "word": "changes",
+                        "start": 138.8,
+                        "end": 139.22
+                    },
+                    {
+                        "word": "how",
+                        "start": 139.22,
+                        "end": 139.46
+                    },
+                    {
+                        "word": "we",
+                        "start": 139.46,
+                        "end": 139.6
+                    }
+                ]
+            },
+            {
+                "start": 139.6,
+                "end": 141.76,
+                "text": "must view the ai's mind.",
+                "words": [
+                    {
+                        "word": "must",
+                        "start": 139.6,
+                        "end": 139.82
+                    },
+                    {
+                        "word": "view",
+                        "start": 139.82,
+                        "end": 140.06
+                    },
+                    {
+                        "word": "the",
+                        "start": 140.06,
+                        "end": 140.22
+                    },
+                    {
+                        "word": "ai's",
+                        "start": 140.22,
+                        "end": 140.78
+                    },
+                    {
+                        "word": "mind.",
+                        "start": 140.78,
+                        "end": 141.56
+                    }
+                ]
+            },
+            {
+                "start": 141.76,
+                "end": 143.78,
+                "text": "how so? because its internal world",
+                "words": [
+                    {
+                        "word": "how",
+                        "start": 141.76,
+                        "end": 141.88
+                    },
+                    {
+                        "word": "so?",
+                        "start": 141.88,
+                        "end": 142.08
+                    },
+                    {
+                        "word": "because",
+                        "start": 142.48,
+                        "end": 142.82
+                    },
+                    {
+                        "word": "its",
+                        "start": 142.82,
+                        "end": 143.06
+                    },
+                    {
+                        "word": "internal",
+                        "start": 143.06,
+                        "end": 143.38
+                    },
+                    {
+                        "word": "world",
+                        "start": 143.38,
+                        "end": 143.78
+                    }
+                ]
+            },
+            {
+                "start": 143.78,
+                "end": 145.18,
+                "text": "is just a course into quotient",
+                "words": [
+                    {
+                        "word": "is",
+                        "start": 143.78,
+                        "end": 143.96
+                    },
+                    {
+                        "word": "just",
+                        "start": 143.96,
+                        "end": 144.1
+                    },
+                    {
+                        "word": "a",
+                        "start": 144.1,
+                        "end": 144.24
+                    },
+                    {
+                        "word": "course",
+                        "start": 144.24,
+                        "end": 144.5
+                    },
+                    {
+                        "word": "into",
+                        "start": 144.5,
+                        "end": 144.68
+                    },
+                    {
+                        "word": "quotient",
+                        "start": 144.68,
+                        "end": 145.18
+                    }
+                ]
+            },
+            {
+                "start": 145.18,
+                "end": 146.82,
+                "text": "map built for text prediction,",
+                "words": [
+                    {
+                        "word": "map",
+                        "start": 145.18,
+                        "end": 145.44
+                    },
+                    {
+                        "word": "built",
+                        "start": 145.44,
+                        "end": 145.72
+                    },
+                    {
+                        "word": "for",
+                        "start": 145.72,
+                        "end": 145.88
+                    },
+                    {
+                        "word": "text",
+                        "start": 145.88,
+                        "end": 146.16
+                    },
+                    {
+                        "word": "prediction,",
+                        "start": 146.16,
+                        "end": 146.56
+                    }
+                ]
+            },
+            {
+                "start": 146.82,
+                "end": 149.26,
+                "text": "there is no unified self or",
+                "words": [
+                    {
+                        "word": "there",
+                        "start": 146.82,
+                        "end": 147.4
+                    },
+                    {
+                        "word": "is",
+                        "start": 147.4,
+                        "end": 147.54
+                    },
+                    {
+                        "word": "no",
+                        "start": 147.54,
+                        "end": 147.7
+                    },
+                    {
+                        "word": "unified",
+                        "start": 147.7,
+                        "end": 148.22
+                    },
+                    {
+                        "word": "self",
+                        "start": 148.22,
+                        "end": 148.88
+                    },
+                    {
+                        "word": "or",
+                        "start": 148.88,
+                        "end": 149.26
+                    }
+                ]
+            },
+            {
+                "start": 149.26,
+                "end": 151.32,
+                "text": "agent hiding in the base weights",
+                "words": [
+                    {
+                        "word": "agent",
+                        "start": 149.26,
+                        "end": 149.82
+                    },
+                    {
+                        "word": "hiding",
+                        "start": 149.82,
+                        "end": 150.5
+                    },
+                    {
+                        "word": "in",
+                        "start": 150.5,
+                        "end": 150.72
+                    },
+                    {
+                        "word": "the",
+                        "start": 150.72,
+                        "end": 150.8
+                    },
+                    {
+                        "word": "base",
+                        "start": 150.8,
+                        "end": 151.04
+                    },
+                    {
+                        "word": "weights",
+                        "start": 151.04,
+                        "end": 151.32
+                    }
+                ]
+            },
+            {
+                "start": 151.32,
+                "end": 152.1,
+                "text": "of the model.",
+                "words": [
+                    {
+                        "word": "of",
+                        "start": 151.32,
+                        "end": 151.5
+                    },
+                    {
+                        "word": "the",
+                        "start": 151.5,
+                        "end": 151.58
+                    },
+                    {
+                        "word": "model.",
+                        "start": 151.58,
+                        "end": 151.84
+                    }
+                ]
+            },
+            {
+                "start": 152.1,
+                "end": 153.8,
+                "text": "there is just a superposition of",
+                "words": [
+                    {
+                        "word": "there",
+                        "start": 152.1,
+                        "end": 152.58
+                    },
+                    {
+                        "word": "is",
+                        "start": 152.58,
+                        "end": 152.7
+                    },
+                    {
+                        "word": "just",
+                        "start": 152.7,
+                        "end": 152.84
+                    },
+                    {
+                        "word": "a",
+                        "start": 152.84,
+                        "end": 152.98
+                    },
+                    {
+                        "word": "superposition",
+                        "start": 152.98,
+                        "end": 153.56
+                    },
+                    {
+                        "word": "of",
+                        "start": 153.56,
+                        "end": 153.8
+                    }
+                ]
+            },
+            {
+                "start": 153.8,
+                "end": 155.92,
+                "text": "transient simulacra. transient",
+                "words": [
+                    {
+                        "word": "transient",
+                        "start": 153.8,
+                        "end": 154.26
+                    },
+                    {
+                        "word": "simulacra.",
+                        "start": 154.26,
+                        "end": 155.04
+                    },
+                    {
+                        "word": "transient",
+                        "start": 155.04,
+                        "end": 155.92
+                    }
+                ]
+            },
+            {
+                "start": 155.92,
+                "end": 157.98,
+                "text": "simulacra, meaning temporary",
+                "words": [
+                    {
+                        "word": "simulacra,",
+                        "start": 155.92,
+                        "end": 156.68
+                    },
+                    {
+                        "word": "meaning",
+                        "start": 156.94,
+                        "end": 157.12
+                    },
+                    {
+                        "word": "temporary",
+                        "start": 157.12,
+                        "end": 157.98
+                    }
+                ]
+            },
+            {
+                "start": 157.98,
+                "end": 159.92,
+                "text": "personas it adopts just to predict",
+                "words": [
+                    {
+                        "word": "personas",
+                        "start": 157.98,
+                        "end": 158.66
+                    },
+                    {
+                        "word": "it",
+                        "start": 158.66,
+                        "end": 158.92
+                    },
+                    {
+                        "word": "adopts",
+                        "start": 158.92,
+                        "end": 159.26
+                    },
+                    {
+                        "word": "just",
+                        "start": 159.26,
+                        "end": 159.54
+                    },
+                    {
+                        "word": "to",
+                        "start": 159.54,
+                        "end": 159.7
+                    },
+                    {
+                        "word": "predict",
+                        "start": 159.7,
+                        "end": 159.92
+                    }
+                ]
+            },
+            {
+                "start": 159.92,
+                "end": 161.62,
+                "text": "the text and then discards when",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 159.92,
+                        "end": 160.08
+                    },
+                    {
+                        "word": "text",
+                        "start": 160.08,
+                        "end": 160.44
+                    },
+                    {
+                        "word": "and",
+                        "start": 160.44,
+                        "end": 160.68
+                    },
+                    {
+                        "word": "then",
+                        "start": 160.68,
+                        "end": 160.84
+                    },
+                    {
+                        "word": "discards",
+                        "start": 160.84,
+                        "end": 161.42
+                    },
+                    {
+                        "word": "when",
+                        "start": 161.42,
+                        "end": 161.62
+                    }
+                ]
+            },
+            {
+                "start": 161.62,
+                "end": 162.8,
+                "text": "the sentence is over.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 161.62,
+                        "end": 161.76
+                    },
+                    {
+                        "word": "sentence",
+                        "start": 161.76,
+                        "end": 162.02
+                    },
+                    {
+                        "word": "is",
+                        "start": 162.02,
+                        "end": 162.2
+                    },
+                    {
+                        "word": "over.",
+                        "start": 162.2,
+                        "end": 162.48
+                    }
+                ]
+            },
+            {
+                "start": 162.8,
+                "end": 164.78,
+                "text": "exactly. it isn't a singular being",
+                "words": [
+                    {
+                        "word": "exactly.",
+                        "start": 162.8,
+                        "end": 163.1
+                    },
+                    {
+                        "word": "it",
+                        "start": 163.34,
+                        "end": 163.64
+                    },
+                    {
+                        "word": "isn't",
+                        "start": 163.64,
+                        "end": 163.88
+                    },
+                    {
+                        "word": "a",
+                        "start": 163.88,
+                        "end": 164.0
+                    },
+                    {
+                        "word": "singular",
+                        "start": 164.0,
+                        "end": 164.38
+                    },
+                    {
+                        "word": "being",
+                        "start": 164.38,
+                        "end": 164.78
+                    }
+                ]
+            },
+            {
+                "start": 164.78,
+                "end": 165.66,
+                "text": "mapping the world.",
+                "words": [
+                    {
+                        "word": "mapping",
+                        "start": 164.78,
+                        "end": 165.16
+                    },
+                    {
+                        "word": "the",
+                        "start": 165.16,
+                        "end": 165.34
+                    },
+                    {
+                        "word": "world.",
+                        "start": 165.34,
+                        "end": 165.64
+                    }
+                ]
+            },
+            {
+                "start": 165.66,
+                "end": 167.58,
+                "text": "it is a fluid reflection of",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 165.66,
+                        "end": 166.26
+                    },
+                    {
+                        "word": "is",
+                        "start": 166.26,
+                        "end": 166.44
+                    },
+                    {
+                        "word": "a",
+                        "start": 166.44,
+                        "end": 166.58
+                    },
+                    {
+                        "word": "fluid",
+                        "start": 166.58,
+                        "end": 166.86
+                    },
+                    {
+                        "word": "reflection",
+                        "start": 166.86,
+                        "end": 167.3
+                    },
+                    {
+                        "word": "of",
+                        "start": 167.3,
+                        "end": 167.58
+                    }
+                ]
+            },
+            {
+                "start": 167.58,
+                "end": 169.24,
+                "text": "whatever persona the math requires",
+                "words": [
+                    {
+                        "word": "whatever",
+                        "start": 167.58,
+                        "end": 167.9
+                    },
+                    {
+                        "word": "persona",
+                        "start": 167.9,
+                        "end": 168.34
+                    },
+                    {
+                        "word": "the",
+                        "start": 168.34,
+                        "end": 168.54
+                    },
+                    {
+                        "word": "math",
+                        "start": 168.54,
+                        "end": 168.8
+                    },
+                    {
+                        "word": "requires",
+                        "start": 168.8,
+                        "end": 169.24
+                    }
+                ]
+            },
+            {
+                "start": 169.24,
+                "end": 170.67,
+                "text": "in that microsecond.",
+                "words": [
+                    {
+                        "word": "in",
+                        "start": 169.24,
+                        "end": 169.58
+                    },
+                    {
+                        "word": "that",
+                        "start": 169.58,
+                        "end": 169.78
+                    },
+                    {
+                        "word": "microsecond.",
+                        "start": 169.78,
+                        "end": 170.52
+                    }
+                ]
+            }
+        ],
+        "_caption_sig": "7dd2024646f07938e9c5a401b99d0f98",
+        "rendered_duration": 180.28,
+        "audio_duration": 174.57,
+        "intro_offset": 1.7,
+        "outro_duration": 5.0,
+        "source_start": 611.29,
+        "source_end": 802.76,
+        "_audio_sig": "b88e7e02a76ebf8bf4aec03389822de1",
+        "_compiled_sig": "d8f3e0b52d0fafccf1d966d4541088ac",
+        "mosaic_run_id": "c4f49476-5031-46cf-9dc2-b866dd6a7133",
+        "published": true,
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/252/clips/252-3.mp4"
     },
     {
         "num": 4,
