@@ -41,6 +41,7 @@ PAIRS = (
         "bisync-filters.txt", "disable-sync.sh", "sync-gdrive.sh", "sync-lease.sh",
     )]
     + [(WORKBENCH / "scripts" / "verify_post_push.py", MDINGEST / "scripts" / "verify_post_push.py")]
+    + [(WORKBENCH / "scripts" / "smoke_regression.py", MDINGEST / "scripts" / "smoke_regression.py")]
     + [(WORKBENCH / "requirements.txt", MDINGEST / "requirements.txt")]
     + [(WORKBENCH / "settings.template.json", MDINGEST / "settings.template.json")]
 )
