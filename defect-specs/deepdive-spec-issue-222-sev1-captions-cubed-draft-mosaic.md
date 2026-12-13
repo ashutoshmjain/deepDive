@@ -43,7 +43,7 @@ Fix must separate Draft mux existence from Mosaic completion; green only valid c
 
 ---
 
-## Diagnosis & Build Summary (2026-12-12, agy WSL)
+## Build Summary
 
 ### 1. Forensic Root Cause (Episode 252, Clip 6 — `"Palisade's Shut Down"`)
 - **Screenshot evidence (reference only)**: `Screenshot 2026-12-12 192346.png` (`2026-12-12 19:23:46 PST`) shows a `0:02/2:48` `1080x1920` packaged video with outer host strip (`SATOSHA | mic | SATOSHI`), outer caption `"clip six. the palisades shut down"`, outer footer `Mosaic | deepDive podcast`, and a tiny nested packaged video (`"Palisade's Shut Down"`) inside the center 740×740 box.
