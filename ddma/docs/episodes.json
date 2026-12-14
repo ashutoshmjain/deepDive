@@ -223,7 +223,8 @@
       3,
       4,
       5,
-      6
+      6,
+      7
     ]
   },
   {
@@ -234,10 +235,21 @@
     "planPath": "episodes/253/plan.json",
     "clipsDir": "episodes/253/clips",
     "links": {},
-    "isDefault": true,
+    "isDefault": false,
     "availableClips": [
       2,
-      3
+      3,
+      4
     ]
+  },
+  {
+    "id": "254",
+    "number": 254,
+    "title": "Bitcoin, Nostr, and TPM Security",
+    "fullTitle": "Episode 254: Bitcoin, Nostr, and TPM Security",
+    "planPath": "episodes/254/plan.json",
+    "clipsDir": "episodes/254/clips",
+    "links": {},
+    "isDefault": true
   }
 ]
