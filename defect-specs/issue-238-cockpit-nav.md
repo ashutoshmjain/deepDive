@@ -5,7 +5,7 @@ Fix Cockpit top-right all four links: Workspace, Cutroom, Beats Studio, Docs. Pr
 Accept: navigate each, return Cockpit, no layout break.
 
 
-## Build Resolution (2026-12-15)
+## Build Summary
 - Added unified top-right 5-app navigation pill bar (`.cockpit-app-nav`, `#cockpit-app-nav`) to `ingest/cockpit.html` matching `defect-specs/mocks/issue-238-cockpit-nav.html` and Cutroom's order:
   - **Workspace** (`#btn-workspace`, `data-workspace-home`) → `http://<host>:8088/`
   - **Cockpit** (`#btn-nav-cockpit`, active pill with `aria-current="page"`) → `http://<host>:8088/cockpit.html#<ep>`
