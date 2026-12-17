@@ -23,8 +23,35 @@ SKIP_FILES = {"settings.json", "generated_archetypes.json"}
 
 
 def mirror_tree_files(sub):
-    files = []
     base = MDINGEST / sub
+    # Issue 253: prefer git-tracked files in mdIngest so gitignored runtime caches
+    # (e.g. ddma/clips/*.mp3, ddma/previews/*.mp3, ddma/scratch/ep*_equations*.json)
+    # never trigger false-positive fan-out drift on Windows or WSL.
+    try:
+        res = subprocess.run(
+            ["git", "-C", str(MDINGEST), "ls-files", "-z", "--", sub],
+            capture_output=True, check=True,
+        )
+        raw = [p for p in res.stdout.decode("utf-8", errors="replace").split("\0") if p]
+        files = []
+        prefix = sub.rstrip("/") + "/"
+        for rel in sorted(raw):
+            if not rel.startswith(prefix):
+                continue
+            inner = rel[len(prefix):]
+            parts = inner.split("/")
+            if any(part in SKIP_DIRS for part in parts[:-1]):
+                continue
+            fn = parts[-1]
+            if fn in SKIP_FILES or fn.endswith(".pyc"):
+                continue
+            if (MDINGEST / rel).is_file():
+                files.append(inner)
+        if files:
+            return files
+    except Exception:
+        pass
+    files = []
     for dirpath, dirnames, filenames in os.walk(base):
         dirnames[:] = sorted(d for d in dirnames if d not in SKIP_DIRS)
         for fn in sorted(filenames):
