@@ -1,0 +1,5 @@
+# Issue 249 Drive sync conflict ..path1/..path2 + probe timeout
+2026-12-16 18:37 PST manual: Drive probe rclone lsl timed out 20s. Drive API: no canonical podcast_254.mp3; podcast_254.mp3..path1 and ..path2 both 67,078,355 bytes modified 18:14:19; meta canonical plus ..path1/..path2. Direct rclone copyto raced bisync cron, conflict renaming removed canonical name. False drive_synced verification.
+Fix single-writer sync: coordinate lock with bisync or stage hub only and trigger/wait bisync, never direct copyto racing cron. Probe exact file, adequate timeout/async status, detect conflict suffixes and report not synced. Recover canonical mp3/meta safely, cleanup conflicts only after size/hash verify.
+Accept canonical podcast_254.mp3 + meta on Drive, no new conflict suffixes, probe reliable, smoke pass.
+Cleanup decision 2026-12-16: after canonical MP3/meta restored and verified, archive/remove old/conflict copies and corresponding metadata so distribution agent sees exactly one canonical pair.
