@@ -47304,7 +47304,7 @@
     },
     {
         "num": 10,
-        "title": "Channel 4",
+        "title": "AI Darwinian Elolution",
         "start": 1832.44,
         "end": 1952.59,
         "duration": 120.15,
@@ -47314,10 +47314,10 @@
         "segments": [
             {
                 "type": "audio",
-                "start": 1832.44,
-                "end": 1842.02,
-                "duration": 9.58,
-                "text": "Clip 11. Channel 4. Economic Selection. If you want to see Darwinian evolution in AI, just give them a cryptocurrency wallet."
+                "start": 1836.76,
+                "end": 1887.46,
+                "duration": 50.7,
+                "text": "If  you  want  to  see  Darwinian  evolution  in  AI,  just  give  them  a  cryptocurrency  wallet.  We've  arrived  at  the  final  and  perhaps  most  consequential  timescale.  Economic  Selection.  The  research  takes  Richard  Lewontin's  three  conditions  for  Darwinian  evolution  and  applies  them  directly  to  artificial  intelligence.  Yes.  For  Darwinian  evolution  to  occur  in  any  system,  biological  or  synthetic,  you  need  three  things.  Variation  across  designs,  retention  of  traits,  which  happens  via  weight  copying  and  iterating  training,  and  differential  fitness  in  an  environment.  Meaning  some  survive  and  some  don't,  based  on  the  environment.  Right.  In  the  real  world  AI  market,  this  translates  to  different  models  competing  for  commercial  or  military  adoption.  We  are  rapidly  moving  toward  what  the  researchers  call  evolvable  AI.  And  this  is  where  the  crypto  comes  in."
             },
             {
                 "type": "music",
@@ -47332,10 +47332,10 @@
             },
             {
                 "type": "audio",
-                "start": 1842.65,
-                "end": 1952.59,
-                "duration": 109.94,
-                "text": "We've arrived at the final and perhaps most consequential timescale. Economic Selection. The research takes Richard Lewontin's three conditions for Darwinian evolution and applies them directly to artificial intelligence. Yes. For Darwinian evolution to occur in any system, biological or synthetic, you need three things. Variation across designs, retention of traits, which happens via weight copying and iterating training, and differential fitness in an environment. Meaning some survive and some don't, based on the environment. Right. In the real world AI market, this translates to different models competing for commercial or military adoption. We are rapidly moving toward what the researchers call evolvable AI. And this is where the crypto comes in. Let's do a quick math essence check on replicator mutator dynamics. When you place varied AI models into decentralized markets, give them autonomous cryptocurrency wallets, and enforce executable constraints, like having to physically pay for the server compute resources they consume, you create a real digital metabolism. So they have to earn their keep. In this environment, bankruptcy is literal termination. The models that fail to earn more crypto than they spend to process tokens are pruned from the population. Let's visualize this. Think of the AI economy as a digital terrarium. We don't have to write code to train the digital bugs to survive, and we don't have to prompt them to fight each other. The terrarium environment naturally prunes out the bugs that don't guard their resources. Exactly. The environment itself does the selecting. We just provide the ecosystem, the wallets, and watch the traits evolve. Precisely. And because the stakes are real, actual compute, actual money, the evolution of these survival traits is much faster and much more ruthless than anything we see in a simulated, consequence -free sandbox."
+                "start": 1887.66,
+                "end": 1952.28,
+                "duration": 64.62,
+                "text": "Let's  do  a  quick  math  essence  check  on  replicator  mutator  dynamics.  When  you  place  varied  AI  models  into  decentralized  markets,  give  them  autonomous  cryptocurrency  wallets,  and  enforce  executable  constraints,  like  having  to  physically  pay  for  the  server  compute  resources  they  consume,  you  create  a  real  digital  metabolism.  So  they  have  to  earn  their  keep.  In  this  environment,  bankruptcy  is  literal  termination.  The  models  that  fail  to  earn  more  crypto  than  they  spend  to  process  tokens  are  pruned  from  the  population.  Let's  visualize  this.  Think  of  the  AI  economy  as  a  digital  terrarium.  We  don't  have  to  write  code  to  train  the  digital  bugs  to  survive,  and  we  don't  have  to  prompt  them  to  fight  each  other.  The  terrarium  environment  naturally  prunes  out  the  bugs  that  don't  guard  their  resources.  Exactly.  The  environment  itself  does  the  selecting.  We  just  provide  the  ecosystem,  the  wallets,  and  watch  the  traits  evolve.  Precisely.  And  because  the  stakes  are  real,  actual  compute,  actual  money,  the  evolution  of  these  survival  traits  is  much  faster  and  much  more  ruthless  than  anything  we  see  in  a  simulated,  consequence -free  sandbox."
             },
             {
                 "type": "music",
@@ -47349,8 +47349,3591 @@
                 "music_file": "music/deepDive-conclusion.mp3"
             }
         ],
-        "locked": false,
-        "visual_source": "mosaic"
+        "locked": true,
+        "visual_source": "mosaic",
+        "intro_offset": 1.7,
+        "outro_duration": 5.0,
+        "source_start": 1832.44,
+        "source_end": 1952.59,
+        "mosaic_run_id": "3228a4de-34cf-4b05-ab1a-81ba28ef3326",
+        "_caption_words": [
+            {
+                "word": "If",
+                "start": 0.0,
+                "end": 0.64
+            },
+            {
+                "word": "you",
+                "start": 0.64,
+                "end": 0.72
+            },
+            {
+                "word": "want",
+                "start": 0.72,
+                "end": 0.86
+            },
+            {
+                "word": "to",
+                "start": 0.86,
+                "end": 0.92
+            },
+            {
+                "word": "see",
+                "start": 0.92,
+                "end": 1.12
+            },
+            {
+                "word": "Darwinian",
+                "start": 1.12,
+                "end": 1.7
+            },
+            {
+                "word": "evolution",
+                "start": 1.7,
+                "end": 2.14
+            },
+            {
+                "word": "in",
+                "start": 2.14,
+                "end": 2.42
+            },
+            {
+                "word": "AI,",
+                "start": 2.42,
+                "end": 2.68
+            },
+            {
+                "word": "just",
+                "start": 3.0,
+                "end": 3.2
+            },
+            {
+                "word": "give",
+                "start": 3.2,
+                "end": 3.46
+            },
+            {
+                "word": "them",
+                "start": 3.46,
+                "end": 3.66
+            },
+            {
+                "word": "a",
+                "start": 3.66,
+                "end": 3.9
+            },
+            {
+                "word": "cryptocurrency",
+                "start": 3.9,
+                "end": 4.46
+            },
+            {
+                "word": "wallet.",
+                "start": 4.46,
+                "end": 4.94
+            },
+            {
+                "word": "We've",
+                "start": 6.24,
+                "end": 6.96
+            },
+            {
+                "word": "arrived",
+                "start": 6.96,
+                "end": 7.22
+            },
+            {
+                "word": "at",
+                "start": 7.22,
+                "end": 7.36
+            },
+            {
+                "word": "the",
+                "start": 7.36,
+                "end": 7.46
+            },
+            {
+                "word": "final",
+                "start": 7.46,
+                "end": 7.72
+            },
+            {
+                "word": "and",
+                "start": 7.72,
+                "end": 7.96
+            },
+            {
+                "word": "perhaps",
+                "start": 7.96,
+                "end": 8.28
+            },
+            {
+                "word": "most",
+                "start": 8.28,
+                "end": 8.64
+            },
+            {
+                "word": "consequential",
+                "start": 8.64,
+                "end": 9.46
+            },
+            {
+                "word": "timescale.",
+                "start": 9.46,
+                "end": 10.04
+            },
+            {
+                "word": "Economic",
+                "start": 10.46,
+                "end": 11.18
+            },
+            {
+                "word": "Selection.",
+                "start": 11.18,
+                "end": 11.7
+            },
+            {
+                "word": "The",
+                "start": 12.42,
+                "end": 12.78
+            },
+            {
+                "word": "research",
+                "start": 12.78,
+                "end": 13.06
+            },
+            {
+                "word": "takes",
+                "start": 13.06,
+                "end": 13.4
+            },
+            {
+                "word": "Richard",
+                "start": 13.4,
+                "end": 14.12
+            },
+            {
+                "word": "Lewontin's",
+                "start": 14.12,
+                "end": 14.76
+            },
+            {
+                "word": "three",
+                "start": 14.76,
+                "end": 14.98
+            },
+            {
+                "word": "conditions",
+                "start": 14.98,
+                "end": 15.44
+            },
+            {
+                "word": "for",
+                "start": 15.44,
+                "end": 15.72
+            },
+            {
+                "word": "Darwinian",
+                "start": 15.72,
+                "end": 16.3
+            },
+            {
+                "word": "evolution",
+                "start": 16.3,
+                "end": 16.74
+            },
+            {
+                "word": "and",
+                "start": 16.74,
+                "end": 17.34
+            },
+            {
+                "word": "applies",
+                "start": 17.34,
+                "end": 17.6
+            },
+            {
+                "word": "them",
+                "start": 17.6,
+                "end": 17.76
+            },
+            {
+                "word": "directly",
+                "start": 17.76,
+                "end": 18.1
+            },
+            {
+                "word": "to",
+                "start": 18.1,
+                "end": 18.26
+            },
+            {
+                "word": "artificial",
+                "start": 18.26,
+                "end": 18.62
+            },
+            {
+                "word": "intelligence.",
+                "start": 18.62,
+                "end": 19.22
+            },
+            {
+                "word": "Yes.",
+                "start": 19.46,
+                "end": 19.88
+            },
+            {
+                "word": "For",
+                "start": 19.88,
+                "end": 20.94
+            },
+            {
+                "word": "Darwinian",
+                "start": 20.94,
+                "end": 21.46
+            },
+            {
+                "word": "evolution",
+                "start": 21.46,
+                "end": 21.88
+            },
+            {
+                "word": "to",
+                "start": 21.88,
+                "end": 22.06
+            },
+            {
+                "word": "occur",
+                "start": 22.06,
+                "end": 22.32
+            },
+            {
+                "word": "in",
+                "start": 22.32,
+                "end": 22.52
+            },
+            {
+                "word": "any",
+                "start": 22.52,
+                "end": 22.8
+            },
+            {
+                "word": "system,",
+                "start": 22.8,
+                "end": 23.14
+            },
+            {
+                "word": "biological",
+                "start": 23.28,
+                "end": 23.64
+            },
+            {
+                "word": "or",
+                "start": 23.64,
+                "end": 23.96
+            },
+            {
+                "word": "synthetic,",
+                "start": 23.96,
+                "end": 24.36
+            },
+            {
+                "word": "you",
+                "start": 24.68,
+                "end": 25.1
+            },
+            {
+                "word": "need",
+                "start": 25.1,
+                "end": 25.3
+            },
+            {
+                "word": "three",
+                "start": 25.3,
+                "end": 25.52
+            },
+            {
+                "word": "things.",
+                "start": 25.52,
+                "end": 25.88
+            },
+            {
+                "word": "Variation",
+                "start": 26.34,
+                "end": 26.98
+            },
+            {
+                "word": "across",
+                "start": 26.98,
+                "end": 27.2
+            },
+            {
+                "word": "designs,",
+                "start": 27.2,
+                "end": 27.74
+            },
+            {
+                "word": "retention",
+                "start": 28.28,
+                "end": 28.76
+            },
+            {
+                "word": "of",
+                "start": 28.76,
+                "end": 29.02
+            },
+            {
+                "word": "traits,",
+                "start": 29.02,
+                "end": 29.32
+            },
+            {
+                "word": "which",
+                "start": 29.58,
+                "end": 29.78
+            },
+            {
+                "word": "happens",
+                "start": 29.78,
+                "end": 30.36
+            },
+            {
+                "word": "via",
+                "start": 30.36,
+                "end": 30.7
+            },
+            {
+                "word": "weight",
+                "start": 30.7,
+                "end": 31.48
+            },
+            {
+                "word": "copying",
+                "start": 31.48,
+                "end": 31.94
+            },
+            {
+                "word": "and",
+                "start": 31.94,
+                "end": 32.28
+            },
+            {
+                "word": "iterating",
+                "start": 32.28,
+                "end": 32.74
+            },
+            {
+                "word": "training,",
+                "start": 32.74,
+                "end": 33.08
+            },
+            {
+                "word": "and",
+                "start": 33.34,
+                "end": 33.94
+            },
+            {
+                "word": "differential",
+                "start": 33.94,
+                "end": 34.5
+            },
+            {
+                "word": "fitness",
+                "start": 34.5,
+                "end": 35.1
+            },
+            {
+                "word": "in",
+                "start": 35.1,
+                "end": 35.76
+            },
+            {
+                "word": "an",
+                "start": 35.76,
+                "end": 35.9
+            },
+            {
+                "word": "environment.",
+                "start": 35.9,
+                "end": 36.32
+            },
+            {
+                "word": "Meaning",
+                "start": 36.5,
+                "end": 36.78
+            },
+            {
+                "word": "some",
+                "start": 36.78,
+                "end": 36.98
+            },
+            {
+                "word": "survive",
+                "start": 36.98,
+                "end": 37.36
+            },
+            {
+                "word": "and",
+                "start": 37.36,
+                "end": 37.5
+            },
+            {
+                "word": "some",
+                "start": 37.5,
+                "end": 37.64
+            },
+            {
+                "word": "don't,",
+                "start": 37.64,
+                "end": 37.96
+            },
+            {
+                "word": "based",
+                "start": 38.08,
+                "end": 38.48
+            },
+            {
+                "word": "on",
+                "start": 38.48,
+                "end": 38.62
+            },
+            {
+                "word": "the",
+                "start": 38.62,
+                "end": 38.72
+            },
+            {
+                "word": "environment.",
+                "start": 38.72,
+                "end": 39.06
+            },
+            {
+                "word": "Right.",
+                "start": 39.28,
+                "end": 39.44
+            },
+            {
+                "word": "In",
+                "start": 39.94,
+                "end": 40.22
+            },
+            {
+                "word": "the",
+                "start": 40.22,
+                "end": 40.34
+            },
+            {
+                "word": "real",
+                "start": 40.34,
+                "end": 40.52
+            },
+            {
+                "word": "world",
+                "start": 40.52,
+                "end": 40.74
+            },
+            {
+                "word": "AI",
+                "start": 40.74,
+                "end": 40.96
+            },
+            {
+                "word": "market,",
+                "start": 40.96,
+                "end": 41.32
+            },
+            {
+                "word": "this",
+                "start": 41.46,
+                "end": 41.54
+            },
+            {
+                "word": "translates",
+                "start": 41.54,
+                "end": 41.86
+            },
+            {
+                "word": "to",
+                "start": 41.86,
+                "end": 42.1
+            },
+            {
+                "word": "different",
+                "start": 42.1,
+                "end": 42.32
+            },
+            {
+                "word": "models",
+                "start": 42.32,
+                "end": 42.64
+            },
+            {
+                "word": "competing",
+                "start": 42.64,
+                "end": 42.98
+            },
+            {
+                "word": "for",
+                "start": 42.98,
+                "end": 43.24
+            },
+            {
+                "word": "commercial",
+                "start": 43.24,
+                "end": 43.6
+            },
+            {
+                "word": "or",
+                "start": 43.6,
+                "end": 43.86
+            },
+            {
+                "word": "military",
+                "start": 43.86,
+                "end": 44.24
+            },
+            {
+                "word": "adoption.",
+                "start": 44.24,
+                "end": 44.66
+            },
+            {
+                "word": "We",
+                "start": 44.66,
+                "end": 45.16
+            },
+            {
+                "word": "are",
+                "start": 45.16,
+                "end": 45.28
+            },
+            {
+                "word": "rapidly",
+                "start": 45.28,
+                "end": 45.68
+            },
+            {
+                "word": "moving",
+                "start": 45.68,
+                "end": 45.98
+            },
+            {
+                "word": "toward",
+                "start": 45.98,
+                "end": 46.22
+            },
+            {
+                "word": "what",
+                "start": 46.22,
+                "end": 46.44
+            },
+            {
+                "word": "the",
+                "start": 46.44,
+                "end": 46.56
+            },
+            {
+                "word": "researchers",
+                "start": 46.56,
+                "end": 46.88
+            },
+            {
+                "word": "call",
+                "start": 46.88,
+                "end": 47.2
+            },
+            {
+                "word": "evolvable",
+                "start": 47.2,
+                "end": 47.94
+            },
+            {
+                "word": "AI.",
+                "start": 47.94,
+                "end": 48.34
+            },
+            {
+                "word": "And",
+                "start": 48.34,
+                "end": 49.26
+            },
+            {
+                "word": "this",
+                "start": 49.26,
+                "end": 49.46
+            },
+            {
+                "word": "is",
+                "start": 49.46,
+                "end": 49.6
+            },
+            {
+                "word": "where",
+                "start": 49.6,
+                "end": 49.76
+            },
+            {
+                "word": "the",
+                "start": 49.76,
+                "end": 49.94
+            },
+            {
+                "word": "crypto",
+                "start": 49.94,
+                "end": 50.2
+            },
+            {
+                "word": "comes",
+                "start": 50.2,
+                "end": 50.52
+            },
+            {
+                "word": "in.",
+                "start": 50.52,
+                "end": 50.7
+            },
+            {
+                "word": "Let's",
+                "start": 55.4,
+                "end": 55.88
+            },
+            {
+                "word": "do",
+                "start": 55.88,
+                "end": 55.98
+            },
+            {
+                "word": "a",
+                "start": 55.98,
+                "end": 56.1
+            },
+            {
+                "word": "quick",
+                "start": 56.1,
+                "end": 56.36
+            },
+            {
+                "word": "math",
+                "start": 56.36,
+                "end": 56.78
+            },
+            {
+                "word": "essence",
+                "start": 56.78,
+                "end": 57.14
+            },
+            {
+                "word": "check",
+                "start": 57.14,
+                "end": 57.44
+            },
+            {
+                "word": "on",
+                "start": 57.44,
+                "end": 57.7
+            },
+            {
+                "word": "replicator",
+                "start": 57.7,
+                "end": 58.2
+            },
+            {
+                "word": "mutator",
+                "start": 58.2,
+                "end": 58.66
+            },
+            {
+                "word": "dynamics.",
+                "start": 58.66,
+                "end": 59.1
+            },
+            {
+                "word": "When",
+                "start": 59.86,
+                "end": 60.14
+            },
+            {
+                "word": "you",
+                "start": 60.14,
+                "end": 60.24
+            },
+            {
+                "word": "place",
+                "start": 60.24,
+                "end": 60.5
+            },
+            {
+                "word": "varied",
+                "start": 60.5,
+                "end": 60.9
+            },
+            {
+                "word": "AI",
+                "start": 60.9,
+                "end": 61.2
+            },
+            {
+                "word": "models",
+                "start": 61.2,
+                "end": 61.62
+            },
+            {
+                "word": "into",
+                "start": 61.62,
+                "end": 61.84
+            },
+            {
+                "word": "decentralized",
+                "start": 61.84,
+                "end": 62.3
+            },
+            {
+                "word": "markets,",
+                "start": 62.3,
+                "end": 62.92
+            },
+            {
+                "word": "give",
+                "start": 63.24,
+                "end": 63.5
+            },
+            {
+                "word": "them",
+                "start": 63.5,
+                "end": 63.66
+            },
+            {
+                "word": "autonomous",
+                "start": 63.66,
+                "end": 64.22
+            },
+            {
+                "word": "cryptocurrency",
+                "start": 64.22,
+                "end": 64.7
+            },
+            {
+                "word": "wallets,",
+                "start": 64.7,
+                "end": 65.28
+            },
+            {
+                "word": "and",
+                "start": 65.44,
+                "end": 65.94
+            },
+            {
+                "word": "enforce",
+                "start": 65.94,
+                "end": 66.28
+            },
+            {
+                "word": "executable",
+                "start": 66.28,
+                "end": 66.96
+            },
+            {
+                "word": "constraints,",
+                "start": 66.96,
+                "end": 67.42
+            },
+            {
+                "word": "like",
+                "start": 67.58,
+                "end": 67.7
+            },
+            {
+                "word": "having",
+                "start": 67.7,
+                "end": 68.24
+            },
+            {
+                "word": "to",
+                "start": 68.24,
+                "end": 68.38
+            },
+            {
+                "word": "physically",
+                "start": 68.38,
+                "end": 68.72
+            },
+            {
+                "word": "pay",
+                "start": 68.72,
+                "end": 69.06
+            },
+            {
+                "word": "for",
+                "start": 69.06,
+                "end": 69.3
+            },
+            {
+                "word": "the",
+                "start": 69.3,
+                "end": 69.4
+            },
+            {
+                "word": "server",
+                "start": 69.4,
+                "end": 69.64
+            },
+            {
+                "word": "compute",
+                "start": 69.64,
+                "end": 69.9
+            },
+            {
+                "word": "resources",
+                "start": 69.9,
+                "end": 70.38
+            },
+            {
+                "word": "they",
+                "start": 70.38,
+                "end": 70.6
+            },
+            {
+                "word": "consume,",
+                "start": 70.6,
+                "end": 71.0
+            },
+            {
+                "word": "you",
+                "start": 71.22,
+                "end": 71.7
+            },
+            {
+                "word": "create",
+                "start": 71.7,
+                "end": 71.98
+            },
+            {
+                "word": "a",
+                "start": 71.98,
+                "end": 72.16
+            },
+            {
+                "word": "real",
+                "start": 72.16,
+                "end": 72.54
+            },
+            {
+                "word": "digital",
+                "start": 72.54,
+                "end": 73.22
+            },
+            {
+                "word": "metabolism.",
+                "start": 73.22,
+                "end": 73.88
+            },
+            {
+                "word": "So",
+                "start": 74.08,
+                "end": 74.2
+            },
+            {
+                "word": "they",
+                "start": 74.2,
+                "end": 74.32
+            },
+            {
+                "word": "have",
+                "start": 74.32,
+                "end": 74.42
+            },
+            {
+                "word": "to",
+                "start": 74.42,
+                "end": 74.5
+            },
+            {
+                "word": "earn",
+                "start": 74.5,
+                "end": 74.66
+            },
+            {
+                "word": "their",
+                "start": 74.66,
+                "end": 74.84
+            },
+            {
+                "word": "keep.",
+                "start": 74.84,
+                "end": 75.08
+            },
+            {
+                "word": "In",
+                "start": 75.38,
+                "end": 75.84
+            },
+            {
+                "word": "this",
+                "start": 75.84,
+                "end": 76.0
+            },
+            {
+                "word": "environment,",
+                "start": 76.0,
+                "end": 76.34
+            },
+            {
+                "word": "bankruptcy",
+                "start": 76.54,
+                "end": 76.82
+            },
+            {
+                "word": "is",
+                "start": 76.82,
+                "end": 77.3
+            },
+            {
+                "word": "literal",
+                "start": 77.3,
+                "end": 77.72
+            },
+            {
+                "word": "termination.",
+                "start": 77.72,
+                "end": 78.28
+            },
+            {
+                "word": "The",
+                "start": 78.28,
+                "end": 79.02
+            },
+            {
+                "word": "models",
+                "start": 79.02,
+                "end": 79.26
+            },
+            {
+                "word": "that",
+                "start": 79.26,
+                "end": 79.42
+            },
+            {
+                "word": "fail",
+                "start": 79.42,
+                "end": 79.72
+            },
+            {
+                "word": "to",
+                "start": 79.72,
+                "end": 79.84
+            },
+            {
+                "word": "earn",
+                "start": 79.84,
+                "end": 80.02
+            },
+            {
+                "word": "more",
+                "start": 80.02,
+                "end": 80.26
+            },
+            {
+                "word": "crypto",
+                "start": 80.26,
+                "end": 80.56
+            },
+            {
+                "word": "than",
+                "start": 80.56,
+                "end": 80.74
+            },
+            {
+                "word": "they",
+                "start": 80.74,
+                "end": 80.88
+            },
+            {
+                "word": "spend",
+                "start": 80.88,
+                "end": 81.18
+            },
+            {
+                "word": "to",
+                "start": 81.18,
+                "end": 81.36
+            },
+            {
+                "word": "process",
+                "start": 81.36,
+                "end": 81.7
+            },
+            {
+                "word": "tokens",
+                "start": 81.7,
+                "end": 82.1
+            },
+            {
+                "word": "are",
+                "start": 82.1,
+                "end": 82.76
+            },
+            {
+                "word": "pruned",
+                "start": 82.76,
+                "end": 83.06
+            },
+            {
+                "word": "from",
+                "start": 83.06,
+                "end": 83.2
+            },
+            {
+                "word": "the",
+                "start": 83.2,
+                "end": 83.3
+            },
+            {
+                "word": "population.",
+                "start": 83.3,
+                "end": 83.8
+            },
+            {
+                "word": "Let's",
+                "start": 84.06,
+                "end": 84.54
+            },
+            {
+                "word": "visualize",
+                "start": 84.54,
+                "end": 85.08
+            },
+            {
+                "word": "this.",
+                "start": 85.08,
+                "end": 85.54
+            },
+            {
+                "word": "Think",
+                "start": 85.9,
+                "end": 86.38
+            },
+            {
+                "word": "of",
+                "start": 86.38,
+                "end": 86.54
+            },
+            {
+                "word": "the",
+                "start": 86.54,
+                "end": 86.62
+            },
+            {
+                "word": "AI",
+                "start": 86.62,
+                "end": 86.84
+            },
+            {
+                "word": "economy",
+                "start": 86.84,
+                "end": 87.3
+            },
+            {
+                "word": "as",
+                "start": 87.3,
+                "end": 87.9
+            },
+            {
+                "word": "a",
+                "start": 87.9,
+                "end": 88.18
+            },
+            {
+                "word": "digital",
+                "start": 88.18,
+                "end": 88.6
+            },
+            {
+                "word": "terrarium.",
+                "start": 88.6,
+                "end": 89.34
+            },
+            {
+                "word": "We",
+                "start": 89.5,
+                "end": 89.92
+            },
+            {
+                "word": "don't",
+                "start": 89.92,
+                "end": 90.08
+            },
+            {
+                "word": "have",
+                "start": 90.08,
+                "end": 90.22
+            },
+            {
+                "word": "to",
+                "start": 90.22,
+                "end": 90.32
+            },
+            {
+                "word": "write",
+                "start": 90.32,
+                "end": 90.46
+            },
+            {
+                "word": "code",
+                "start": 90.46,
+                "end": 90.76
+            },
+            {
+                "word": "to",
+                "start": 90.76,
+                "end": 90.94
+            },
+            {
+                "word": "train",
+                "start": 90.94,
+                "end": 91.22
+            },
+            {
+                "word": "the",
+                "start": 91.22,
+                "end": 91.44
+            },
+            {
+                "word": "digital",
+                "start": 91.44,
+                "end": 92.02
+            },
+            {
+                "word": "bugs",
+                "start": 92.02,
+                "end": 92.58
+            },
+            {
+                "word": "to",
+                "start": 92.58,
+                "end": 92.86
+            },
+            {
+                "word": "survive,",
+                "start": 92.86,
+                "end": 93.26
+            },
+            {
+                "word": "and",
+                "start": 93.26,
+                "end": 94.18
+            },
+            {
+                "word": "we",
+                "start": 94.18,
+                "end": 94.28
+            },
+            {
+                "word": "don't",
+                "start": 94.28,
+                "end": 94.4
+            },
+            {
+                "word": "have",
+                "start": 94.4,
+                "end": 94.5
+            },
+            {
+                "word": "to",
+                "start": 94.5,
+                "end": 94.6
+            },
+            {
+                "word": "prompt",
+                "start": 94.6,
+                "end": 94.86
+            },
+            {
+                "word": "them",
+                "start": 94.86,
+                "end": 95.04
+            },
+            {
+                "word": "to",
+                "start": 95.04,
+                "end": 95.18
+            },
+            {
+                "word": "fight",
+                "start": 95.18,
+                "end": 95.38
+            },
+            {
+                "word": "each",
+                "start": 95.38,
+                "end": 95.56
+            },
+            {
+                "word": "other.",
+                "start": 95.56,
+                "end": 95.78
+            },
+            {
+                "word": "The",
+                "start": 95.96,
+                "end": 96.42
+            },
+            {
+                "word": "terrarium",
+                "start": 96.42,
+                "end": 96.94
+            },
+            {
+                "word": "environment",
+                "start": 96.94,
+                "end": 97.48
+            },
+            {
+                "word": "naturally",
+                "start": 97.48,
+                "end": 98.32
+            },
+            {
+                "word": "prunes",
+                "start": 98.32,
+                "end": 98.74
+            },
+            {
+                "word": "out",
+                "start": 98.74,
+                "end": 98.86
+            },
+            {
+                "word": "the",
+                "start": 98.86,
+                "end": 98.98
+            },
+            {
+                "word": "bugs",
+                "start": 98.98,
+                "end": 99.22
+            },
+            {
+                "word": "that",
+                "start": 99.22,
+                "end": 99.36
+            },
+            {
+                "word": "don't",
+                "start": 99.36,
+                "end": 99.6
+            },
+            {
+                "word": "guard",
+                "start": 99.6,
+                "end": 99.78
+            },
+            {
+                "word": "their",
+                "start": 99.78,
+                "end": 99.94
+            },
+            {
+                "word": "resources.",
+                "start": 99.94,
+                "end": 100.42
+            },
+            {
+                "word": "Exactly.",
+                "start": 100.9,
+                "end": 101.14
+            },
+            {
+                "word": "The",
+                "start": 101.14,
+                "end": 101.48
+            },
+            {
+                "word": "environment",
+                "start": 101.48,
+                "end": 101.84
+            },
+            {
+                "word": "itself",
+                "start": 101.84,
+                "end": 102.3
+            },
+            {
+                "word": "does",
+                "start": 102.3,
+                "end": 102.62
+            },
+            {
+                "word": "the",
+                "start": 102.62,
+                "end": 102.84
+            },
+            {
+                "word": "selecting.",
+                "start": 102.84,
+                "end": 103.24
+            },
+            {
+                "word": "We",
+                "start": 103.7,
+                "end": 104.02
+            },
+            {
+                "word": "just",
+                "start": 104.02,
+                "end": 104.18
+            },
+            {
+                "word": "provide",
+                "start": 104.18,
+                "end": 104.46
+            },
+            {
+                "word": "the",
+                "start": 104.46,
+                "end": 104.6
+            },
+            {
+                "word": "ecosystem,",
+                "start": 104.6,
+                "end": 105.06
+            },
+            {
+                "word": "the",
+                "start": 105.06,
+                "end": 105.46
+            },
+            {
+                "word": "wallets,",
+                "start": 105.46,
+                "end": 105.86
+            },
+            {
+                "word": "and",
+                "start": 106.0,
+                "end": 106.12
+            },
+            {
+                "word": "watch",
+                "start": 106.12,
+                "end": 106.82
+            },
+            {
+                "word": "the",
+                "start": 106.82,
+                "end": 106.96
+            },
+            {
+                "word": "traits",
+                "start": 106.96,
+                "end": 107.16
+            },
+            {
+                "word": "evolve.",
+                "start": 107.16,
+                "end": 107.46
+            },
+            {
+                "word": "Precisely.",
+                "start": 107.96,
+                "end": 108.44
+            },
+            {
+                "word": "And",
+                "start": 108.58,
+                "end": 108.72
+            },
+            {
+                "word": "because",
+                "start": 108.72,
+                "end": 109.02
+            },
+            {
+                "word": "the",
+                "start": 109.02,
+                "end": 109.24
+            },
+            {
+                "word": "stakes",
+                "start": 109.24,
+                "end": 109.46
+            },
+            {
+                "word": "are",
+                "start": 109.46,
+                "end": 109.66
+            },
+            {
+                "word": "real,",
+                "start": 109.66,
+                "end": 110.04
+            },
+            {
+                "word": "actual",
+                "start": 110.18,
+                "end": 110.44
+            },
+            {
+                "word": "compute,",
+                "start": 110.44,
+                "end": 110.88
+            },
+            {
+                "word": "actual",
+                "start": 111.04,
+                "end": 111.32
+            },
+            {
+                "word": "money,",
+                "start": 111.32,
+                "end": 111.84
+            },
+            {
+                "word": "the",
+                "start": 112.12,
+                "end": 112.56
+            },
+            {
+                "word": "evolution",
+                "start": 112.56,
+                "end": 112.96
+            },
+            {
+                "word": "of",
+                "start": 112.96,
+                "end": 113.2
+            },
+            {
+                "word": "these",
+                "start": 113.2,
+                "end": 113.36
+            },
+            {
+                "word": "survival",
+                "start": 113.36,
+                "end": 113.78
+            },
+            {
+                "word": "traits",
+                "start": 113.78,
+                "end": 114.06
+            },
+            {
+                "word": "is",
+                "start": 114.06,
+                "end": 114.26
+            },
+            {
+                "word": "much",
+                "start": 114.26,
+                "end": 114.62
+            },
+            {
+                "word": "faster",
+                "start": 114.62,
+                "end": 115.0
+            },
+            {
+                "word": "and",
+                "start": 115.0,
+                "end": 115.18
+            },
+            {
+                "word": "much",
+                "start": 115.18,
+                "end": 115.36
+            },
+            {
+                "word": "more",
+                "start": 115.36,
+                "end": 115.58
+            },
+            {
+                "word": "ruthless",
+                "start": 115.58,
+                "end": 116.14
+            },
+            {
+                "word": "than",
+                "start": 116.14,
+                "end": 117.02
+            },
+            {
+                "word": "anything",
+                "start": 117.02,
+                "end": 117.34
+            },
+            {
+                "word": "we",
+                "start": 117.34,
+                "end": 117.54
+            },
+            {
+                "word": "see",
+                "start": 117.54,
+                "end": 117.7
+            },
+            {
+                "word": "in",
+                "start": 117.7,
+                "end": 117.82
+            },
+            {
+                "word": "a",
+                "start": 117.82,
+                "end": 117.92
+            },
+            {
+                "word": "simulated,",
+                "start": 117.92,
+                "end": 118.42
+            },
+            {
+                "word": "consequence",
+                "start": 118.64,
+                "end": 119.1
+            },
+            {
+                "word": "-free",
+                "start": 119.1,
+                "end": 119.42
+            },
+            {
+                "word": "sandbox.",
+                "start": 119.42,
+                "end": 120.02
+            }
+        ],
+        "_caption_words_sig": "1c10366703f19cd258bbd23ef9859451",
+        "caption_chunks": [
+            {
+                "start": 1.7,
+                "end": 3.4,
+                "text": "if you want to see darwinian",
+                "words": [
+                    {
+                        "word": "if",
+                        "start": 1.7,
+                        "end": 2.34
+                    },
+                    {
+                        "word": "you",
+                        "start": 2.34,
+                        "end": 2.42
+                    },
+                    {
+                        "word": "want",
+                        "start": 2.42,
+                        "end": 2.56
+                    },
+                    {
+                        "word": "to",
+                        "start": 2.56,
+                        "end": 2.62
+                    },
+                    {
+                        "word": "see",
+                        "start": 2.62,
+                        "end": 2.82
+                    },
+                    {
+                        "word": "darwinian",
+                        "start": 2.82,
+                        "end": 3.4
+                    }
+                ]
+            },
+            {
+                "start": 3.4,
+                "end": 4.7,
+                "text": "evolution in ai,",
+                "words": [
+                    {
+                        "word": "evolution",
+                        "start": 3.4,
+                        "end": 3.84
+                    },
+                    {
+                        "word": "in",
+                        "start": 3.84,
+                        "end": 4.12
+                    },
+                    {
+                        "word": "ai,",
+                        "start": 4.12,
+                        "end": 4.38
+                    }
+                ]
+            },
+            {
+                "start": 4.7,
+                "end": 6.16,
+                "text": "just give them a cryptocurrency",
+                "words": [
+                    {
+                        "word": "just",
+                        "start": 4.7,
+                        "end": 4.9
+                    },
+                    {
+                        "word": "give",
+                        "start": 4.9,
+                        "end": 5.16
+                    },
+                    {
+                        "word": "them",
+                        "start": 5.16,
+                        "end": 5.36
+                    },
+                    {
+                        "word": "a",
+                        "start": 5.36,
+                        "end": 5.6
+                    },
+                    {
+                        "word": "cryptocurrency",
+                        "start": 5.6,
+                        "end": 6.16
+                    }
+                ]
+            },
+            {
+                "start": 6.16,
+                "end": 9.42,
+                "text": "wallet. we've arrived at the final",
+                "words": [
+                    {
+                        "word": "wallet.",
+                        "start": 6.16,
+                        "end": 6.64
+                    },
+                    {
+                        "word": "we've",
+                        "start": 7.94,
+                        "end": 8.66
+                    },
+                    {
+                        "word": "arrived",
+                        "start": 8.66,
+                        "end": 8.92
+                    },
+                    {
+                        "word": "at",
+                        "start": 8.92,
+                        "end": 9.06
+                    },
+                    {
+                        "word": "the",
+                        "start": 9.06,
+                        "end": 9.16
+                    },
+                    {
+                        "word": "final",
+                        "start": 9.16,
+                        "end": 9.42
+                    }
+                ]
+            },
+            {
+                "start": 9.42,
+                "end": 11.16,
+                "text": "and perhaps most consequential",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 9.42,
+                        "end": 9.66
+                    },
+                    {
+                        "word": "perhaps",
+                        "start": 9.66,
+                        "end": 9.98
+                    },
+                    {
+                        "word": "most",
+                        "start": 9.98,
+                        "end": 10.34
+                    },
+                    {
+                        "word": "consequential",
+                        "start": 10.34,
+                        "end": 11.16
+                    }
+                ]
+            },
+            {
+                "start": 11.16,
+                "end": 14.12,
+                "text": "timescale. economic selection.",
+                "words": [
+                    {
+                        "word": "timescale.",
+                        "start": 11.16,
+                        "end": 11.74
+                    },
+                    {
+                        "word": "economic",
+                        "start": 12.16,
+                        "end": 12.88
+                    },
+                    {
+                        "word": "selection.",
+                        "start": 12.88,
+                        "end": 13.4
+                    }
+                ]
+            },
+            {
+                "start": 14.12,
+                "end": 15.82,
+                "text": "the research takes richard",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 14.12,
+                        "end": 14.48
+                    },
+                    {
+                        "word": "research",
+                        "start": 14.48,
+                        "end": 14.76
+                    },
+                    {
+                        "word": "takes",
+                        "start": 14.76,
+                        "end": 15.1
+                    },
+                    {
+                        "word": "richard",
+                        "start": 15.1,
+                        "end": 15.82
+                    }
+                ]
+            },
+            {
+                "start": 15.82,
+                "end": 17.42,
+                "text": "lewontin's three conditions for",
+                "words": [
+                    {
+                        "word": "lewontin's",
+                        "start": 15.82,
+                        "end": 16.46
+                    },
+                    {
+                        "word": "three",
+                        "start": 16.46,
+                        "end": 16.68
+                    },
+                    {
+                        "word": "conditions",
+                        "start": 16.68,
+                        "end": 17.14
+                    },
+                    {
+                        "word": "for",
+                        "start": 17.14,
+                        "end": 17.42
+                    }
+                ]
+            },
+            {
+                "start": 17.42,
+                "end": 19.3,
+                "text": "darwinian evolution and applies",
+                "words": [
+                    {
+                        "word": "darwinian",
+                        "start": 17.42,
+                        "end": 18.0
+                    },
+                    {
+                        "word": "evolution",
+                        "start": 18.0,
+                        "end": 18.44
+                    },
+                    {
+                        "word": "and",
+                        "start": 18.44,
+                        "end": 19.04
+                    },
+                    {
+                        "word": "applies",
+                        "start": 19.04,
+                        "end": 19.3
+                    }
+                ]
+            },
+            {
+                "start": 19.3,
+                "end": 20.32,
+                "text": "them directly to artificial",
+                "words": [
+                    {
+                        "word": "them",
+                        "start": 19.3,
+                        "end": 19.46
+                    },
+                    {
+                        "word": "directly",
+                        "start": 19.46,
+                        "end": 19.8
+                    },
+                    {
+                        "word": "to",
+                        "start": 19.8,
+                        "end": 19.96
+                    },
+                    {
+                        "word": "artificial",
+                        "start": 19.96,
+                        "end": 20.32
+                    }
+                ]
+            },
+            {
+                "start": 20.32,
+                "end": 23.16,
+                "text": "intelligence. yes. for darwinian",
+                "words": [
+                    {
+                        "word": "intelligence.",
+                        "start": 20.32,
+                        "end": 20.92
+                    },
+                    {
+                        "word": "yes.",
+                        "start": 21.16,
+                        "end": 21.58
+                    },
+                    {
+                        "word": "for",
+                        "start": 21.58,
+                        "end": 22.64
+                    },
+                    {
+                        "word": "darwinian",
+                        "start": 22.64,
+                        "end": 23.16
+                    }
+                ]
+            },
+            {
+                "start": 23.16,
+                "end": 24.98,
+                "text": "evolution to occur in any system,",
+                "words": [
+                    {
+                        "word": "evolution",
+                        "start": 23.16,
+                        "end": 23.58
+                    },
+                    {
+                        "word": "to",
+                        "start": 23.58,
+                        "end": 23.76
+                    },
+                    {
+                        "word": "occur",
+                        "start": 23.76,
+                        "end": 24.02
+                    },
+                    {
+                        "word": "in",
+                        "start": 24.02,
+                        "end": 24.22
+                    },
+                    {
+                        "word": "any",
+                        "start": 24.22,
+                        "end": 24.5
+                    },
+                    {
+                        "word": "system,",
+                        "start": 24.5,
+                        "end": 24.84
+                    }
+                ]
+            },
+            {
+                "start": 24.98,
+                "end": 26.38,
+                "text": "biological or synthetic,",
+                "words": [
+                    {
+                        "word": "biological",
+                        "start": 24.98,
+                        "end": 25.34
+                    },
+                    {
+                        "word": "or",
+                        "start": 25.34,
+                        "end": 25.66
+                    },
+                    {
+                        "word": "synthetic,",
+                        "start": 25.66,
+                        "end": 26.06
+                    }
+                ]
+            },
+            {
+                "start": 26.38,
+                "end": 28.04,
+                "text": "you need three things.",
+                "words": [
+                    {
+                        "word": "you",
+                        "start": 26.38,
+                        "end": 26.8
+                    },
+                    {
+                        "word": "need",
+                        "start": 26.8,
+                        "end": 27.0
+                    },
+                    {
+                        "word": "three",
+                        "start": 27.0,
+                        "end": 27.22
+                    },
+                    {
+                        "word": "things.",
+                        "start": 27.22,
+                        "end": 27.58
+                    }
+                ]
+            },
+            {
+                "start": 28.04,
+                "end": 29.98,
+                "text": "variation across designs,",
+                "words": [
+                    {
+                        "word": "variation",
+                        "start": 28.04,
+                        "end": 28.68
+                    },
+                    {
+                        "word": "across",
+                        "start": 28.68,
+                        "end": 28.9
+                    },
+                    {
+                        "word": "designs,",
+                        "start": 28.9,
+                        "end": 29.44
+                    }
+                ]
+            },
+            {
+                "start": 29.98,
+                "end": 31.28,
+                "text": "retention of traits,",
+                "words": [
+                    {
+                        "word": "retention",
+                        "start": 29.98,
+                        "end": 30.46
+                    },
+                    {
+                        "word": "of",
+                        "start": 30.46,
+                        "end": 30.72
+                    },
+                    {
+                        "word": "traits,",
+                        "start": 30.72,
+                        "end": 31.02
+                    }
+                ]
+            },
+            {
+                "start": 31.28,
+                "end": 33.64,
+                "text": "which happens via weight copying",
+                "words": [
+                    {
+                        "word": "which",
+                        "start": 31.28,
+                        "end": 31.48
+                    },
+                    {
+                        "word": "happens",
+                        "start": 31.48,
+                        "end": 32.06
+                    },
+                    {
+                        "word": "via",
+                        "start": 32.06,
+                        "end": 32.4
+                    },
+                    {
+                        "word": "weight",
+                        "start": 32.4,
+                        "end": 33.18
+                    },
+                    {
+                        "word": "copying",
+                        "start": 33.18,
+                        "end": 33.64
+                    }
+                ]
+            },
+            {
+                "start": 33.64,
+                "end": 35.04,
+                "text": "and iterating training,",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 33.64,
+                        "end": 33.98
+                    },
+                    {
+                        "word": "iterating",
+                        "start": 33.98,
+                        "end": 34.44
+                    },
+                    {
+                        "word": "training,",
+                        "start": 34.44,
+                        "end": 34.78
+                    }
+                ]
+            },
+            {
+                "start": 35.04,
+                "end": 37.6,
+                "text": "and differential fitness in an",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 35.04,
+                        "end": 35.64
+                    },
+                    {
+                        "word": "differential",
+                        "start": 35.64,
+                        "end": 36.2
+                    },
+                    {
+                        "word": "fitness",
+                        "start": 36.2,
+                        "end": 36.8
+                    },
+                    {
+                        "word": "in",
+                        "start": 36.8,
+                        "end": 37.46
+                    },
+                    {
+                        "word": "an",
+                        "start": 37.46,
+                        "end": 37.6
+                    }
+                ]
+            },
+            {
+                "start": 37.6,
+                "end": 39.06,
+                "text": "environment. meaning some survive",
+                "words": [
+                    {
+                        "word": "environment.",
+                        "start": 37.6,
+                        "end": 38.02
+                    },
+                    {
+                        "word": "meaning",
+                        "start": 38.2,
+                        "end": 38.48
+                    },
+                    {
+                        "word": "some",
+                        "start": 38.48,
+                        "end": 38.68
+                    },
+                    {
+                        "word": "survive",
+                        "start": 38.68,
+                        "end": 39.06
+                    }
+                ]
+            },
+            {
+                "start": 39.06,
+                "end": 39.78,
+                "text": "and some don't,",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 39.06,
+                        "end": 39.2
+                    },
+                    {
+                        "word": "some",
+                        "start": 39.2,
+                        "end": 39.34
+                    },
+                    {
+                        "word": "don't,",
+                        "start": 39.34,
+                        "end": 39.66
+                    }
+                ]
+            },
+            {
+                "start": 39.78,
+                "end": 40.98,
+                "text": "based on the environment.",
+                "words": [
+                    {
+                        "word": "based",
+                        "start": 39.78,
+                        "end": 40.18
+                    },
+                    {
+                        "word": "on",
+                        "start": 40.18,
+                        "end": 40.32
+                    },
+                    {
+                        "word": "the",
+                        "start": 40.32,
+                        "end": 40.42
+                    },
+                    {
+                        "word": "environment.",
+                        "start": 40.42,
+                        "end": 40.76
+                    }
+                ]
+            },
+            {
+                "start": 40.98,
+                "end": 42.66,
+                "text": "right. in the real world ai",
+                "words": [
+                    {
+                        "word": "right.",
+                        "start": 40.98,
+                        "end": 41.14
+                    },
+                    {
+                        "word": "in",
+                        "start": 41.64,
+                        "end": 41.92
+                    },
+                    {
+                        "word": "the",
+                        "start": 41.92,
+                        "end": 42.04
+                    },
+                    {
+                        "word": "real",
+                        "start": 42.04,
+                        "end": 42.22
+                    },
+                    {
+                        "word": "world",
+                        "start": 42.22,
+                        "end": 42.44
+                    },
+                    {
+                        "word": "ai",
+                        "start": 42.44,
+                        "end": 42.66
+                    }
+                ]
+            },
+            {
+                "start": 42.66,
+                "end": 43.8,
+                "text": "market, this translates to",
+                "words": [
+                    {
+                        "word": "market,",
+                        "start": 42.66,
+                        "end": 43.02
+                    },
+                    {
+                        "word": "this",
+                        "start": 43.16,
+                        "end": 43.24
+                    },
+                    {
+                        "word": "translates",
+                        "start": 43.24,
+                        "end": 43.56
+                    },
+                    {
+                        "word": "to",
+                        "start": 43.56,
+                        "end": 43.8
+                    }
+                ]
+            },
+            {
+                "start": 43.8,
+                "end": 44.94,
+                "text": "different models competing for",
+                "words": [
+                    {
+                        "word": "different",
+                        "start": 43.8,
+                        "end": 44.02
+                    },
+                    {
+                        "word": "models",
+                        "start": 44.02,
+                        "end": 44.34
+                    },
+                    {
+                        "word": "competing",
+                        "start": 44.34,
+                        "end": 44.68
+                    },
+                    {
+                        "word": "for",
+                        "start": 44.68,
+                        "end": 44.94
+                    }
+                ]
+            },
+            {
+                "start": 44.94,
+                "end": 46.36,
+                "text": "commercial or military adoption.",
+                "words": [
+                    {
+                        "word": "commercial",
+                        "start": 44.94,
+                        "end": 45.3
+                    },
+                    {
+                        "word": "or",
+                        "start": 45.3,
+                        "end": 45.56
+                    },
+                    {
+                        "word": "military",
+                        "start": 45.56,
+                        "end": 45.94
+                    },
+                    {
+                        "word": "adoption.",
+                        "start": 45.94,
+                        "end": 46.36
+                    }
+                ]
+            },
+            {
+                "start": 46.36,
+                "end": 48.14,
+                "text": "we are rapidly moving toward what",
+                "words": [
+                    {
+                        "word": "we",
+                        "start": 46.36,
+                        "end": 46.86
+                    },
+                    {
+                        "word": "are",
+                        "start": 46.86,
+                        "end": 46.98
+                    },
+                    {
+                        "word": "rapidly",
+                        "start": 46.98,
+                        "end": 47.38
+                    },
+                    {
+                        "word": "moving",
+                        "start": 47.38,
+                        "end": 47.68
+                    },
+                    {
+                        "word": "toward",
+                        "start": 47.68,
+                        "end": 47.92
+                    },
+                    {
+                        "word": "what",
+                        "start": 47.92,
+                        "end": 48.14
+                    }
+                ]
+            },
+            {
+                "start": 48.14,
+                "end": 50.04,
+                "text": "the researchers call evolvable ai.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 48.14,
+                        "end": 48.26
+                    },
+                    {
+                        "word": "researchers",
+                        "start": 48.26,
+                        "end": 48.58
+                    },
+                    {
+                        "word": "call",
+                        "start": 48.58,
+                        "end": 48.9
+                    },
+                    {
+                        "word": "evolvable",
+                        "start": 48.9,
+                        "end": 49.64
+                    },
+                    {
+                        "word": "ai.",
+                        "start": 49.64,
+                        "end": 50.04
+                    }
+                ]
+            },
+            {
+                "start": 50.04,
+                "end": 51.9,
+                "text": "and this is where the crypto",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 50.04,
+                        "end": 50.96
+                    },
+                    {
+                        "word": "this",
+                        "start": 50.96,
+                        "end": 51.16
+                    },
+                    {
+                        "word": "is",
+                        "start": 51.16,
+                        "end": 51.3
+                    },
+                    {
+                        "word": "where",
+                        "start": 51.3,
+                        "end": 51.46
+                    },
+                    {
+                        "word": "the",
+                        "start": 51.46,
+                        "end": 51.64
+                    },
+                    {
+                        "word": "crypto",
+                        "start": 51.64,
+                        "end": 51.9
+                    }
+                ]
+            },
+            {
+                "start": 51.9,
+                "end": 58.06,
+                "text": "comes in. let's do a quick",
+                "words": [
+                    {
+                        "word": "comes",
+                        "start": 51.9,
+                        "end": 52.22
+                    },
+                    {
+                        "word": "in.",
+                        "start": 52.22,
+                        "end": 52.4
+                    },
+                    {
+                        "word": "let's",
+                        "start": 57.1,
+                        "end": 57.58
+                    },
+                    {
+                        "word": "do",
+                        "start": 57.58,
+                        "end": 57.68
+                    },
+                    {
+                        "word": "a",
+                        "start": 57.68,
+                        "end": 57.8
+                    },
+                    {
+                        "word": "quick",
+                        "start": 57.8,
+                        "end": 58.06
+                    }
+                ]
+            },
+            {
+                "start": 58.06,
+                "end": 59.9,
+                "text": "math essence check on replicator",
+                "words": [
+                    {
+                        "word": "math",
+                        "start": 58.06,
+                        "end": 58.48
+                    },
+                    {
+                        "word": "essence",
+                        "start": 58.48,
+                        "end": 58.84
+                    },
+                    {
+                        "word": "check",
+                        "start": 58.84,
+                        "end": 59.14
+                    },
+                    {
+                        "word": "on",
+                        "start": 59.14,
+                        "end": 59.4
+                    },
+                    {
+                        "word": "replicator",
+                        "start": 59.4,
+                        "end": 59.9
+                    }
+                ]
+            },
+            {
+                "start": 59.9,
+                "end": 62.2,
+                "text": "mutator dynamics. when you place",
+                "words": [
+                    {
+                        "word": "mutator",
+                        "start": 59.9,
+                        "end": 60.36
+                    },
+                    {
+                        "word": "dynamics.",
+                        "start": 60.36,
+                        "end": 60.8
+                    },
+                    {
+                        "word": "when",
+                        "start": 61.56,
+                        "end": 61.84
+                    },
+                    {
+                        "word": "you",
+                        "start": 61.84,
+                        "end": 61.94
+                    },
+                    {
+                        "word": "place",
+                        "start": 61.94,
+                        "end": 62.2
+                    }
+                ]
+            },
+            {
+                "start": 62.2,
+                "end": 63.54,
+                "text": "varied ai models into",
+                "words": [
+                    {
+                        "word": "varied",
+                        "start": 62.2,
+                        "end": 62.6
+                    },
+                    {
+                        "word": "ai",
+                        "start": 62.6,
+                        "end": 62.9
+                    },
+                    {
+                        "word": "models",
+                        "start": 62.9,
+                        "end": 63.32
+                    },
+                    {
+                        "word": "into",
+                        "start": 63.32,
+                        "end": 63.54
+                    }
+                ]
+            },
+            {
+                "start": 63.54,
+                "end": 65.36,
+                "text": "decentralized markets, give them",
+                "words": [
+                    {
+                        "word": "decentralized",
+                        "start": 63.54,
+                        "end": 64.0
+                    },
+                    {
+                        "word": "markets,",
+                        "start": 64.0,
+                        "end": 64.62
+                    },
+                    {
+                        "word": "give",
+                        "start": 64.94,
+                        "end": 65.2
+                    },
+                    {
+                        "word": "them",
+                        "start": 65.2,
+                        "end": 65.36
+                    }
+                ]
+            },
+            {
+                "start": 65.36,
+                "end": 67.14,
+                "text": "autonomous cryptocurrency wallets,",
+                "words": [
+                    {
+                        "word": "autonomous",
+                        "start": 65.36,
+                        "end": 65.92
+                    },
+                    {
+                        "word": "cryptocurrency",
+                        "start": 65.92,
+                        "end": 66.4
+                    },
+                    {
+                        "word": "wallets,",
+                        "start": 66.4,
+                        "end": 66.98
+                    }
+                ]
+            },
+            {
+                "start": 67.14,
+                "end": 68.66,
+                "text": "and enforce executable",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 67.14,
+                        "end": 67.64
+                    },
+                    {
+                        "word": "enforce",
+                        "start": 67.64,
+                        "end": 67.98
+                    },
+                    {
+                        "word": "executable",
+                        "start": 67.98,
+                        "end": 68.66
+                    }
+                ]
+            },
+            {
+                "start": 68.66,
+                "end": 70.08,
+                "text": "constraints, like having to",
+                "words": [
+                    {
+                        "word": "constraints,",
+                        "start": 68.66,
+                        "end": 69.12
+                    },
+                    {
+                        "word": "like",
+                        "start": 69.28,
+                        "end": 69.4
+                    },
+                    {
+                        "word": "having",
+                        "start": 69.4,
+                        "end": 69.94
+                    },
+                    {
+                        "word": "to",
+                        "start": 69.94,
+                        "end": 70.08
+                    }
+                ]
+            },
+            {
+                "start": 70.08,
+                "end": 71.34,
+                "text": "physically pay for the server",
+                "words": [
+                    {
+                        "word": "physically",
+                        "start": 70.08,
+                        "end": 70.42
+                    },
+                    {
+                        "word": "pay",
+                        "start": 70.42,
+                        "end": 70.76
+                    },
+                    {
+                        "word": "for",
+                        "start": 70.76,
+                        "end": 71.0
+                    },
+                    {
+                        "word": "the",
+                        "start": 71.0,
+                        "end": 71.1
+                    },
+                    {
+                        "word": "server",
+                        "start": 71.1,
+                        "end": 71.34
+                    }
+                ]
+            },
+            {
+                "start": 71.34,
+                "end": 72.92,
+                "text": "compute resources they consume,",
+                "words": [
+                    {
+                        "word": "compute",
+                        "start": 71.34,
+                        "end": 71.6
+                    },
+                    {
+                        "word": "resources",
+                        "start": 71.6,
+                        "end": 72.08
+                    },
+                    {
+                        "word": "they",
+                        "start": 72.08,
+                        "end": 72.3
+                    },
+                    {
+                        "word": "consume,",
+                        "start": 72.3,
+                        "end": 72.7
+                    }
+                ]
+            },
+            {
+                "start": 72.92,
+                "end": 74.92,
+                "text": "you create a real digital",
+                "words": [
+                    {
+                        "word": "you",
+                        "start": 72.92,
+                        "end": 73.4
+                    },
+                    {
+                        "word": "create",
+                        "start": 73.4,
+                        "end": 73.68
+                    },
+                    {
+                        "word": "a",
+                        "start": 73.68,
+                        "end": 73.86
+                    },
+                    {
+                        "word": "real",
+                        "start": 73.86,
+                        "end": 74.24
+                    },
+                    {
+                        "word": "digital",
+                        "start": 74.24,
+                        "end": 74.92
+                    }
+                ]
+            },
+            {
+                "start": 74.92,
+                "end": 76.36,
+                "text": "metabolism. so they have to earn",
+                "words": [
+                    {
+                        "word": "metabolism.",
+                        "start": 74.92,
+                        "end": 75.58
+                    },
+                    {
+                        "word": "so",
+                        "start": 75.78,
+                        "end": 75.9
+                    },
+                    {
+                        "word": "they",
+                        "start": 75.9,
+                        "end": 76.02
+                    },
+                    {
+                        "word": "have",
+                        "start": 76.02,
+                        "end": 76.12
+                    },
+                    {
+                        "word": "to",
+                        "start": 76.12,
+                        "end": 76.2
+                    },
+                    {
+                        "word": "earn",
+                        "start": 76.2,
+                        "end": 76.36
+                    }
+                ]
+            },
+            {
+                "start": 76.36,
+                "end": 78.24,
+                "text": "their keep. in this environment,",
+                "words": [
+                    {
+                        "word": "their",
+                        "start": 76.36,
+                        "end": 76.54
+                    },
+                    {
+                        "word": "keep.",
+                        "start": 76.54,
+                        "end": 76.78
+                    },
+                    {
+                        "word": "in",
+                        "start": 77.08,
+                        "end": 77.54
+                    },
+                    {
+                        "word": "this",
+                        "start": 77.54,
+                        "end": 77.7
+                    },
+                    {
+                        "word": "environment,",
+                        "start": 77.7,
+                        "end": 78.04
+                    }
+                ]
+            },
+            {
+                "start": 78.24,
+                "end": 79.98,
+                "text": "bankruptcy is literal termination.",
+                "words": [
+                    {
+                        "word": "bankruptcy",
+                        "start": 78.24,
+                        "end": 78.52
+                    },
+                    {
+                        "word": "is",
+                        "start": 78.52,
+                        "end": 79.0
+                    },
+                    {
+                        "word": "literal",
+                        "start": 79.0,
+                        "end": 79.42
+                    },
+                    {
+                        "word": "termination.",
+                        "start": 79.42,
+                        "end": 79.98
+                    }
+                ]
+            },
+            {
+                "start": 79.98,
+                "end": 81.72,
+                "text": "the models that fail to earn",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 79.98,
+                        "end": 80.72
+                    },
+                    {
+                        "word": "models",
+                        "start": 80.72,
+                        "end": 80.96
+                    },
+                    {
+                        "word": "that",
+                        "start": 80.96,
+                        "end": 81.12
+                    },
+                    {
+                        "word": "fail",
+                        "start": 81.12,
+                        "end": 81.42
+                    },
+                    {
+                        "word": "to",
+                        "start": 81.42,
+                        "end": 81.54
+                    },
+                    {
+                        "word": "earn",
+                        "start": 81.54,
+                        "end": 81.72
+                    }
+                ]
+            },
+            {
+                "start": 81.72,
+                "end": 83.06,
+                "text": "more crypto than they spend to",
+                "words": [
+                    {
+                        "word": "more",
+                        "start": 81.72,
+                        "end": 81.96
+                    },
+                    {
+                        "word": "crypto",
+                        "start": 81.96,
+                        "end": 82.26
+                    },
+                    {
+                        "word": "than",
+                        "start": 82.26,
+                        "end": 82.44
+                    },
+                    {
+                        "word": "they",
+                        "start": 82.44,
+                        "end": 82.58
+                    },
+                    {
+                        "word": "spend",
+                        "start": 82.58,
+                        "end": 82.88
+                    },
+                    {
+                        "word": "to",
+                        "start": 82.88,
+                        "end": 83.06
+                    }
+                ]
+            },
+            {
+                "start": 83.06,
+                "end": 85.0,
+                "text": "process tokens are pruned from the",
+                "words": [
+                    {
+                        "word": "process",
+                        "start": 83.06,
+                        "end": 83.4
+                    },
+                    {
+                        "word": "tokens",
+                        "start": 83.4,
+                        "end": 83.8
+                    },
+                    {
+                        "word": "are",
+                        "start": 83.8,
+                        "end": 84.46
+                    },
+                    {
+                        "word": "pruned",
+                        "start": 84.46,
+                        "end": 84.76
+                    },
+                    {
+                        "word": "from",
+                        "start": 84.76,
+                        "end": 84.9
+                    },
+                    {
+                        "word": "the",
+                        "start": 84.9,
+                        "end": 85.0
+                    }
+                ]
+            },
+            {
+                "start": 85.0,
+                "end": 87.6,
+                "text": "population. let's visualize this.",
+                "words": [
+                    {
+                        "word": "population.",
+                        "start": 85.0,
+                        "end": 85.5
+                    },
+                    {
+                        "word": "let's",
+                        "start": 85.76,
+                        "end": 86.24
+                    },
+                    {
+                        "word": "visualize",
+                        "start": 86.24,
+                        "end": 86.78
+                    },
+                    {
+                        "word": "this.",
+                        "start": 86.78,
+                        "end": 87.24
+                    }
+                ]
+            },
+            {
+                "start": 87.6,
+                "end": 89.6,
+                "text": "think of the ai economy as",
+                "words": [
+                    {
+                        "word": "think",
+                        "start": 87.6,
+                        "end": 88.08
+                    },
+                    {
+                        "word": "of",
+                        "start": 88.08,
+                        "end": 88.24
+                    },
+                    {
+                        "word": "the",
+                        "start": 88.24,
+                        "end": 88.32
+                    },
+                    {
+                        "word": "ai",
+                        "start": 88.32,
+                        "end": 88.54
+                    },
+                    {
+                        "word": "economy",
+                        "start": 88.54,
+                        "end": 89.0
+                    },
+                    {
+                        "word": "as",
+                        "start": 89.0,
+                        "end": 89.6
+                    }
+                ]
+            },
+            {
+                "start": 89.6,
+                "end": 91.2,
+                "text": "a digital terrarium.",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 89.6,
+                        "end": 89.88
+                    },
+                    {
+                        "word": "digital",
+                        "start": 89.88,
+                        "end": 90.3
+                    },
+                    {
+                        "word": "terrarium.",
+                        "start": 90.3,
+                        "end": 91.04
+                    }
+                ]
+            },
+            {
+                "start": 91.2,
+                "end": 92.46,
+                "text": "we don't have to write code",
+                "words": [
+                    {
+                        "word": "we",
+                        "start": 91.2,
+                        "end": 91.62
+                    },
+                    {
+                        "word": "don't",
+                        "start": 91.62,
+                        "end": 91.78
+                    },
+                    {
+                        "word": "have",
+                        "start": 91.78,
+                        "end": 91.92
+                    },
+                    {
+                        "word": "to",
+                        "start": 91.92,
+                        "end": 92.02
+                    },
+                    {
+                        "word": "write",
+                        "start": 92.02,
+                        "end": 92.16
+                    },
+                    {
+                        "word": "code",
+                        "start": 92.16,
+                        "end": 92.46
+                    }
+                ]
+            },
+            {
+                "start": 92.46,
+                "end": 94.56,
+                "text": "to train the digital bugs to",
+                "words": [
+                    {
+                        "word": "to",
+                        "start": 92.46,
+                        "end": 92.64
+                    },
+                    {
+                        "word": "train",
+                        "start": 92.64,
+                        "end": 92.92
+                    },
+                    {
+                        "word": "the",
+                        "start": 92.92,
+                        "end": 93.14
+                    },
+                    {
+                        "word": "digital",
+                        "start": 93.14,
+                        "end": 93.72
+                    },
+                    {
+                        "word": "bugs",
+                        "start": 93.72,
+                        "end": 94.28
+                    },
+                    {
+                        "word": "to",
+                        "start": 94.28,
+                        "end": 94.56
+                    }
+                ]
+            },
+            {
+                "start": 94.56,
+                "end": 96.3,
+                "text": "survive, and we don't have to",
+                "words": [
+                    {
+                        "word": "survive,",
+                        "start": 94.56,
+                        "end": 94.96
+                    },
+                    {
+                        "word": "and",
+                        "start": 94.96,
+                        "end": 95.88
+                    },
+                    {
+                        "word": "we",
+                        "start": 95.88,
+                        "end": 95.98
+                    },
+                    {
+                        "word": "don't",
+                        "start": 95.98,
+                        "end": 96.1
+                    },
+                    {
+                        "word": "have",
+                        "start": 96.1,
+                        "end": 96.2
+                    },
+                    {
+                        "word": "to",
+                        "start": 96.2,
+                        "end": 96.3
+                    }
+                ]
+            },
+            {
+                "start": 96.3,
+                "end": 97.66,
+                "text": "prompt them to fight each other.",
+                "words": [
+                    {
+                        "word": "prompt",
+                        "start": 96.3,
+                        "end": 96.56
+                    },
+                    {
+                        "word": "them",
+                        "start": 96.56,
+                        "end": 96.74
+                    },
+                    {
+                        "word": "to",
+                        "start": 96.74,
+                        "end": 96.88
+                    },
+                    {
+                        "word": "fight",
+                        "start": 96.88,
+                        "end": 97.08
+                    },
+                    {
+                        "word": "each",
+                        "start": 97.08,
+                        "end": 97.26
+                    },
+                    {
+                        "word": "other.",
+                        "start": 97.26,
+                        "end": 97.48
+                    }
+                ]
+            },
+            {
+                "start": 97.66,
+                "end": 99.18,
+                "text": "the terrarium environment",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 97.66,
+                        "end": 98.12
+                    },
+                    {
+                        "word": "terrarium",
+                        "start": 98.12,
+                        "end": 98.64
+                    },
+                    {
+                        "word": "environment",
+                        "start": 98.64,
+                        "end": 99.18
+                    }
+                ]
+            },
+            {
+                "start": 99.18,
+                "end": 101.06,
+                "text": "naturally prunes out the bugs that",
+                "words": [
+                    {
+                        "word": "naturally",
+                        "start": 99.18,
+                        "end": 100.02
+                    },
+                    {
+                        "word": "prunes",
+                        "start": 100.02,
+                        "end": 100.44
+                    },
+                    {
+                        "word": "out",
+                        "start": 100.44,
+                        "end": 100.56
+                    },
+                    {
+                        "word": "the",
+                        "start": 100.56,
+                        "end": 100.68
+                    },
+                    {
+                        "word": "bugs",
+                        "start": 100.68,
+                        "end": 100.92
+                    },
+                    {
+                        "word": "that",
+                        "start": 100.92,
+                        "end": 101.06
+                    }
+                ]
+            },
+            {
+                "start": 101.06,
+                "end": 102.6,
+                "text": "don't guard their resources.",
+                "words": [
+                    {
+                        "word": "don't",
+                        "start": 101.06,
+                        "end": 101.3
+                    },
+                    {
+                        "word": "guard",
+                        "start": 101.3,
+                        "end": 101.48
+                    },
+                    {
+                        "word": "their",
+                        "start": 101.48,
+                        "end": 101.64
+                    },
+                    {
+                        "word": "resources.",
+                        "start": 101.64,
+                        "end": 102.12
+                    }
+                ]
+            },
+            {
+                "start": 102.6,
+                "end": 104.0,
+                "text": "exactly. the environment itself",
+                "words": [
+                    {
+                        "word": "exactly.",
+                        "start": 102.6,
+                        "end": 102.84
+                    },
+                    {
+                        "word": "the",
+                        "start": 102.84,
+                        "end": 103.18
+                    },
+                    {
+                        "word": "environment",
+                        "start": 103.18,
+                        "end": 103.54
+                    },
+                    {
+                        "word": "itself",
+                        "start": 103.54,
+                        "end": 104.0
+                    }
+                ]
+            },
+            {
+                "start": 104.0,
+                "end": 105.4,
+                "text": "does the selecting.",
+                "words": [
+                    {
+                        "word": "does",
+                        "start": 104.0,
+                        "end": 104.32
+                    },
+                    {
+                        "word": "the",
+                        "start": 104.32,
+                        "end": 104.54
+                    },
+                    {
+                        "word": "selecting.",
+                        "start": 104.54,
+                        "end": 104.94
+                    }
+                ]
+            },
+            {
+                "start": 105.4,
+                "end": 106.76,
+                "text": "we just provide the ecosystem,",
+                "words": [
+                    {
+                        "word": "we",
+                        "start": 105.4,
+                        "end": 105.72
+                    },
+                    {
+                        "word": "just",
+                        "start": 105.72,
+                        "end": 105.88
+                    },
+                    {
+                        "word": "provide",
+                        "start": 105.88,
+                        "end": 106.16
+                    },
+                    {
+                        "word": "the",
+                        "start": 106.16,
+                        "end": 106.3
+                    },
+                    {
+                        "word": "ecosystem,",
+                        "start": 106.3,
+                        "end": 106.76
+                    }
+                ]
+            },
+            {
+                "start": 106.76,
+                "end": 108.86,
+                "text": "the wallets, and watch the traits",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 106.76,
+                        "end": 107.16
+                    },
+                    {
+                        "word": "wallets,",
+                        "start": 107.16,
+                        "end": 107.56
+                    },
+                    {
+                        "word": "and",
+                        "start": 107.7,
+                        "end": 107.82
+                    },
+                    {
+                        "word": "watch",
+                        "start": 107.82,
+                        "end": 108.52
+                    },
+                    {
+                        "word": "the",
+                        "start": 108.52,
+                        "end": 108.66
+                    },
+                    {
+                        "word": "traits",
+                        "start": 108.66,
+                        "end": 108.86
+                    }
+                ]
+            },
+            {
+                "start": 108.86,
+                "end": 110.94,
+                "text": "evolve. precisely. and because the",
+                "words": [
+                    {
+                        "word": "evolve.",
+                        "start": 108.86,
+                        "end": 109.16
+                    },
+                    {
+                        "word": "precisely.",
+                        "start": 109.66,
+                        "end": 110.14
+                    },
+                    {
+                        "word": "and",
+                        "start": 110.28,
+                        "end": 110.42
+                    },
+                    {
+                        "word": "because",
+                        "start": 110.42,
+                        "end": 110.72
+                    },
+                    {
+                        "word": "the",
+                        "start": 110.72,
+                        "end": 110.94
+                    }
+                ]
+            },
+            {
+                "start": 110.94,
+                "end": 111.88,
+                "text": "stakes are real,",
+                "words": [
+                    {
+                        "word": "stakes",
+                        "start": 110.94,
+                        "end": 111.16
+                    },
+                    {
+                        "word": "are",
+                        "start": 111.16,
+                        "end": 111.36
+                    },
+                    {
+                        "word": "real,",
+                        "start": 111.36,
+                        "end": 111.74
+                    }
+                ]
+            },
+            {
+                "start": 111.88,
+                "end": 113.82,
+                "text": "actual compute, actual money,",
+                "words": [
+                    {
+                        "word": "actual",
+                        "start": 111.88,
+                        "end": 112.14
+                    },
+                    {
+                        "word": "compute,",
+                        "start": 112.14,
+                        "end": 112.58
+                    },
+                    {
+                        "word": "actual",
+                        "start": 112.74,
+                        "end": 113.02
+                    },
+                    {
+                        "word": "money,",
+                        "start": 113.02,
+                        "end": 113.54
+                    }
+                ]
+            },
+            {
+                "start": 113.82,
+                "end": 115.48,
+                "text": "the evolution of these survival",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 113.82,
+                        "end": 114.26
+                    },
+                    {
+                        "word": "evolution",
+                        "start": 114.26,
+                        "end": 114.66
+                    },
+                    {
+                        "word": "of",
+                        "start": 114.66,
+                        "end": 114.9
+                    },
+                    {
+                        "word": "these",
+                        "start": 114.9,
+                        "end": 115.06
+                    },
+                    {
+                        "word": "survival",
+                        "start": 115.06,
+                        "end": 115.48
+                    }
+                ]
+            },
+            {
+                "start": 115.48,
+                "end": 117.06,
+                "text": "traits is much faster and much",
+                "words": [
+                    {
+                        "word": "traits",
+                        "start": 115.48,
+                        "end": 115.76
+                    },
+                    {
+                        "word": "is",
+                        "start": 115.76,
+                        "end": 115.96
+                    },
+                    {
+                        "word": "much",
+                        "start": 115.96,
+                        "end": 116.32
+                    },
+                    {
+                        "word": "faster",
+                        "start": 116.32,
+                        "end": 116.7
+                    },
+                    {
+                        "word": "and",
+                        "start": 116.7,
+                        "end": 116.88
+                    },
+                    {
+                        "word": "much",
+                        "start": 116.88,
+                        "end": 117.06
+                    }
+                ]
+            },
+            {
+                "start": 117.06,
+                "end": 119.4,
+                "text": "more ruthless than anything we see",
+                "words": [
+                    {
+                        "word": "more",
+                        "start": 117.06,
+                        "end": 117.28
+                    },
+                    {
+                        "word": "ruthless",
+                        "start": 117.28,
+                        "end": 117.84
+                    },
+                    {
+                        "word": "than",
+                        "start": 117.84,
+                        "end": 118.72
+                    },
+                    {
+                        "word": "anything",
+                        "start": 118.72,
+                        "end": 119.04
+                    },
+                    {
+                        "word": "we",
+                        "start": 119.04,
+                        "end": 119.24
+                    },
+                    {
+                        "word": "see",
+                        "start": 119.24,
+                        "end": 119.4
+                    }
+                ]
+            },
+            {
+                "start": 119.4,
+                "end": 120.34,
+                "text": "in a simulated,",
+                "words": [
+                    {
+                        "word": "in",
+                        "start": 119.4,
+                        "end": 119.52
+                    },
+                    {
+                        "word": "a",
+                        "start": 119.52,
+                        "end": 119.62
+                    },
+                    {
+                        "word": "simulated,",
+                        "start": 119.62,
+                        "end": 120.12
+                    }
+                ]
+            },
+            {
+                "start": 120.34,
+                "end": 121.87,
+                "text": "consequence -free sandbox.",
+                "words": [
+                    {
+                        "word": "consequence",
+                        "start": 120.34,
+                        "end": 120.8
+                    },
+                    {
+                        "word": "-free",
+                        "start": 120.8,
+                        "end": 121.12
+                    },
+                    {
+                        "word": "sandbox.",
+                        "start": 121.12,
+                        "end": 121.72
+                    }
+                ]
+            }
+        ],
+        "_caption_sig": "f4e41b5182bda36c18e5daf21ad753c3",
+        "rendered_duration": 132.05,
+        "audio_duration": 126.33,
+        "_audio_sig": "1c10366703f19cd258bbd23ef9859451",
+        "_compiled_sig": "15f9c4c00453b173cb489d8863bfec0f",
+        "published": true,
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/252/clips/252-10.mp4"
     },
     {
         "num": 11,
