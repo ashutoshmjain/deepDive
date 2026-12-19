@@ -1,0 +1,2 @@
+# Issue 261 Clips player 254 onward, stop listen pages
+Implement Issue260 left-list square clips player generator-first for Episode254 onward. Stop building /listen pages; announcement old style LinkedIn Apple, X Spotify, Nostr Fountain. Preserve research episode buttons/Publish button unless explicitly removed later. Verify 254 clips when available, no new listen artifact, tests/smoke/mirror/Build Summary/residue.
