@@ -48,7 +48,6 @@
 
 - [template](template.md)
     - [254 : Bitcoin, Nostr, and TPM Security](254.md)
-    - [Listen: 254](listen/254.md)
     - [253 : Emergent Observer Octonion Logic](253.md)
     - [252 : Implicit Survival Intent in LLMs](252.md)
     - [251 : Intension and the Active Attention](251.md)
