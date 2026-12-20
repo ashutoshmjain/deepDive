@@ -11,11 +11,11 @@ Live test 2026-12-19 21:51–21:56 PST, Windows Cutroom, clip 252-11 “Executab
 ## Verified code facts
 - ddma/carousel_sync.py sync_carousel_card() already contains player branch: if _page_has_player(text, ep_num), rebuild player in place via _sync_player_page(extra_nums=(clip,)), never bootstrap carousel.
 - _page_has_player() requires both `oph-cliplist-wrap` AND `window.OPH_CLIPS_<ep>` in page text.
-- Generated 252 player uses `oph-cliplist-wrap` and `window.oph_clip_select(...)`; verify whether `window.OPH_CLIPS_252` exists in generated block. Likely detection mismatch: generator emits oph_clip_select/data-clip, detector expects OPH_CLIPS array, so publish fell through to _insert_card_into_text old carousel path. Builder must verify exact emitted JS and detector against pushed code before fixing; do not assume.
+- Generated 252 player uses `oph-cliplist-wrap` and `window.oph_clip_select(...)`; verified generated block DOES contain `window.OPH_CLIPS_252` (line 44 pre-publish), so detector should match. Publish endpoint in ddma/scratch/run_curator.py calls carousel_sync.sync_carousel_card() before scoped commit. Therefore likely stale Windows server process running pre-263 code, import caching/path picking old carousel_sync, or another writer inserted card. Builder must prove actual running code/version/path, not assume detector mismatch.
 - Alternative to rule out: publish path may call a different/older sync function (Rust utility or curator copy) bypassing carousel_sync player branch. Trace actual Publish call chain from button/endpoint to page write and name it in Build Summary.
 
 ## Root cause to confirm
-Publish pipeline not player-aware end-to-end despite Issue 263 sync/status player-awareness: either detector/generator marker mismatch, or publish uses legacy card inserter. Fix the actual path, not just backfill/status.
+Publish pipeline not player-aware end-to-end despite Issue 263 sync/status player-awareness: stale running process/import, or legacy writer bypass. Fix the actual path, not just backfill/status.
 
 ## Fix requirements
 1. Pull both repos first; report heads/residue. Work deepDive, mirror shared code mdIngest, push both, no residue. One builder at a time.
