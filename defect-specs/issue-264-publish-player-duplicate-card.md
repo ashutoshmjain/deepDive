@@ -37,3 +37,94 @@ Publish pipeline not player-aware end-to-end despite Issue 263 sync/status playe
 
 ## Out of scope
 - 253-0/1/5/6 promotion decisions; Shutri infographics source; distribution/social posting of 252-11; listen pages.
+
+## Build Summary (built 2026-12-20, Muse Windows)
+
+Trace — the actual Publish call chain (named, at head b8162d6):
+Cutroom Publish button → Curator `POST /publish-clip`
+(`ddma/scratch/run_curator.py`, handler step d3, lines 6122–6133) →
+`carousel_sync.sync_carousel_card(repo_root, ep_num, clip_num)` (imported
+*inside* the request handler, line 6124) → player branch rebuilds the
+player in place; then a SCOPED commit (`rel_clip`, plan copy, manifests,
+`src/<ep>.md` only — lines 6135–6180). No other page writer sits on this
+path: the only other `VIDEO_STRIP` writers in the repo are
+`migrate_episode_page` (manual CLI migration tool, not publish) and the
+legacy builder inside `sync_episode_clips_and_markdown` (see below).
+
+Root cause verdict — stale curator process, proved three ways (no guessing):
+1. Symptom == the old code path exactly. The top block is a single-card
+   bootstrap (`_insert_card_into_text` no-container branch: insert after H1
+   when no `video-carousel-container` exists) — the pre-263 behavior on a
+   player page. The current HEAD code cannot produce this shape: player
+   pages route to `_sync_player_page`, which never bootstraps.
+2. The detector matches the committed pages. `_page_has_player` requires
+   `oph-cliplist-wrap` + `window.OPH_CLIPS_<ep>`; the pre-publish 252 page
+   has both (line 44 `window.OPH_CLIPS_252`), verified live: detector True,
+   parse [0..10] pre-publish. A current-code curator would have rebuilt.
+3. Mechanism: the handler's `import carousel_sync` executes per request but
+   is served from `sys.modules` — the first import in the process lifetime
+   wins. A curator started before the 263 code landed serves the old
+   `sync_carousel_card` for every publish until restarted. Fix recorded in
+   the handler comment (d3): restart the curator after pulling sync changes.
+
+Second live defect found and fixed — duplicate route: TWO
+`if path == "/api/episode/sync_clips"` handlers existed in
+`ingest/server.py`. The first (legacy `sync_episode_clips_and_markdown`,
+which rebuilds an old-carousel strip from all disk MP4s) shadowed the
+player-aware 263 handler, which was dead code — every Cockpit "Sync Clips
+to Page" click rebuilt the old carousel over the player. Now ONE route:
+file/plan sync (`rebuild_strip=False`) + carousel_sync backfill + status +
+divergence message. The legacy strip builder survives only behind
+`rebuild_strip=True` for explicit callers; both endpoint call sites
+(`/api/episode/sync_clips`, `/api/git/push`) pass False (pinned by test).
+`/api/git/push` additionally runs the carousel_sync backfill (warn-only).
+
+Req 7 guard (report-only, additive): `staged_unpublished_clip_warnings`
+(new, `carousel_sync.py`) scans staged `clips/*.mp4` against plan
+`published:true` (skips plan-less clips, never raises, explicit `hub_root`
+param). `/api/git/push` reports warnings in `clip_warnings` + message after
+`git add`, never blocks. Feasible and done — no out-of-scope remainder.
+
+Repair (Req 4, done in-repo): excised the bootstrapped lines 5–30 block
+from `src/252.md`, ran the player backfill → ONE strip block, clips 0–11
+with "252-11 Executable Survival Stakes", single socials trailer, no
+autoplay/`oph_play_toggle`, clip-0 "(ASI)"-drop and clip-10
+"Elolution"→"Evolution" corrections preserved. Rerun: changed=False,
+in_sync, website==page==0–11, divergence names nothing.
+
+Tests executed (all run, not just claimed):
+- New `ddma/tests/test_issue_264_publish_player_nodup.py` (7 tests):
+  single sync_clips route; legacy builder retired from endpoints (all live
+  call sites pass `rebuild_strip=False`); detector matches committed
+  252 (0–11) + 253 (2–4) shapes (skips in mdIngest: deepDive-only pages);
+  publish-new-clip fixture → one block, clip in list, no old
+  container/social-dupe/autoplay, idempotent byte-identical rerun;
+  missing-markers → success False + error, no silent fallback, no write;
+  staged-guard warns unpublished / silent on published+plan-less;
+  old-carousel page keeps card path. 7/7 deepDive; 7/7 mdIngest.
+- Updated `test_issue_260` golden to 0–11 (Req 4 end state; page
+  assertions otherwise unchanged).
+- Full suites: deepDive ingest 107 passed + 2 narrative pre-existing
+  (re-proved on stashed HEAD in 263); ddma 474 passed + 223-pill/H2-v5
+  pre-existing (re-proved). mdIngest ingest 89 + same 2 narrative
+  (24 skips: deepDive-only src); ddma 473 + same 2 (8 skips).
+  One real find along the way: the staged-guard test failed ONLY in full
+  suite — ambient hub plan leaked via hub-first lookup. Fixed properly:
+  `staged_unpublished_clip_warnings(repo_root, hub_root=None)` pins the
+  lookup; test passes an empty hub (hermetic). Not a product-code
+  workaround — the endpoint passes the real hub root.
+- Smoke 17/17 both repos. `check_fanout.py`: All pairs in sync.
+
+Commits: code mirrored byte-identical deepDive→mdIngest (carousel_sync,
+server, run_curator comment, 264 test; 260 fixture). `src/252.md` repair
+is deepDive-only (site content, mdIngest has no src pages). Residue left
+untouched: `ddma/plan.json`, `episode_252/plan.json`,
+`src/.../253/plan.json`, `plan.meta.json`, `storyboards/`,
+`episode_253/` project dir, `253-6.mp4`, mdIngest `ddma/clips/`,
+`temp_title_2.png`.
+
+Manual checklist for user (Req 10): pull both, restart ALL FOUR servers
+(curator especially — stale-process rule), refresh live 252 after deploy:
+one player, 252-11 selectable in left list with correct footer/caption, no
+top card; next real clip publish must rebuild the player only (watch the
+curator log "Carousel sync: card added (player block rebuilt)").
