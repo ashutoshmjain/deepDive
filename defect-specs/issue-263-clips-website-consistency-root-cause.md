@@ -52,3 +52,96 @@ C. Website + shutri = Publish-gated (plan published:true): nothing public before
 
 ## Decision 2026-12-19
 Option A chosen: GitHub MP4 presence = public on deepDive website + shutri.com, exactly like Reels tab after push. Reels sees local repo before push. Publish button promotes clip to GitHub without out-of-turn dev push; user copies message to Clips distribution thread. Therefore Reels and Shutri behave right; deepDive website is inconsistent and must show every GitHub-present clip, including 253-0/1 when their MP4s are on GitHub, and no clip whose MP4 is absent. No publish gate.
+
+## Build Summary — Option A (built 2026-12-20, Muse Windows)
+
+Named rule (in code: `clips_player.WEBSITE_RULE`, surfaced in every status
+response): website set = clips with MP4 committed to GitHub under
+`src/ddma/docs/episodes/<ep>/clips/` (git-tracked, non-empty).
+
+Root-cause confirmations (all five, with evidence):
+1. 262 did not drop 253-0/1 — CONFIRMED. Pre-262 page (deepDive 6a8deea,
+   `src/253.md`) already carried only 2/3/4; the migration reproduced that
+   set verbatim (`ingest/clips_player.py` pre-263 `EP253_CLIPS` = plan titles
+   for 2/3/4 exactly).
+2. Website set was de-facto repo-MP4 presence, misnamed "published" —
+   CONFIRMED. `carousel_sync._list_published_mp4_nums` scanned the clips
+   directory; only `src/ddma/docs/episodes/253/clips/253-{2,3,4}.mp4` are
+   tracked (`git ls-files`); user is publishing 252 first and 253-0/1 MP4s
+   were never committed (`git log --follow` empty). Renamed to
+   `website_clips`/`website_count` in status, server message, Cockpit badge
+   and tests (callers updated: `ingest/server.py`, `ingest/cockpit.html`,
+   `test_issue_231`).
+3. Publish/backfill gating diverged — CONFIRMED and unified. Single-clip
+   keeps plan `published:true` (it runs inside the publish flow; the MP4
+   rides the same commit so GitHub presence is atomic); backfill never
+   checks the flag. Both derive the set from the same rule; the difference
+   is explicit in the module docstring, status output and here.
+4. Three unreconciled sets — CONFIRMED and reported, not hidden. Live 253:
+   plan-ready (locked+mosaic) = 0–6; website (tracked) = 2,3,4; page = 2,3,4.
+   `check_carousel_sync_status` now returns `divergence_lines` (copyable) +
+   machine fields (`plan_ready_clips`, `ready_missing_from_website`,
+   `website_not_ready`); today: ready-missing-from-website = 0,1,5,6,
+   website-not-ready = none, page in sync. Surfaced in the
+   `/api/episode/sync_clips` JSON (persistent + copyable), appended to the
+   endpoint message, and as the Cockpit badge tooltip.
+5. Player-unaware sync — CONFIRMED and fixed. Old `_list_page_clip_nums`
+   read 253 as [2] (first `<video src>` only); now parses `data-clip` +
+   `window.OPH_CLIPS_<ep>` → [2,3,4]. `_insert_card_into_text` never runs
+   on player pages; single-clip and backfill rebuild the player block in
+   place via the generator (plan titles + two Issue-262 corrections, socials
+   trailer preserved, byte-identical rerun). Old-carousel pages keep the
+   card-insert path unchanged.
+
+How 253-2/3/4 MP4s entered the repo: commit cf53afea ("publish: episode 254
+via md² cockpit") — a bulk cockpit publish commit, not per-clip Curator
+publishes. Why 253-0/1 are absent: never committed (user is publishing 252
+first). Shutri Infographics chapters 0–4: no chapters feed exists in this
+repo (only deepdive.shutri.com URL references) — shutri.com reads its own
+site build, so the gating call must cover it separately; nothing in this
+build touches it.
+
+What changed (deepDive; mirrored byte-identical to mdIngest):
+- `ingest/clips_player.py`: `EP252_CLIPS`/`EP253_CLIPS`/`EPISODE_DATA`
+  retired; added `TITLE_CORRECTIONS` (exactly the two mock corrections),
+  `WEBSITE_RULE`, `clip_label`, `build_derived_clips`,
+  `derive_episode_clips` (git-tracked nums + repo plan titles). `__main__`
+  derives instead of reading registries.
+- `ddma/carousel_sync.py`: `website_clip_nums` (git-tracked, disk fallback
+  reported), player-aware page parse, `_sync_player_page` (generator
+  rebuild), player routing in both sync entry points, status rename +
+  divergence report.
+- `ingest/server.py`: "website clip(s)" message + divergence headline.
+- `ingest/cockpit.html`: `website_count` badge + divergence tooltip.
+- Tests: registries demoted to golden fixtures in `test_issue_260`
+  (page assertions unchanged); `test_issue_231` key rename; new
+  `test_issue_263_website_consistency.py` (12 tests: tracked-vs-untracked,
+  disk fallback, player parse incl. starts-above-0 + gaps, status keys,
+  divergence both directions, read-only status, in-place backfill +
+  idempotence, simulated next-clip add, publish/backfill parity, old-page
+  unchanged, ready definition) and
+  `test_issue_263_website_player_set.py` (10 tests: corrections table,
+  starts-at-0/above-0, correction scoping, fallback label, derived==golden
+  for 252/253 incl. 253-6 exclusion, golden page blocks).
+
+Verification:
+- Live 253: website [2,3,4] git-tracked, page [2,3,4], in_sync, no writes
+  from status or backfill (byte-identical rerun, `git status` clean on both
+  pages). Simulated next-clip add covered by test (git fixture).
+- 252 page unchanged/golden (derived block byte-identical to committed
+  strip). 253-6 (untracked residue) correctly excluded.
+- Suites: deepDive ingest 107 passed + 2 narrative pre-existing failures
+  (re-proved on stashed HEAD); ddma 467 passed + 223-pill/H2-v5
+  pre-existing (re-proved). mdIngest ingest 89 passed (+22 skips:
+  deepDive-only src content) + same 2 narrative; ddma 467 passed + same 2.
+  New 263 tests: 12/12 ddma both repos; 10/10 ingest deepDive (2
+  media-gated skip in mdIngest).
+- Smoke 17/17 both repos. `check_fanout.py`: All pairs in sync.
+
+Not done (user calls after this fix): publish-gating policy for website /
+shutri / Reels; publishing any 253 clip; shutri-side gate.
+Residue left untouched: `ddma/plan.json`, `episodes.json` (+src copies),
+`episode_252/plan.json` (+src), `episode_253/plan.json` (+src),
+`episode_252/plan.meta.json`, `episode_252/storyboards/`,
+`episode_253/` project dir, `src/.../253/clips/253-6.mp4`,
+`ddma/clips/`, `ddma/temp_title_2.png`.
