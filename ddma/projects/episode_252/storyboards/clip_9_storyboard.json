@@ -1,0 +1,396 @@
+{
+  "_rule_engine": {
+    "standard": "H2 fresh-cast: title plus one artifact, stages at sentence boundaries",
+    "theme": "Pure Monochrome Shining White on Black",
+    "no_archetypes": true
+  },
+  "clip_num": 9,
+  "clip_title": "Norm Contagion",
+  "total_duration": 123.55,
+  "design": {
+    "kind": "toc",
+    "title": "Norm Contagion",
+    "equation_text": null,
+    "equation_norm": null,
+    "equation_section": "",
+    "reuse_of": null,
+    "anchor": null,
+    "diagram": null,
+    "stage_text": false,
+    "reports": [
+      "kind-forced: toc",
+      "toc-times: stored design times reused"
+    ],
+    "reason": "kind-forced: toc",
+    "toc_items": [
+      "Sumer Vaid's November 2026",
+      "Tested Completely Solo",
+      "Began Cheating",
+      "Any Gradient Weight",
+      "Plummeted",
+      "Deeply Deeply Sensitive"
+    ],
+    "toc_title": "Norm Contagion",
+    "toc_reveal_times": [
+      0.0,
+      20.09,
+      40.18,
+      60.27,
+      80.37,
+      100.46
+    ],
+    "directive_report": "kind-forced: toc"
+  },
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 20.09,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Sumer Vaid's November 2026",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6,
+        "toc_bright": 0,
+        "toc_visible": 1
+      }
+    },
+    {
+      "start": 20.09,
+      "end": 40.18,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Tested Completely Solo",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6,
+        "toc_bright": 1,
+        "toc_visible": 2
+      }
+    },
+    {
+      "start": 40.18,
+      "end": 60.27,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Began Cheating",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6,
+        "toc_bright": 2,
+        "toc_visible": 3
+      }
+    },
+    {
+      "start": 60.27,
+      "end": 80.37,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Any Gradient Weight",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6,
+        "toc_bright": 3,
+        "toc_visible": 4
+      }
+    },
+    {
+      "start": 80.37,
+      "end": 100.46,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Plummeted",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6,
+        "toc_bright": 4,
+        "toc_visible": 5
+      }
+    },
+    {
+      "start": 100.46,
+      "end": 123.55,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Deeply Deeply Sensitive",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6,
+        "toc_bright": -1,
+        "toc_visible": 6
+      }
+    }
+  ],
+  "stages": [
+    {
+      "start": 0.0,
+      "end": 20.09,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Sumer Vaid's November 2026",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6,
+        "toc_bright": 0,
+        "toc_visible": 1
+      }
+    },
+    {
+      "start": 20.09,
+      "end": 40.18,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Tested Completely Solo",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6,
+        "toc_bright": 1,
+        "toc_visible": 2
+      }
+    },
+    {
+      "start": 40.18,
+      "end": 60.27,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Began Cheating",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6,
+        "toc_bright": 2,
+        "toc_visible": 3
+      }
+    },
+    {
+      "start": 60.27,
+      "end": 80.37,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Any Gradient Weight",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6,
+        "toc_bright": 3,
+        "toc_visible": 4
+      }
+    },
+    {
+      "start": 80.37,
+      "end": 100.46,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Plummeted",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6,
+        "toc_bright": 4,
+        "toc_visible": 5
+      }
+    },
+    {
+      "start": 100.46,
+      "end": 123.55,
+      "kind": "toc",
+      "title": "Norm Contagion",
+      "text": "Deeply Deeply Sensitive",
+      "labels": [
+        "NORM CONTAGION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Sumer Vaid's November 2026",
+          "Tested Completely Solo",
+          "Began Cheating",
+          "Any Gradient Weight",
+          "Plummeted",
+          "Deeply Deeply Sensitive"
+        ],
+        "title": "Norm Contagion",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6,
+        "toc_bright": -1,
+        "toc_visible": 6
+      }
+    }
+  ]
+}

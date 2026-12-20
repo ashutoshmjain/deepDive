@@ -55081,7 +55081,7 @@
     },
     {
         "num": 12,
-        "title": "Gradual Disempowerment",
+        "title": "Lose Control",
         "start": 2076.35,
         "end": 2196.93,
         "duration": 120.58,
@@ -55091,10 +55091,10 @@
         "segments": [
             {
                 "type": "audio",
-                "start": 2076.35,
-                "end": 2085.2,
-                "duration": 8.85,
-                "text": "Clip 13. Gradual disempowerment. Humanity might lose control of the future, not to a rebel AI, but to billions of perfectly obedient ones."
+                "start": 2077.52,
+                "end": 2085.08,
+                "duration": 7.56,
+                "text": "Gradual  disempowerment.  Humanity  might  lose  control  of  the  future,  not  to  a  rebel  AI,  but  to  billions  of  perfectly  obedient  ones."
             },
             {
                 "type": "music",
@@ -55126,8 +55126,9 @@
                 "music_file": "music/deepDive-conclusion.mp3"
             }
         ],
-        "locked": false,
-        "visual_source": "mosaic"
+        "locked": true,
+        "visual_source": "mosaic",
+        "mosaic_run_id": "0d6acc64-9d68-4921-b1f1-498d6a304f46"
     },
     {
         "num": 13,

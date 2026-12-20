@@ -1,0 +1,396 @@
+{
+  "_rule_engine": {
+    "standard": "H2 fresh-cast: title plus one artifact, stages at sentence boundaries",
+    "theme": "Pure Monochrome Shining White on Black",
+    "no_archetypes": true
+  },
+  "clip_num": 10,
+  "clip_title": "AI Darwinian Elolution",
+  "total_duration": 126.33,
+  "design": {
+    "kind": "toc",
+    "title": "AI Darwinian Elolution",
+    "equation_text": null,
+    "equation_norm": null,
+    "equation_section": "",
+    "reuse_of": null,
+    "anchor": null,
+    "diagram": null,
+    "stage_text": false,
+    "reports": [
+      "kind-forced: toc",
+      "toc-times: stored design times reused"
+    ],
+    "reason": "kind-forced: toc",
+    "toc_items": [
+      "Consequential Timescale Economic",
+      "Biological Or Synthetic",
+      "Different Models Competing",
+      "Autonomous Cryptocurrency Wallets",
+      "Population Let's Visualize",
+      "Simulated Consequence Free"
+    ],
+    "toc_title": "AI Darwinian Evolution",
+    "toc_reveal_times": [
+      0.0,
+      20.55,
+      41.11,
+      61.66,
+      82.22,
+      102.77
+    ],
+    "directive_report": "kind-forced: toc"
+  },
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 20.55,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Consequential Timescale Economic",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6,
+        "toc_bright": 0,
+        "toc_visible": 1
+      }
+    },
+    {
+      "start": 20.55,
+      "end": 41.11,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Biological Or Synthetic",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6,
+        "toc_bright": 1,
+        "toc_visible": 2
+      }
+    },
+    {
+      "start": 41.11,
+      "end": 61.66,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Different Models Competing",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6,
+        "toc_bright": 2,
+        "toc_visible": 3
+      }
+    },
+    {
+      "start": 61.66,
+      "end": 82.22,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Autonomous Cryptocurrency Wallets",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6,
+        "toc_bright": 3,
+        "toc_visible": 4
+      }
+    },
+    {
+      "start": 82.22,
+      "end": 102.77,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Population Let's Visualize",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6,
+        "toc_bright": 4,
+        "toc_visible": 5
+      }
+    },
+    {
+      "start": 102.77,
+      "end": 126.33,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Simulated Consequence Free",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6,
+        "toc_bright": -1,
+        "toc_visible": 6
+      }
+    }
+  ],
+  "stages": [
+    {
+      "start": 0.0,
+      "end": 20.55,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Consequential Timescale Economic",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 0.0,
+        "stage_index": 0,
+        "stage_count": 6,
+        "toc_bright": 0,
+        "toc_visible": 1
+      }
+    },
+    {
+      "start": 20.55,
+      "end": 41.11,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Biological Or Synthetic",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 0.2,
+        "stage_index": 1,
+        "stage_count": 6,
+        "toc_bright": 1,
+        "toc_visible": 2
+      }
+    },
+    {
+      "start": 41.11,
+      "end": 61.66,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Different Models Competing",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 0.4,
+        "stage_index": 2,
+        "stage_count": 6,
+        "toc_bright": 2,
+        "toc_visible": 3
+      }
+    },
+    {
+      "start": 61.66,
+      "end": 82.22,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Autonomous Cryptocurrency Wallets",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 0.6,
+        "stage_index": 3,
+        "stage_count": 6,
+        "toc_bright": 3,
+        "toc_visible": 4
+      }
+    },
+    {
+      "start": 82.22,
+      "end": 102.77,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Population Let's Visualize",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 0.8,
+        "stage_index": 4,
+        "stage_count": 6,
+        "toc_bright": 4,
+        "toc_visible": 5
+      }
+    },
+    {
+      "start": 102.77,
+      "end": 126.33,
+      "kind": "toc",
+      "title": "AI Darwinian Elolution",
+      "text": "Simulated Consequence Free",
+      "labels": [
+        "AI DARWINIAN ELOLUTION"
+      ],
+      "archetype": "fresh-toc",
+      "footer_label": "TOC",
+      "visual": {
+        "type": "toc",
+        "items": [
+          "Consequential Timescale Economic",
+          "Biological Or Synthetic",
+          "Different Models Competing",
+          "Autonomous Cryptocurrency Wallets",
+          "Population Let's Visualize",
+          "Simulated Consequence Free"
+        ],
+        "title": "AI Darwinian Evolution",
+        "progress": 1.0,
+        "stage_index": 5,
+        "stage_count": 6,
+        "toc_bright": -1,
+        "toc_visible": 6
+      }
+    }
+  ]
+}
