@@ -38,3 +38,7 @@
 - A (recommended): all three fixes together — root + mapping + visibility.
 - B: precision pin only — "ina" gone, silent partial excision remains.
 - C: immediate excision replacement only, no code — clip fixed, next clip repeats.
+
+## Amendment 2026-12-21 (before builder start): precision cache invalidation
+- ddma/whisper_precision.py CACHE_VERSION "v3-tail-rms-polish"; precision_bounds_for_segment returns disk-cache hit early. 252-13 seg0 cached cut_start 2198.02 already on disk.
+- Builder must bump CACHE_VERSION v3->v4 both repos OR apply pin to cache hits too; test seeding stale cached entry; Build Summary states which. Otherwise manual rerun hits stale cache and "ina" survives despite correct fresh-path code.
