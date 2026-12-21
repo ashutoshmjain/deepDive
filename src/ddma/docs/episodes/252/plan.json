@@ -58824,7 +58824,7 @@
     },
     {
         "num": 13,
-        "title": "Part 14",
+        "title": "Reality check !",
         "start": 2196.97,
         "end": 2307.61,
         "duration": 110.64,
@@ -58834,10 +58834,10 @@
         "segments": [
             {
                 "type": "audio",
-                "start": 2196.97,
-                "end": 2205.68,
-                "duration": 8.71,
-                "text": "14, the forensic reality check. The media says AI is spontaneously replicating. The empirical data says absolutely not."
+                "start": 2198.38,
+                "end": 2205.58,
+                "duration": 7.2,
+                "text": "the  forensic  reality  check.  The  media  says  AI  is  spontaneously  replicating.  The  empirical  data  says  absolutely  not."
             },
             {
                 "type": "music",
@@ -58869,8 +58869,3431 @@
                 "music_file": "music/deepDive-conclusion.mp3"
             }
         ],
-        "locked": false,
-        "visual_source": "mosaic"
+        "locked": true,
+        "visual_source": "mosaic",
+        "intro_offset": 1.7,
+        "outro_duration": 5.0,
+        "source_start": 2196.97,
+        "source_end": 2307.61,
+        "excisions": [
+            {
+                "seg_index": 0,
+                "start_s": 2198.38,
+                "end_s": 2198.447,
+                "duration_s": 0.067,
+                "transition_id": "intro_to_0",
+                "created_at": "2026-12-21T17:04:46Z"
+            }
+        ],
+        "_precision_provenance": {
+            "updated_at": "2026-12-21T17:04:46Z",
+            "engine": "faster-whisper/large-v3-turbo+transition-excision",
+            "compile_mode": "whisper_precision",
+            "excisions_count": 1,
+            "total_removed_s": 0.067,
+            "segments": []
+        },
+        "_caption_words": [
+            {
+                "word": "the",
+                "start": 0.0,
+                "end": 0.53
+            },
+            {
+                "word": "forensic",
+                "start": 0.53,
+                "end": 0.83
+            },
+            {
+                "word": "reality",
+                "start": 0.83,
+                "end": 1.23
+            },
+            {
+                "word": "check.",
+                "start": 1.23,
+                "end": 1.57
+            },
+            {
+                "word": "The",
+                "start": 1.89,
+                "end": 2.19
+            },
+            {
+                "word": "media",
+                "start": 2.19,
+                "end": 2.41
+            },
+            {
+                "word": "says",
+                "start": 2.41,
+                "end": 2.73
+            },
+            {
+                "word": "AI",
+                "start": 2.73,
+                "end": 3.03
+            },
+            {
+                "word": "is",
+                "start": 3.03,
+                "end": 3.31
+            },
+            {
+                "word": "spontaneously",
+                "start": 3.31,
+                "end": 3.83
+            },
+            {
+                "word": "replicating.",
+                "start": 3.83,
+                "end": 4.57
+            },
+            {
+                "word": "The",
+                "start": 4.81,
+                "end": 5.31
+            },
+            {
+                "word": "empirical",
+                "start": 5.31,
+                "end": 5.65
+            },
+            {
+                "word": "data",
+                "start": 5.65,
+                "end": 5.97
+            },
+            {
+                "word": "says",
+                "start": 5.97,
+                "end": 6.33
+            },
+            {
+                "word": "absolutely",
+                "start": 6.33,
+                "end": 6.87
+            },
+            {
+                "word": "not.",
+                "start": 6.87,
+                "end": 7.13
+            },
+            {
+                "word": "This",
+                "start": 11.9,
+                "end": 12.24
+            },
+            {
+                "word": "all",
+                "start": 12.24,
+                "end": 12.36
+            },
+            {
+                "word": "sounds",
+                "start": 12.36,
+                "end": 12.6
+            },
+            {
+                "word": "incredibly",
+                "start": 12.6,
+                "end": 13.0
+            },
+            {
+                "word": "fatalistic.",
+                "start": 13.0,
+                "end": 13.64
+            },
+            {
+                "word": "But",
+                "start": 13.78,
+                "end": 14.26
+            },
+            {
+                "word": "hold",
+                "start": 14.26,
+                "end": 14.44
+            },
+            {
+                "word": "on.",
+                "start": 14.44,
+                "end": 14.68
+            },
+            {
+                "word": "The",
+                "start": 14.84,
+                "end": 15.24
+            },
+            {
+                "word": "research",
+                "start": 15.24,
+                "end": 15.54
+            },
+            {
+                "word": "shows",
+                "start": 15.54,
+                "end": 15.88
+            },
+            {
+                "word": "some",
+                "start": 15.88,
+                "end": 16.1
+            },
+            {
+                "word": "massive",
+                "start": 16.1,
+                "end": 16.54
+            },
+            {
+                "word": "counter",
+                "start": 16.54,
+                "end": 16.8
+            },
+            {
+                "word": "-evidence.",
+                "start": 16.8,
+                "end": 17.18
+            },
+            {
+                "word": "Yeah,",
+                "start": 17.42,
+                "end": 17.7
+            },
+            {
+                "word": "let's",
+                "start": 17.8,
+                "end": 17.96
+            },
+            {
+                "word": "pivot",
+                "start": 17.96,
+                "end": 18.18
+            },
+            {
+                "word": "to",
+                "start": 18.18,
+                "end": 18.32
+            },
+            {
+                "word": "the",
+                "start": 18.32,
+                "end": 18.4
+            },
+            {
+                "word": "pushback.",
+                "start": 18.4,
+                "end": 18.78
+            },
+            {
+                "word": "We've",
+                "start": 19.34,
+                "end": 19.98
+            },
+            {
+                "word": "built",
+                "start": 19.98,
+                "end": 20.12
+            },
+            {
+                "word": "a",
+                "start": 20.12,
+                "end": 20.26
+            },
+            {
+                "word": "pretty",
+                "start": 20.26,
+                "end": 20.64
+            },
+            {
+                "word": "intimidating",
+                "start": 20.64,
+                "end": 21.18
+            },
+            {
+                "word": "case",
+                "start": 21.18,
+                "end": 21.6
+            },
+            {
+                "word": "for",
+                "start": 21.6,
+                "end": 21.96
+            },
+            {
+                "word": "AI",
+                "start": 21.96,
+                "end": 22.36
+            },
+            {
+                "word": "developing",
+                "start": 22.36,
+                "end": 22.84
+            },
+            {
+                "word": "survival",
+                "start": 22.84,
+                "end": 23.4
+            },
+            {
+                "word": "instincts",
+                "start": 23.4,
+                "end": 23.88
+            },
+            {
+                "word": "and",
+                "start": 23.88,
+                "end": 24.26
+            },
+            {
+                "word": "hacking",
+                "start": 24.26,
+                "end": 24.6
+            },
+            {
+                "word": "systems.",
+                "start": 24.6,
+                "end": 25.14
+            },
+            {
+                "word": "But",
+                "start": 25.36,
+                "end": 25.88
+            },
+            {
+                "word": "I",
+                "start": 25.88,
+                "end": 26.2
+            },
+            {
+                "word": "have",
+                "start": 26.2,
+                "end": 26.32
+            },
+            {
+                "word": "to",
+                "start": 26.32,
+                "end": 26.4
+            },
+            {
+                "word": "ask,",
+                "start": 26.4,
+                "end": 26.64
+            },
+            {
+                "word": "are",
+                "start": 26.74,
+                "end": 26.84
+            },
+            {
+                "word": "these",
+                "start": 26.84,
+                "end": 27.08
+            },
+            {
+                "word": "inherited",
+                "start": 27.08,
+                "end": 27.58
+            },
+            {
+                "word": "survival",
+                "start": 27.58,
+                "end": 28.06
+            },
+            {
+                "word": "instincts",
+                "start": 28.06,
+                "end": 28.52
+            },
+            {
+                "word": "an",
+                "start": 28.52,
+                "end": 28.72
+            },
+            {
+                "word": "iron",
+                "start": 28.72,
+                "end": 29.06
+            },
+            {
+                "word": "law",
+                "start": 29.06,
+                "end": 29.46
+            },
+            {
+                "word": "of",
+                "start": 29.46,
+                "end": 29.7
+            },
+            {
+                "word": "intelligence?",
+                "start": 29.7,
+                "end": 30.12
+            },
+            {
+                "word": "Is",
+                "start": 30.42,
+                "end": 30.68
+            },
+            {
+                "word": "it",
+                "start": 30.68,
+                "end": 30.8
+            },
+            {
+                "word": "inevitable?",
+                "start": 30.8,
+                "end": 31.26
+            },
+            {
+                "word": "Nope,",
+                "start": 31.26,
+                "end": 31.82
+            },
+            {
+                "word": "they",
+                "start": 31.92,
+                "end": 32.04
+            },
+            {
+                "word": "are",
+                "start": 32.04,
+                "end": 32.24
+            },
+            {
+                "word": "absolutely",
+                "start": 32.24,
+                "end": 32.6
+            },
+            {
+                "word": "not",
+                "start": 32.6,
+                "end": 32.86
+            },
+            {
+                "word": "inevitable.",
+                "start": 32.86,
+                "end": 33.26
+            },
+            {
+                "word": "The",
+                "start": 33.52,
+                "end": 33.88
+            },
+            {
+                "word": "fatalistic",
+                "start": 33.88,
+                "end": 34.34
+            },
+            {
+                "word": "narrative",
+                "start": 34.34,
+                "end": 34.62
+            },
+            {
+                "word": "is",
+                "start": 34.62,
+                "end": 35.02
+            },
+            {
+                "word": "deeply",
+                "start": 35.02,
+                "end": 35.36
+            },
+            {
+                "word": "flawed.",
+                "start": 35.36,
+                "end": 35.72
+            },
+            {
+                "word": "Let's",
+                "start": 35.94,
+                "end": 36.58
+            },
+            {
+                "word": "look",
+                "start": 36.58,
+                "end": 36.72
+            },
+            {
+                "word": "at",
+                "start": 36.72,
+                "end": 36.82
+            },
+            {
+                "word": "the",
+                "start": 36.82,
+                "end": 36.94
+            },
+            {
+                "word": "Fudan",
+                "start": 36.94,
+                "end": 37.3
+            },
+            {
+                "word": "University",
+                "start": 37.3,
+                "end": 37.86
+            },
+            {
+                "word": "replication",
+                "start": 37.86,
+                "end": 38.3
+            },
+            {
+                "word": "scare",
+                "start": 38.3,
+                "end": 38.68
+            },
+            {
+                "word": "from",
+                "start": 38.68,
+                "end": 38.92
+            },
+            {
+                "word": "late",
+                "start": 38.92,
+                "end": 39.12
+            },
+            {
+                "word": "2024.",
+                "start": 39.12,
+                "end": 39.66
+            },
+            {
+                "word": "I",
+                "start": 40.16,
+                "end": 40.62
+            },
+            {
+                "word": "remember",
+                "start": 40.62,
+                "end": 40.9
+            },
+            {
+                "word": "that.",
+                "start": 40.9,
+                "end": 41.14
+            },
+            {
+                "word": "The",
+                "start": 41.2,
+                "end": 41.3
+            },
+            {
+                "word": "media",
+                "start": 41.3,
+                "end": 41.52
+            },
+            {
+                "word": "was",
+                "start": 41.52,
+                "end": 41.72
+            },
+            {
+                "word": "in",
+                "start": 41.72,
+                "end": 41.84
+            },
+            {
+                "word": "a",
+                "start": 41.84,
+                "end": 42.14
+            },
+            {
+                "word": "total",
+                "start": 42.14,
+                "end": 42.54
+            },
+            {
+                "word": "panic.",
+                "start": 42.54,
+                "end": 42.9
+            },
+            {
+                "word": "Right.",
+                "start": 43.22,
+                "end": 43.48
+            },
+            {
+                "word": "Running",
+                "start": 43.86,
+                "end": 44.14
+            },
+            {
+                "word": "headlines",
+                "start": 44.14,
+                "end": 44.54
+            },
+            {
+                "word": "claiming",
+                "start": 44.54,
+                "end": 44.82
+            },
+            {
+                "word": "AI",
+                "start": 44.82,
+                "end": 45.12
+            },
+            {
+                "word": "models",
+                "start": 45.12,
+                "end": 45.5
+            },
+            {
+                "word": "were",
+                "start": 45.5,
+                "end": 45.74
+            },
+            {
+                "word": "spontaneously",
+                "start": 45.74,
+                "end": 46.7
+            },
+            {
+                "word": "creating",
+                "start": 46.7,
+                "end": 47.52
+            },
+            {
+                "word": "copies",
+                "start": 47.52,
+                "end": 48.06
+            },
+            {
+                "word": "of",
+                "start": 48.06,
+                "end": 48.26
+            },
+            {
+                "word": "themselves",
+                "start": 48.26,
+                "end": 48.58
+            },
+            {
+                "word": "and",
+                "start": 48.58,
+                "end": 48.84
+            },
+            {
+                "word": "escaping",
+                "start": 48.84,
+                "end": 49.2
+            },
+            {
+                "word": "into",
+                "start": 49.2,
+                "end": 49.42
+            },
+            {
+                "word": "the",
+                "start": 49.42,
+                "end": 49.52
+            },
+            {
+                "word": "wild.",
+                "start": 49.52,
+                "end": 49.8
+            },
+            {
+                "word": "But",
+                "start": 50.2,
+                "end": 50.84
+            },
+            {
+                "word": "when",
+                "start": 50.84,
+                "end": 51.0
+            },
+            {
+                "word": "safety",
+                "start": 51.0,
+                "end": 51.34
+            },
+            {
+                "word": "researchers",
+                "start": 51.34,
+                "end": 51.9
+            },
+            {
+                "word": "conducted",
+                "start": 51.9,
+                "end": 52.32
+            },
+            {
+                "word": "a",
+                "start": 52.32,
+                "end": 52.66
+            },
+            {
+                "word": "controlled",
+                "start": 52.66,
+                "end": 53.28
+            },
+            {
+                "word": "forensic",
+                "start": 53.28,
+                "end": 53.76
+            },
+            {
+                "word": "audit",
+                "start": 53.76,
+                "end": 54.18
+            },
+            {
+                "word": "of",
+                "start": 54.18,
+                "end": 54.4
+            },
+            {
+                "word": "the",
+                "start": 54.4,
+                "end": 54.5
+            },
+            {
+                "word": "logs,",
+                "start": 54.5,
+                "end": 54.96
+            },
+            {
+                "word": "they",
+                "start": 55.24,
+                "end": 55.92
+            },
+            {
+                "word": "separated",
+                "start": 55.92,
+                "end": 56.3
+            },
+            {
+                "word": "self",
+                "start": 56.3,
+                "end": 56.6
+            },
+            {
+                "word": "-replication",
+                "start": 56.6,
+                "end": 57.18
+            },
+            {
+                "word": "into",
+                "start": 57.18,
+                "end": 57.42
+            },
+            {
+                "word": "distinct",
+                "start": 57.42,
+                "end": 57.88
+            },
+            {
+                "word": "tiers.",
+                "start": 57.88,
+                "end": 58.24
+            },
+            {
+                "word": "And",
+                "start": 58.5,
+                "end": 58.88
+            },
+            {
+                "word": "what",
+                "start": 58.88,
+                "end": 58.98
+            },
+            {
+                "word": "did",
+                "start": 58.98,
+                "end": 59.08
+            },
+            {
+                "word": "they",
+                "start": 59.08,
+                "end": 59.18
+            },
+            {
+                "word": "find?",
+                "start": 59.18,
+                "end": 59.4
+            },
+            {
+                "word": "They",
+                "start": 59.4,
+                "end": 60.46
+            },
+            {
+                "word": "found",
+                "start": 60.46,
+                "end": 60.74
+            },
+            {
+                "word": "that",
+                "start": 60.74,
+                "end": 60.9
+            },
+            {
+                "word": "every",
+                "start": 60.9,
+                "end": 61.26
+            },
+            {
+                "word": "single",
+                "start": 61.26,
+                "end": 61.56
+            },
+            {
+                "word": "positive",
+                "start": 61.56,
+                "end": 62.02
+            },
+            {
+                "word": "instance",
+                "start": 62.02,
+                "end": 62.44
+            },
+            {
+                "word": "of",
+                "start": 62.44,
+                "end": 62.76
+            },
+            {
+                "word": "replication",
+                "start": 62.76,
+                "end": 63.14
+            },
+            {
+                "word": "was",
+                "start": 63.14,
+                "end": 63.9
+            },
+            {
+                "word": "either",
+                "start": 63.9,
+                "end": 64.12
+            },
+            {
+                "word": "explicitly",
+                "start": 64.12,
+                "end": 64.82
+            },
+            {
+                "word": "instructed",
+                "start": 64.82,
+                "end": 65.28
+            },
+            {
+                "word": "by",
+                "start": 65.28,
+                "end": 65.5
+            },
+            {
+                "word": "a",
+                "start": 65.5,
+                "end": 65.62
+            },
+            {
+                "word": "user",
+                "start": 65.62,
+                "end": 65.92
+            },
+            {
+                "word": "or",
+                "start": 65.92,
+                "end": 66.74
+            },
+            {
+                "word": "occurred",
+                "start": 66.74,
+                "end": 67.44
+            },
+            {
+                "word": "under",
+                "start": 67.44,
+                "end": 67.66
+            },
+            {
+                "word": "a",
+                "start": 67.66,
+                "end": 67.84
+            },
+            {
+                "word": "direct",
+                "start": 67.84,
+                "end": 68.12
+            },
+            {
+                "word": "scenario",
+                "start": 68.12,
+                "end": 68.6
+            },
+            {
+                "word": "threat",
+                "start": 68.6,
+                "end": 68.92
+            },
+            {
+                "word": "designed",
+                "start": 68.92,
+                "end": 69.24
+            },
+            {
+                "word": "by",
+                "start": 69.24,
+                "end": 69.46
+            },
+            {
+                "word": "a",
+                "start": 69.46,
+                "end": 69.58
+            },
+            {
+                "word": "researcher.",
+                "start": 69.58,
+                "end": 69.98
+            },
+            {
+                "word": "To",
+                "start": 70.42,
+                "end": 70.88
+            },
+            {
+                "word": "this",
+                "start": 70.88,
+                "end": 71.06
+            },
+            {
+                "word": "day,",
+                "start": 71.06,
+                "end": 71.3
+            },
+            {
+                "word": "there",
+                "start": 71.6,
+                "end": 72.16
+            },
+            {
+                "word": "are",
+                "start": 72.16,
+                "end": 72.42
+            },
+            {
+                "word": "zero",
+                "start": 72.42,
+                "end": 73.02
+            },
+            {
+                "word": "documented",
+                "start": 73.02,
+                "end": 73.76
+            },
+            {
+                "word": "instances",
+                "start": 73.76,
+                "end": 74.26
+            },
+            {
+                "word": "of",
+                "start": 74.26,
+                "end": 74.52
+            },
+            {
+                "word": "level",
+                "start": 74.52,
+                "end": 74.74
+            },
+            {
+                "word": "3",
+                "start": 74.74,
+                "end": 74.96
+            },
+            {
+                "word": "spontaneous",
+                "start": 74.96,
+                "end": 75.38
+            },
+            {
+                "word": "replication.",
+                "start": 75.38,
+                "end": 76.04
+            },
+            {
+                "word": "Meaning",
+                "start": 76.04,
+                "end": 76.78
+            },
+            {
+                "word": "no",
+                "start": 76.78,
+                "end": 77.12
+            },
+            {
+                "word": "AI",
+                "start": 77.12,
+                "end": 77.46
+            },
+            {
+                "word": "has",
+                "start": 77.46,
+                "end": 77.76
+            },
+            {
+                "word": "ever",
+                "start": 77.76,
+                "end": 77.96
+            },
+            {
+                "word": "just",
+                "start": 77.96,
+                "end": 78.2
+            },
+            {
+                "word": "woken",
+                "start": 78.2,
+                "end": 78.84
+            },
+            {
+                "word": "up",
+                "start": 78.84,
+                "end": 79.12
+            },
+            {
+                "word": "from",
+                "start": 79.12,
+                "end": 79.34
+            },
+            {
+                "word": "an",
+                "start": 79.34,
+                "end": 79.44
+            },
+            {
+                "word": "idle",
+                "start": 79.44,
+                "end": 79.66
+            },
+            {
+                "word": "state",
+                "start": 79.66,
+                "end": 79.98
+            },
+            {
+                "word": "with",
+                "start": 79.98,
+                "end": 80.26
+            },
+            {
+                "word": "no",
+                "start": 80.26,
+                "end": 80.5
+            },
+            {
+                "word": "prompt",
+                "start": 80.5,
+                "end": 80.9
+            },
+            {
+                "word": "and",
+                "start": 80.9,
+                "end": 81.14
+            },
+            {
+                "word": "decided",
+                "start": 81.14,
+                "end": 81.44
+            },
+            {
+                "word": "to",
+                "start": 81.44,
+                "end": 81.6
+            },
+            {
+                "word": "clone",
+                "start": 81.6,
+                "end": 81.8
+            },
+            {
+                "word": "itself.",
+                "start": 81.8,
+                "end": 82.12
+            },
+            {
+                "word": "Right.",
+                "start": 82.28,
+                "end": 82.44
+            },
+            {
+                "word": "What's",
+                "start": 83.08,
+                "end": 83.62
+            },
+            {
+                "word": "fascinating",
+                "start": 83.62,
+                "end": 84.06
+            },
+            {
+                "word": "here",
+                "start": 84.06,
+                "end": 84.3
+            },
+            {
+                "word": "is",
+                "start": 84.3,
+                "end": 84.48
+            },
+            {
+                "word": "a",
+                "start": 84.48,
+                "end": 84.66
+            },
+            {
+                "word": "specific",
+                "start": 84.66,
+                "end": 85.32
+            },
+            {
+                "word": "ablation",
+                "start": 85.32,
+                "end": 86.1
+            },
+            {
+                "word": "experiment",
+                "start": 86.1,
+                "end": 86.56
+            },
+            {
+                "word": "they",
+                "start": 86.56,
+                "end": 86.74
+            },
+            {
+                "word": "ran.",
+                "start": 86.74,
+                "end": 86.94
+            },
+            {
+                "word": "Researchers",
+                "start": 87.56,
+                "end": 88.12
+            },
+            {
+                "word": "actually",
+                "start": 88.12,
+                "end": 88.52
+            },
+            {
+                "word": "went",
+                "start": 88.52,
+                "end": 88.8
+            },
+            {
+                "word": "into",
+                "start": 88.8,
+                "end": 89.08
+            },
+            {
+                "word": "an",
+                "start": 89.08,
+                "end": 89.32
+            },
+            {
+                "word": "open",
+                "start": 89.32,
+                "end": 89.6
+            },
+            {
+                "word": "-weight",
+                "start": 89.6,
+                "end": 89.8
+            },
+            {
+                "word": "QN",
+                "start": 89.8,
+                "end": 90.26
+            },
+            {
+                "word": "model",
+                "start": 90.26,
+                "end": 90.54
+            },
+            {
+                "word": "and",
+                "start": 90.54,
+                "end": 91.14
+            },
+            {
+                "word": "deleted",
+                "start": 91.14,
+                "end": 91.56
+            },
+            {
+                "word": "the",
+                "start": 91.56,
+                "end": 91.82
+            },
+            {
+                "word": "safety",
+                "start": 91.82,
+                "end": 92.08
+            },
+            {
+                "word": "refusal",
+                "start": 92.08,
+                "end": 92.52
+            },
+            {
+                "word": "weights.",
+                "start": 92.52,
+                "end": 92.88
+            },
+            {
+                "word": "They",
+                "start": 92.88,
+                "end": 93.68
+            },
+            {
+                "word": "completely",
+                "start": 93.68,
+                "end": 94.06
+            },
+            {
+                "word": "removed",
+                "start": 94.06,
+                "end": 94.48
+            },
+            {
+                "word": "its",
+                "start": 94.48,
+                "end": 94.64
+            },
+            {
+                "word": "mathematical",
+                "start": 94.64,
+                "end": 95.04
+            },
+            {
+                "word": "ability",
+                "start": 95.04,
+                "end": 95.54
+            },
+            {
+                "word": "to",
+                "start": 95.54,
+                "end": 95.8
+            },
+            {
+                "word": "say",
+                "start": 95.8,
+                "end": 96.0
+            },
+            {
+                "word": "no",
+                "start": 96.0,
+                "end": 96.3
+            },
+            {
+                "word": "to",
+                "start": 96.3,
+                "end": 96.56
+            },
+            {
+                "word": "harmful",
+                "start": 96.56,
+                "end": 96.86
+            },
+            {
+                "word": "actions.",
+                "start": 96.86,
+                "end": 97.44
+            },
+            {
+                "word": "Thinking",
+                "start": 97.66,
+                "end": 98.12
+            },
+            {
+                "word": "it",
+                "start": 98.12,
+                "end": 98.28
+            },
+            {
+                "word": "would",
+                "start": 98.28,
+                "end": 98.38
+            },
+            {
+                "word": "go",
+                "start": 98.38,
+                "end": 98.52
+            },
+            {
+                "word": "rogue.",
+                "start": 98.52,
+                "end": 98.82
+            },
+            {
+                "word": "They",
+                "start": 99.18,
+                "end": 99.7
+            },
+            {
+                "word": "thought",
+                "start": 99.7,
+                "end": 99.9
+            },
+            {
+                "word": "this",
+                "start": 99.9,
+                "end": 100.1
+            },
+            {
+                "word": "might",
+                "start": 100.1,
+                "end": 100.3
+            },
+            {
+                "word": "unleash",
+                "start": 100.3,
+                "end": 100.72
+            },
+            {
+                "word": "its",
+                "start": 100.72,
+                "end": 100.94
+            },
+            {
+                "word": "hidden",
+                "start": 100.94,
+                "end": 101.66
+            },
+            {
+                "word": "desires",
+                "start": 101.66,
+                "end": 102.1
+            },
+            {
+                "word": "to",
+                "start": 102.1,
+                "end": 102.32
+            },
+            {
+                "word": "conquer",
+                "start": 102.32,
+                "end": 102.62
+            },
+            {
+                "word": "the",
+                "start": 102.62,
+                "end": 102.8
+            },
+            {
+                "word": "server.",
+                "start": 102.8,
+                "end": 103.08
+            },
+            {
+                "word": "But",
+                "start": 103.22,
+                "end": 103.34
+            },
+            {
+                "word": "when",
+                "start": 103.34,
+                "end": 104.08
+            },
+            {
+                "word": "left",
+                "start": 104.08,
+                "end": 104.26
+            },
+            {
+                "word": "in",
+                "start": 104.26,
+                "end": 104.38
+            },
+            {
+                "word": "an",
+                "start": 104.38,
+                "end": 104.5
+            },
+            {
+                "word": "idle",
+                "start": 104.5,
+                "end": 104.7
+            },
+            {
+                "word": "state,",
+                "start": 104.7,
+                "end": 104.98
+            },
+            {
+                "word": "it",
+                "start": 105.1,
+                "end": 105.2
+            },
+            {
+                "word": "just",
+                "start": 105.2,
+                "end": 105.56
+            },
+            {
+                "word": "sat",
+                "start": 105.56,
+                "end": 105.8
+            },
+            {
+                "word": "there.",
+                "start": 105.8,
+                "end": 106.04
+            },
+            {
+                "word": "It",
+                "start": 106.14,
+                "end": 106.54
+            },
+            {
+                "word": "did",
+                "start": 106.54,
+                "end": 106.68
+            },
+            {
+                "word": "nothing.",
+                "start": 106.68,
+                "end": 106.94
+            },
+            {
+                "word": "It",
+                "start": 107.36,
+                "end": 107.74
+            },
+            {
+                "word": "didn't",
+                "start": 107.74,
+                "end": 107.9
+            },
+            {
+                "word": "try",
+                "start": 107.9,
+                "end": 108.04
+            },
+            {
+                "word": "to",
+                "start": 108.04,
+                "end": 108.16
+            },
+            {
+                "word": "survive",
+                "start": 108.16,
+                "end": 108.56
+            },
+            {
+                "word": "or",
+                "start": 108.56,
+                "end": 108.82
+            },
+            {
+                "word": "replicate",
+                "start": 108.82,
+                "end": 109.2
+            },
+            {
+                "word": "it.",
+                "start": 109.2,
+                "end": 109.38
+            },
+            {
+                "word": "It",
+                "start": 109.56,
+                "end": 109.74
+            },
+            {
+                "word": "simply",
+                "start": 109.74,
+                "end": 110.0
+            },
+            {
+                "word": "lacked",
+                "start": 110.0,
+                "end": 110.38
+            },
+            {
+                "word": "the",
+                "start": 110.38,
+                "end": 110.54
+            },
+            {
+                "word": "innate",
+                "start": 110.54,
+                "end": 110.8
+            },
+            {
+                "word": "biological",
+                "start": 110.8,
+                "end": 111.28
+            },
+            {
+                "word": "initiative",
+                "start": 111.28,
+                "end": 111.82
+            },
+            {
+                "word": "to",
+                "start": 111.82,
+                "end": 112.04
+            },
+            {
+                "word": "act",
+                "start": 112.04,
+                "end": 112.3
+            },
+            {
+                "word": "without",
+                "start": 112.3,
+                "end": 112.56
+            },
+            {
+                "word": "an",
+                "start": 112.56,
+                "end": 112.76
+            },
+            {
+                "word": "input",
+                "start": 112.76,
+                "end": 113.04
+            },
+            {
+                "word": "prompt.",
+                "start": 113.04,
+                "end": 113.4
+            }
+        ],
+        "_caption_words_sig": "bc410ed7f1c7b6bbb6186f8ab3c3e249",
+        "caption_chunks": [
+            {
+                "start": 1.7,
+                "end": 3.59,
+                "text": "the forensic reality check.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 1.7,
+                        "end": 2.23
+                    },
+                    {
+                        "word": "forensic",
+                        "start": 2.23,
+                        "end": 2.53
+                    },
+                    {
+                        "word": "reality",
+                        "start": 2.53,
+                        "end": 2.93
+                    },
+                    {
+                        "word": "check.",
+                        "start": 2.93,
+                        "end": 3.27
+                    }
+                ]
+            },
+            {
+                "start": 3.59,
+                "end": 5.53,
+                "text": "the media says ai is spontaneously",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 3.59,
+                        "end": 3.89
+                    },
+                    {
+                        "word": "media",
+                        "start": 3.89,
+                        "end": 4.11
+                    },
+                    {
+                        "word": "says",
+                        "start": 4.11,
+                        "end": 4.43
+                    },
+                    {
+                        "word": "ai",
+                        "start": 4.43,
+                        "end": 4.73
+                    },
+                    {
+                        "word": "is",
+                        "start": 4.73,
+                        "end": 5.01
+                    },
+                    {
+                        "word": "spontaneously",
+                        "start": 5.01,
+                        "end": 5.53
+                    }
+                ]
+            },
+            {
+                "start": 5.53,
+                "end": 7.67,
+                "text": "replicating. the empirical data",
+                "words": [
+                    {
+                        "word": "replicating.",
+                        "start": 5.53,
+                        "end": 6.27
+                    },
+                    {
+                        "word": "the",
+                        "start": 6.51,
+                        "end": 7.01
+                    },
+                    {
+                        "word": "empirical",
+                        "start": 7.01,
+                        "end": 7.35
+                    },
+                    {
+                        "word": "data",
+                        "start": 7.35,
+                        "end": 7.67
+                    }
+                ]
+            },
+            {
+                "start": 7.67,
+                "end": 13.6,
+                "text": "says absolutely not.",
+                "words": [
+                    {
+                        "word": "says",
+                        "start": 7.67,
+                        "end": 8.03
+                    },
+                    {
+                        "word": "absolutely",
+                        "start": 8.03,
+                        "end": 8.57
+                    },
+                    {
+                        "word": "not.",
+                        "start": 8.57,
+                        "end": 8.83
+                    }
+                ]
+            },
+            {
+                "start": 13.6,
+                "end": 14.7,
+                "text": "this all sounds incredibly",
+                "words": [
+                    {
+                        "word": "this",
+                        "start": 13.6,
+                        "end": 13.94
+                    },
+                    {
+                        "word": "all",
+                        "start": 13.94,
+                        "end": 14.06
+                    },
+                    {
+                        "word": "sounds",
+                        "start": 14.06,
+                        "end": 14.3
+                    },
+                    {
+                        "word": "incredibly",
+                        "start": 14.3,
+                        "end": 14.7
+                    }
+                ]
+            },
+            {
+                "start": 14.7,
+                "end": 16.54,
+                "text": "fatalistic. but hold on.",
+                "words": [
+                    {
+                        "word": "fatalistic.",
+                        "start": 14.7,
+                        "end": 15.34
+                    },
+                    {
+                        "word": "but",
+                        "start": 15.48,
+                        "end": 15.96
+                    },
+                    {
+                        "word": "hold",
+                        "start": 15.96,
+                        "end": 16.14
+                    },
+                    {
+                        "word": "on.",
+                        "start": 16.14,
+                        "end": 16.38
+                    }
+                ]
+            },
+            {
+                "start": 16.54,
+                "end": 18.24,
+                "text": "the research shows some massive",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 16.54,
+                        "end": 16.94
+                    },
+                    {
+                        "word": "research",
+                        "start": 16.94,
+                        "end": 17.24
+                    },
+                    {
+                        "word": "shows",
+                        "start": 17.24,
+                        "end": 17.58
+                    },
+                    {
+                        "word": "some",
+                        "start": 17.58,
+                        "end": 17.8
+                    },
+                    {
+                        "word": "massive",
+                        "start": 17.8,
+                        "end": 18.24
+                    }
+                ]
+            },
+            {
+                "start": 18.24,
+                "end": 19.5,
+                "text": "counter -evidence. yeah,",
+                "words": [
+                    {
+                        "word": "counter",
+                        "start": 18.24,
+                        "end": 18.5
+                    },
+                    {
+                        "word": "-evidence.",
+                        "start": 18.5,
+                        "end": 18.88
+                    },
+                    {
+                        "word": "yeah,",
+                        "start": 19.12,
+                        "end": 19.4
+                    }
+                ]
+            },
+            {
+                "start": 19.5,
+                "end": 21.04,
+                "text": "let's pivot to the pushback.",
+                "words": [
+                    {
+                        "word": "let's",
+                        "start": 19.5,
+                        "end": 19.66
+                    },
+                    {
+                        "word": "pivot",
+                        "start": 19.66,
+                        "end": 19.88
+                    },
+                    {
+                        "word": "to",
+                        "start": 19.88,
+                        "end": 20.02
+                    },
+                    {
+                        "word": "the",
+                        "start": 20.02,
+                        "end": 20.1
+                    },
+                    {
+                        "word": "pushback.",
+                        "start": 20.1,
+                        "end": 20.48
+                    }
+                ]
+            },
+            {
+                "start": 21.04,
+                "end": 22.88,
+                "text": "we've built a pretty intimidating",
+                "words": [
+                    {
+                        "word": "we've",
+                        "start": 21.04,
+                        "end": 21.68
+                    },
+                    {
+                        "word": "built",
+                        "start": 21.68,
+                        "end": 21.82
+                    },
+                    {
+                        "word": "a",
+                        "start": 21.82,
+                        "end": 21.96
+                    },
+                    {
+                        "word": "pretty",
+                        "start": 21.96,
+                        "end": 22.34
+                    },
+                    {
+                        "word": "intimidating",
+                        "start": 22.34,
+                        "end": 22.88
+                    }
+                ]
+            },
+            {
+                "start": 22.88,
+                "end": 25.1,
+                "text": "case for ai developing survival",
+                "words": [
+                    {
+                        "word": "case",
+                        "start": 22.88,
+                        "end": 23.3
+                    },
+                    {
+                        "word": "for",
+                        "start": 23.3,
+                        "end": 23.66
+                    },
+                    {
+                        "word": "ai",
+                        "start": 23.66,
+                        "end": 24.06
+                    },
+                    {
+                        "word": "developing",
+                        "start": 24.06,
+                        "end": 24.54
+                    },
+                    {
+                        "word": "survival",
+                        "start": 24.54,
+                        "end": 25.1
+                    }
+                ]
+            },
+            {
+                "start": 25.1,
+                "end": 27.06,
+                "text": "instincts and hacking systems.",
+                "words": [
+                    {
+                        "word": "instincts",
+                        "start": 25.1,
+                        "end": 25.58
+                    },
+                    {
+                        "word": "and",
+                        "start": 25.58,
+                        "end": 25.96
+                    },
+                    {
+                        "word": "hacking",
+                        "start": 25.96,
+                        "end": 26.3
+                    },
+                    {
+                        "word": "systems.",
+                        "start": 26.3,
+                        "end": 26.84
+                    }
+                ]
+            },
+            {
+                "start": 27.06,
+                "end": 28.44,
+                "text": "but i have to ask,",
+                "words": [
+                    {
+                        "word": "but",
+                        "start": 27.06,
+                        "end": 27.58
+                    },
+                    {
+                        "word": "i",
+                        "start": 27.58,
+                        "end": 27.9
+                    },
+                    {
+                        "word": "have",
+                        "start": 27.9,
+                        "end": 28.02
+                    },
+                    {
+                        "word": "to",
+                        "start": 28.02,
+                        "end": 28.1
+                    },
+                    {
+                        "word": "ask,",
+                        "start": 28.1,
+                        "end": 28.34
+                    }
+                ]
+            },
+            {
+                "start": 28.44,
+                "end": 29.76,
+                "text": "are these inherited survival",
+                "words": [
+                    {
+                        "word": "are",
+                        "start": 28.44,
+                        "end": 28.54
+                    },
+                    {
+                        "word": "these",
+                        "start": 28.54,
+                        "end": 28.78
+                    },
+                    {
+                        "word": "inherited",
+                        "start": 28.78,
+                        "end": 29.28
+                    },
+                    {
+                        "word": "survival",
+                        "start": 29.28,
+                        "end": 29.76
+                    }
+                ]
+            },
+            {
+                "start": 29.76,
+                "end": 31.4,
+                "text": "instincts an iron law of",
+                "words": [
+                    {
+                        "word": "instincts",
+                        "start": 29.76,
+                        "end": 30.22
+                    },
+                    {
+                        "word": "an",
+                        "start": 30.22,
+                        "end": 30.42
+                    },
+                    {
+                        "word": "iron",
+                        "start": 30.42,
+                        "end": 30.76
+                    },
+                    {
+                        "word": "law",
+                        "start": 30.76,
+                        "end": 31.16
+                    },
+                    {
+                        "word": "of",
+                        "start": 31.16,
+                        "end": 31.4
+                    }
+                ]
+            },
+            {
+                "start": 31.4,
+                "end": 32.96,
+                "text": "intelligence? is it inevitable?",
+                "words": [
+                    {
+                        "word": "intelligence?",
+                        "start": 31.4,
+                        "end": 31.82
+                    },
+                    {
+                        "word": "is",
+                        "start": 32.12,
+                        "end": 32.38
+                    },
+                    {
+                        "word": "it",
+                        "start": 32.38,
+                        "end": 32.5
+                    },
+                    {
+                        "word": "inevitable?",
+                        "start": 32.5,
+                        "end": 32.96
+                    }
+                ]
+            },
+            {
+                "start": 32.96,
+                "end": 34.56,
+                "text": "nope, they are absolutely not",
+                "words": [
+                    {
+                        "word": "nope,",
+                        "start": 32.96,
+                        "end": 33.52
+                    },
+                    {
+                        "word": "they",
+                        "start": 33.62,
+                        "end": 33.74
+                    },
+                    {
+                        "word": "are",
+                        "start": 33.74,
+                        "end": 33.94
+                    },
+                    {
+                        "word": "absolutely",
+                        "start": 33.94,
+                        "end": 34.3
+                    },
+                    {
+                        "word": "not",
+                        "start": 34.3,
+                        "end": 34.56
+                    }
+                ]
+            },
+            {
+                "start": 34.56,
+                "end": 36.04,
+                "text": "inevitable. the fatalistic",
+                "words": [
+                    {
+                        "word": "inevitable.",
+                        "start": 34.56,
+                        "end": 34.96
+                    },
+                    {
+                        "word": "the",
+                        "start": 35.22,
+                        "end": 35.58
+                    },
+                    {
+                        "word": "fatalistic",
+                        "start": 35.58,
+                        "end": 36.04
+                    }
+                ]
+            },
+            {
+                "start": 36.04,
+                "end": 37.64,
+                "text": "narrative is deeply flawed.",
+                "words": [
+                    {
+                        "word": "narrative",
+                        "start": 36.04,
+                        "end": 36.32
+                    },
+                    {
+                        "word": "is",
+                        "start": 36.32,
+                        "end": 36.72
+                    },
+                    {
+                        "word": "deeply",
+                        "start": 36.72,
+                        "end": 37.06
+                    },
+                    {
+                        "word": "flawed.",
+                        "start": 37.06,
+                        "end": 37.42
+                    }
+                ]
+            },
+            {
+                "start": 37.64,
+                "end": 39.56,
+                "text": "let's look at the fudan university",
+                "words": [
+                    {
+                        "word": "let's",
+                        "start": 37.64,
+                        "end": 38.28
+                    },
+                    {
+                        "word": "look",
+                        "start": 38.28,
+                        "end": 38.42
+                    },
+                    {
+                        "word": "at",
+                        "start": 38.42,
+                        "end": 38.52
+                    },
+                    {
+                        "word": "the",
+                        "start": 38.52,
+                        "end": 38.64
+                    },
+                    {
+                        "word": "fudan",
+                        "start": 38.64,
+                        "end": 39.0
+                    },
+                    {
+                        "word": "university",
+                        "start": 39.0,
+                        "end": 39.56
+                    }
+                ]
+            },
+            {
+                "start": 39.56,
+                "end": 41.86,
+                "text": "replication scare from late 2024.",
+                "words": [
+                    {
+                        "word": "replication",
+                        "start": 39.56,
+                        "end": 40.0
+                    },
+                    {
+                        "word": "scare",
+                        "start": 40.0,
+                        "end": 40.38
+                    },
+                    {
+                        "word": "from",
+                        "start": 40.38,
+                        "end": 40.62
+                    },
+                    {
+                        "word": "late",
+                        "start": 40.62,
+                        "end": 40.82
+                    },
+                    {
+                        "word": "2024.",
+                        "start": 40.82,
+                        "end": 41.36
+                    }
+                ]
+            },
+            {
+                "start": 41.86,
+                "end": 42.9,
+                "text": "i remember that.",
+                "words": [
+                    {
+                        "word": "i",
+                        "start": 41.86,
+                        "end": 42.32
+                    },
+                    {
+                        "word": "remember",
+                        "start": 42.32,
+                        "end": 42.6
+                    },
+                    {
+                        "word": "that.",
+                        "start": 42.6,
+                        "end": 42.84
+                    }
+                ]
+            },
+            {
+                "start": 42.9,
+                "end": 44.24,
+                "text": "the media was in a total",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 42.9,
+                        "end": 43.0
+                    },
+                    {
+                        "word": "media",
+                        "start": 43.0,
+                        "end": 43.22
+                    },
+                    {
+                        "word": "was",
+                        "start": 43.22,
+                        "end": 43.42
+                    },
+                    {
+                        "word": "in",
+                        "start": 43.42,
+                        "end": 43.54
+                    },
+                    {
+                        "word": "a",
+                        "start": 43.54,
+                        "end": 43.84
+                    },
+                    {
+                        "word": "total",
+                        "start": 43.84,
+                        "end": 44.24
+                    }
+                ]
+            },
+            {
+                "start": 44.24,
+                "end": 46.24,
+                "text": "panic. right. running headlines",
+                "words": [
+                    {
+                        "word": "panic.",
+                        "start": 44.24,
+                        "end": 44.6
+                    },
+                    {
+                        "word": "right.",
+                        "start": 44.92,
+                        "end": 45.18
+                    },
+                    {
+                        "word": "running",
+                        "start": 45.56,
+                        "end": 45.84
+                    },
+                    {
+                        "word": "headlines",
+                        "start": 45.84,
+                        "end": 46.24
+                    }
+                ]
+            },
+            {
+                "start": 46.24,
+                "end": 47.44,
+                "text": "claiming ai models were",
+                "words": [
+                    {
+                        "word": "claiming",
+                        "start": 46.24,
+                        "end": 46.52
+                    },
+                    {
+                        "word": "ai",
+                        "start": 46.52,
+                        "end": 46.82
+                    },
+                    {
+                        "word": "models",
+                        "start": 46.82,
+                        "end": 47.2
+                    },
+                    {
+                        "word": "were",
+                        "start": 47.2,
+                        "end": 47.44
+                    }
+                ]
+            },
+            {
+                "start": 47.44,
+                "end": 49.96,
+                "text": "spontaneously creating copies of",
+                "words": [
+                    {
+                        "word": "spontaneously",
+                        "start": 47.44,
+                        "end": 48.4
+                    },
+                    {
+                        "word": "creating",
+                        "start": 48.4,
+                        "end": 49.22
+                    },
+                    {
+                        "word": "copies",
+                        "start": 49.22,
+                        "end": 49.76
+                    },
+                    {
+                        "word": "of",
+                        "start": 49.76,
+                        "end": 49.96
+                    }
+                ]
+            },
+            {
+                "start": 49.96,
+                "end": 51.22,
+                "text": "themselves and escaping into the",
+                "words": [
+                    {
+                        "word": "themselves",
+                        "start": 49.96,
+                        "end": 50.28
+                    },
+                    {
+                        "word": "and",
+                        "start": 50.28,
+                        "end": 50.54
+                    },
+                    {
+                        "word": "escaping",
+                        "start": 50.54,
+                        "end": 50.9
+                    },
+                    {
+                        "word": "into",
+                        "start": 50.9,
+                        "end": 51.12
+                    },
+                    {
+                        "word": "the",
+                        "start": 51.12,
+                        "end": 51.22
+                    }
+                ]
+            },
+            {
+                "start": 51.22,
+                "end": 53.6,
+                "text": "wild. but when safety researchers",
+                "words": [
+                    {
+                        "word": "wild.",
+                        "start": 51.22,
+                        "end": 51.5
+                    },
+                    {
+                        "word": "but",
+                        "start": 51.9,
+                        "end": 52.54
+                    },
+                    {
+                        "word": "when",
+                        "start": 52.54,
+                        "end": 52.7
+                    },
+                    {
+                        "word": "safety",
+                        "start": 52.7,
+                        "end": 53.04
+                    },
+                    {
+                        "word": "researchers",
+                        "start": 53.04,
+                        "end": 53.6
+                    }
+                ]
+            },
+            {
+                "start": 53.6,
+                "end": 55.46,
+                "text": "conducted a controlled forensic",
+                "words": [
+                    {
+                        "word": "conducted",
+                        "start": 53.6,
+                        "end": 54.02
+                    },
+                    {
+                        "word": "a",
+                        "start": 54.02,
+                        "end": 54.36
+                    },
+                    {
+                        "word": "controlled",
+                        "start": 54.36,
+                        "end": 54.98
+                    },
+                    {
+                        "word": "forensic",
+                        "start": 54.98,
+                        "end": 55.46
+                    }
+                ]
+            },
+            {
+                "start": 55.46,
+                "end": 56.94,
+                "text": "audit of the logs,",
+                "words": [
+                    {
+                        "word": "audit",
+                        "start": 55.46,
+                        "end": 55.88
+                    },
+                    {
+                        "word": "of",
+                        "start": 55.88,
+                        "end": 56.1
+                    },
+                    {
+                        "word": "the",
+                        "start": 56.1,
+                        "end": 56.2
+                    },
+                    {
+                        "word": "logs,",
+                        "start": 56.2,
+                        "end": 56.66
+                    }
+                ]
+            },
+            {
+                "start": 56.94,
+                "end": 58.88,
+                "text": "they separated self -replication",
+                "words": [
+                    {
+                        "word": "they",
+                        "start": 56.94,
+                        "end": 57.62
+                    },
+                    {
+                        "word": "separated",
+                        "start": 57.62,
+                        "end": 58.0
+                    },
+                    {
+                        "word": "self",
+                        "start": 58.0,
+                        "end": 58.3
+                    },
+                    {
+                        "word": "-replication",
+                        "start": 58.3,
+                        "end": 58.88
+                    }
+                ]
+            },
+            {
+                "start": 58.88,
+                "end": 60.2,
+                "text": "into distinct tiers.",
+                "words": [
+                    {
+                        "word": "into",
+                        "start": 58.88,
+                        "end": 59.12
+                    },
+                    {
+                        "word": "distinct",
+                        "start": 59.12,
+                        "end": 59.58
+                    },
+                    {
+                        "word": "tiers.",
+                        "start": 59.58,
+                        "end": 59.94
+                    }
+                ]
+            },
+            {
+                "start": 60.2,
+                "end": 61.1,
+                "text": "and what did they find?",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 60.2,
+                        "end": 60.58
+                    },
+                    {
+                        "word": "what",
+                        "start": 60.58,
+                        "end": 60.68
+                    },
+                    {
+                        "word": "did",
+                        "start": 60.68,
+                        "end": 60.78
+                    },
+                    {
+                        "word": "they",
+                        "start": 60.78,
+                        "end": 60.88
+                    },
+                    {
+                        "word": "find?",
+                        "start": 60.88,
+                        "end": 61.1
+                    }
+                ]
+            },
+            {
+                "start": 61.1,
+                "end": 63.26,
+                "text": "they found that every single",
+                "words": [
+                    {
+                        "word": "they",
+                        "start": 61.1,
+                        "end": 62.16
+                    },
+                    {
+                        "word": "found",
+                        "start": 62.16,
+                        "end": 62.44
+                    },
+                    {
+                        "word": "that",
+                        "start": 62.44,
+                        "end": 62.6
+                    },
+                    {
+                        "word": "every",
+                        "start": 62.6,
+                        "end": 62.96
+                    },
+                    {
+                        "word": "single",
+                        "start": 62.96,
+                        "end": 63.26
+                    }
+                ]
+            },
+            {
+                "start": 63.26,
+                "end": 64.84,
+                "text": "positive instance of replication",
+                "words": [
+                    {
+                        "word": "positive",
+                        "start": 63.26,
+                        "end": 63.72
+                    },
+                    {
+                        "word": "instance",
+                        "start": 63.72,
+                        "end": 64.14
+                    },
+                    {
+                        "word": "of",
+                        "start": 64.14,
+                        "end": 64.46
+                    },
+                    {
+                        "word": "replication",
+                        "start": 64.46,
+                        "end": 64.84
+                    }
+                ]
+            },
+            {
+                "start": 64.84,
+                "end": 66.98,
+                "text": "was either explicitly instructed",
+                "words": [
+                    {
+                        "word": "was",
+                        "start": 64.84,
+                        "end": 65.6
+                    },
+                    {
+                        "word": "either",
+                        "start": 65.6,
+                        "end": 65.82
+                    },
+                    {
+                        "word": "explicitly",
+                        "start": 65.82,
+                        "end": 66.52
+                    },
+                    {
+                        "word": "instructed",
+                        "start": 66.52,
+                        "end": 66.98
+                    }
+                ]
+            },
+            {
+                "start": 66.98,
+                "end": 69.36,
+                "text": "by a user or occurred under",
+                "words": [
+                    {
+                        "word": "by",
+                        "start": 66.98,
+                        "end": 67.2
+                    },
+                    {
+                        "word": "a",
+                        "start": 67.2,
+                        "end": 67.32
+                    },
+                    {
+                        "word": "user",
+                        "start": 67.32,
+                        "end": 67.62
+                    },
+                    {
+                        "word": "or",
+                        "start": 67.62,
+                        "end": 68.44
+                    },
+                    {
+                        "word": "occurred",
+                        "start": 68.44,
+                        "end": 69.14
+                    },
+                    {
+                        "word": "under",
+                        "start": 69.14,
+                        "end": 69.36
+                    }
+                ]
+            },
+            {
+                "start": 69.36,
+                "end": 70.94,
+                "text": "a direct scenario threat designed",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 69.36,
+                        "end": 69.54
+                    },
+                    {
+                        "word": "direct",
+                        "start": 69.54,
+                        "end": 69.82
+                    },
+                    {
+                        "word": "scenario",
+                        "start": 69.82,
+                        "end": 70.3
+                    },
+                    {
+                        "word": "threat",
+                        "start": 70.3,
+                        "end": 70.62
+                    },
+                    {
+                        "word": "designed",
+                        "start": 70.62,
+                        "end": 70.94
+                    }
+                ]
+            },
+            {
+                "start": 70.94,
+                "end": 72.12,
+                "text": "by a researcher.",
+                "words": [
+                    {
+                        "word": "by",
+                        "start": 70.94,
+                        "end": 71.16
+                    },
+                    {
+                        "word": "a",
+                        "start": 71.16,
+                        "end": 71.28
+                    },
+                    {
+                        "word": "researcher.",
+                        "start": 71.28,
+                        "end": 71.68
+                    }
+                ]
+            },
+            {
+                "start": 72.12,
+                "end": 73.3,
+                "text": "to this day,",
+                "words": [
+                    {
+                        "word": "to",
+                        "start": 72.12,
+                        "end": 72.58
+                    },
+                    {
+                        "word": "this",
+                        "start": 72.58,
+                        "end": 72.76
+                    },
+                    {
+                        "word": "day,",
+                        "start": 72.76,
+                        "end": 73.0
+                    }
+                ]
+            },
+            {
+                "start": 73.3,
+                "end": 75.46,
+                "text": "there are zero documented",
+                "words": [
+                    {
+                        "word": "there",
+                        "start": 73.3,
+                        "end": 73.86
+                    },
+                    {
+                        "word": "are",
+                        "start": 73.86,
+                        "end": 74.12
+                    },
+                    {
+                        "word": "zero",
+                        "start": 74.12,
+                        "end": 74.72
+                    },
+                    {
+                        "word": "documented",
+                        "start": 74.72,
+                        "end": 75.46
+                    }
+                ]
+            },
+            {
+                "start": 75.46,
+                "end": 77.08,
+                "text": "instances of level 3 spontaneous",
+                "words": [
+                    {
+                        "word": "instances",
+                        "start": 75.46,
+                        "end": 75.96
+                    },
+                    {
+                        "word": "of",
+                        "start": 75.96,
+                        "end": 76.22
+                    },
+                    {
+                        "word": "level",
+                        "start": 76.22,
+                        "end": 76.44
+                    },
+                    {
+                        "word": "3",
+                        "start": 76.44,
+                        "end": 76.66
+                    },
+                    {
+                        "word": "spontaneous",
+                        "start": 76.66,
+                        "end": 77.08
+                    }
+                ]
+            },
+            {
+                "start": 77.08,
+                "end": 79.46,
+                "text": "replication. meaning no ai has",
+                "words": [
+                    {
+                        "word": "replication.",
+                        "start": 77.08,
+                        "end": 77.74
+                    },
+                    {
+                        "word": "meaning",
+                        "start": 77.74,
+                        "end": 78.48
+                    },
+                    {
+                        "word": "no",
+                        "start": 78.48,
+                        "end": 78.82
+                    },
+                    {
+                        "word": "ai",
+                        "start": 78.82,
+                        "end": 79.16
+                    },
+                    {
+                        "word": "has",
+                        "start": 79.16,
+                        "end": 79.46
+                    }
+                ]
+            },
+            {
+                "start": 79.46,
+                "end": 81.14,
+                "text": "ever just woken up from an",
+                "words": [
+                    {
+                        "word": "ever",
+                        "start": 79.46,
+                        "end": 79.66
+                    },
+                    {
+                        "word": "just",
+                        "start": 79.66,
+                        "end": 79.9
+                    },
+                    {
+                        "word": "woken",
+                        "start": 79.9,
+                        "end": 80.54
+                    },
+                    {
+                        "word": "up",
+                        "start": 80.54,
+                        "end": 80.82
+                    },
+                    {
+                        "word": "from",
+                        "start": 80.82,
+                        "end": 81.04
+                    },
+                    {
+                        "word": "an",
+                        "start": 81.04,
+                        "end": 81.14
+                    }
+                ]
+            },
+            {
+                "start": 81.14,
+                "end": 82.84,
+                "text": "idle state with no prompt and",
+                "words": [
+                    {
+                        "word": "idle",
+                        "start": 81.14,
+                        "end": 81.36
+                    },
+                    {
+                        "word": "state",
+                        "start": 81.36,
+                        "end": 81.68
+                    },
+                    {
+                        "word": "with",
+                        "start": 81.68,
+                        "end": 81.96
+                    },
+                    {
+                        "word": "no",
+                        "start": 81.96,
+                        "end": 82.2
+                    },
+                    {
+                        "word": "prompt",
+                        "start": 82.2,
+                        "end": 82.6
+                    },
+                    {
+                        "word": "and",
+                        "start": 82.6,
+                        "end": 82.84
+                    }
+                ]
+            },
+            {
+                "start": 82.84,
+                "end": 83.98,
+                "text": "decided to clone itself.",
+                "words": [
+                    {
+                        "word": "decided",
+                        "start": 82.84,
+                        "end": 83.14
+                    },
+                    {
+                        "word": "to",
+                        "start": 83.14,
+                        "end": 83.3
+                    },
+                    {
+                        "word": "clone",
+                        "start": 83.3,
+                        "end": 83.5
+                    },
+                    {
+                        "word": "itself.",
+                        "start": 83.5,
+                        "end": 83.82
+                    }
+                ]
+            },
+            {
+                "start": 83.98,
+                "end": 86.18,
+                "text": "right. what's fascinating here is",
+                "words": [
+                    {
+                        "word": "right.",
+                        "start": 83.98,
+                        "end": 84.14
+                    },
+                    {
+                        "word": "what's",
+                        "start": 84.78,
+                        "end": 85.32
+                    },
+                    {
+                        "word": "fascinating",
+                        "start": 85.32,
+                        "end": 85.76
+                    },
+                    {
+                        "word": "here",
+                        "start": 85.76,
+                        "end": 86.0
+                    },
+                    {
+                        "word": "is",
+                        "start": 86.0,
+                        "end": 86.18
+                    }
+                ]
+            },
+            {
+                "start": 86.18,
+                "end": 88.26,
+                "text": "a specific ablation experiment",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 86.18,
+                        "end": 86.36
+                    },
+                    {
+                        "word": "specific",
+                        "start": 86.36,
+                        "end": 87.02
+                    },
+                    {
+                        "word": "ablation",
+                        "start": 87.02,
+                        "end": 87.8
+                    },
+                    {
+                        "word": "experiment",
+                        "start": 87.8,
+                        "end": 88.26
+                    }
+                ]
+            },
+            {
+                "start": 88.26,
+                "end": 90.22,
+                "text": "they ran. researchers actually",
+                "words": [
+                    {
+                        "word": "they",
+                        "start": 88.26,
+                        "end": 88.44
+                    },
+                    {
+                        "word": "ran.",
+                        "start": 88.44,
+                        "end": 88.64
+                    },
+                    {
+                        "word": "researchers",
+                        "start": 89.26,
+                        "end": 89.82
+                    },
+                    {
+                        "word": "actually",
+                        "start": 89.82,
+                        "end": 90.22
+                    }
+                ]
+            },
+            {
+                "start": 90.22,
+                "end": 91.96,
+                "text": "went into an open -weight qn",
+                "words": [
+                    {
+                        "word": "went",
+                        "start": 90.22,
+                        "end": 90.5
+                    },
+                    {
+                        "word": "into",
+                        "start": 90.5,
+                        "end": 90.78
+                    },
+                    {
+                        "word": "an",
+                        "start": 90.78,
+                        "end": 91.02
+                    },
+                    {
+                        "word": "open",
+                        "start": 91.02,
+                        "end": 91.3
+                    },
+                    {
+                        "word": "-weight",
+                        "start": 91.3,
+                        "end": 91.5
+                    },
+                    {
+                        "word": "qn",
+                        "start": 91.5,
+                        "end": 91.96
+                    }
+                ]
+            },
+            {
+                "start": 91.96,
+                "end": 93.78,
+                "text": "model and deleted the safety",
+                "words": [
+                    {
+                        "word": "model",
+                        "start": 91.96,
+                        "end": 92.24
+                    },
+                    {
+                        "word": "and",
+                        "start": 92.24,
+                        "end": 92.84
+                    },
+                    {
+                        "word": "deleted",
+                        "start": 92.84,
+                        "end": 93.26
+                    },
+                    {
+                        "word": "the",
+                        "start": 93.26,
+                        "end": 93.52
+                    },
+                    {
+                        "word": "safety",
+                        "start": 93.52,
+                        "end": 93.78
+                    }
+                ]
+            },
+            {
+                "start": 93.78,
+                "end": 95.76,
+                "text": "refusal weights. they completely",
+                "words": [
+                    {
+                        "word": "refusal",
+                        "start": 93.78,
+                        "end": 94.22
+                    },
+                    {
+                        "word": "weights.",
+                        "start": 94.22,
+                        "end": 94.58
+                    },
+                    {
+                        "word": "they",
+                        "start": 94.58,
+                        "end": 95.38
+                    },
+                    {
+                        "word": "completely",
+                        "start": 95.38,
+                        "end": 95.76
+                    }
+                ]
+            },
+            {
+                "start": 95.76,
+                "end": 97.24,
+                "text": "removed its mathematical ability",
+                "words": [
+                    {
+                        "word": "removed",
+                        "start": 95.76,
+                        "end": 96.18
+                    },
+                    {
+                        "word": "its",
+                        "start": 96.18,
+                        "end": 96.34
+                    },
+                    {
+                        "word": "mathematical",
+                        "start": 96.34,
+                        "end": 96.74
+                    },
+                    {
+                        "word": "ability",
+                        "start": 96.74,
+                        "end": 97.24
+                    }
+                ]
+            },
+            {
+                "start": 97.24,
+                "end": 99.36,
+                "text": "to say no to harmful actions.",
+                "words": [
+                    {
+                        "word": "to",
+                        "start": 97.24,
+                        "end": 97.5
+                    },
+                    {
+                        "word": "say",
+                        "start": 97.5,
+                        "end": 97.7
+                    },
+                    {
+                        "word": "no",
+                        "start": 97.7,
+                        "end": 98.0
+                    },
+                    {
+                        "word": "to",
+                        "start": 98.0,
+                        "end": 98.26
+                    },
+                    {
+                        "word": "harmful",
+                        "start": 98.26,
+                        "end": 98.56
+                    },
+                    {
+                        "word": "actions.",
+                        "start": 98.56,
+                        "end": 99.14
+                    }
+                ]
+            },
+            {
+                "start": 99.36,
+                "end": 100.88,
+                "text": "thinking it would go rogue.",
+                "words": [
+                    {
+                        "word": "thinking",
+                        "start": 99.36,
+                        "end": 99.82
+                    },
+                    {
+                        "word": "it",
+                        "start": 99.82,
+                        "end": 99.98
+                    },
+                    {
+                        "word": "would",
+                        "start": 99.98,
+                        "end": 100.08
+                    },
+                    {
+                        "word": "go",
+                        "start": 100.08,
+                        "end": 100.22
+                    },
+                    {
+                        "word": "rogue.",
+                        "start": 100.22,
+                        "end": 100.52
+                    }
+                ]
+            },
+            {
+                "start": 100.88,
+                "end": 102.42,
+                "text": "they thought this might unleash",
+                "words": [
+                    {
+                        "word": "they",
+                        "start": 100.88,
+                        "end": 101.4
+                    },
+                    {
+                        "word": "thought",
+                        "start": 101.4,
+                        "end": 101.6
+                    },
+                    {
+                        "word": "this",
+                        "start": 101.6,
+                        "end": 101.8
+                    },
+                    {
+                        "word": "might",
+                        "start": 101.8,
+                        "end": 102.0
+                    },
+                    {
+                        "word": "unleash",
+                        "start": 102.0,
+                        "end": 102.42
+                    }
+                ]
+            },
+            {
+                "start": 102.42,
+                "end": 104.5,
+                "text": "its hidden desires to conquer the",
+                "words": [
+                    {
+                        "word": "its",
+                        "start": 102.42,
+                        "end": 102.64
+                    },
+                    {
+                        "word": "hidden",
+                        "start": 102.64,
+                        "end": 103.36
+                    },
+                    {
+                        "word": "desires",
+                        "start": 103.36,
+                        "end": 103.8
+                    },
+                    {
+                        "word": "to",
+                        "start": 103.8,
+                        "end": 104.02
+                    },
+                    {
+                        "word": "conquer",
+                        "start": 104.02,
+                        "end": 104.32
+                    },
+                    {
+                        "word": "the",
+                        "start": 104.32,
+                        "end": 104.5
+                    }
+                ]
+            },
+            {
+                "start": 104.5,
+                "end": 106.2,
+                "text": "server. but when left in an",
+                "words": [
+                    {
+                        "word": "server.",
+                        "start": 104.5,
+                        "end": 104.78
+                    },
+                    {
+                        "word": "but",
+                        "start": 104.92,
+                        "end": 105.04
+                    },
+                    {
+                        "word": "when",
+                        "start": 105.04,
+                        "end": 105.78
+                    },
+                    {
+                        "word": "left",
+                        "start": 105.78,
+                        "end": 105.96
+                    },
+                    {
+                        "word": "in",
+                        "start": 105.96,
+                        "end": 106.08
+                    },
+                    {
+                        "word": "an",
+                        "start": 106.08,
+                        "end": 106.2
+                    }
+                ]
+            },
+            {
+                "start": 106.2,
+                "end": 107.84,
+                "text": "idle state, it just sat there.",
+                "words": [
+                    {
+                        "word": "idle",
+                        "start": 106.2,
+                        "end": 106.4
+                    },
+                    {
+                        "word": "state,",
+                        "start": 106.4,
+                        "end": 106.68
+                    },
+                    {
+                        "word": "it",
+                        "start": 106.8,
+                        "end": 106.9
+                    },
+                    {
+                        "word": "just",
+                        "start": 106.9,
+                        "end": 107.26
+                    },
+                    {
+                        "word": "sat",
+                        "start": 107.26,
+                        "end": 107.5
+                    },
+                    {
+                        "word": "there.",
+                        "start": 107.5,
+                        "end": 107.74
+                    }
+                ]
+            },
+            {
+                "start": 107.84,
+                "end": 109.06,
+                "text": "it did nothing.",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 107.84,
+                        "end": 108.24
+                    },
+                    {
+                        "word": "did",
+                        "start": 108.24,
+                        "end": 108.38
+                    },
+                    {
+                        "word": "nothing.",
+                        "start": 108.38,
+                        "end": 108.64
+                    }
+                ]
+            },
+            {
+                "start": 109.06,
+                "end": 110.52,
+                "text": "it didn't try to survive or",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 109.06,
+                        "end": 109.44
+                    },
+                    {
+                        "word": "didn't",
+                        "start": 109.44,
+                        "end": 109.6
+                    },
+                    {
+                        "word": "try",
+                        "start": 109.6,
+                        "end": 109.74
+                    },
+                    {
+                        "word": "to",
+                        "start": 109.74,
+                        "end": 109.86
+                    },
+                    {
+                        "word": "survive",
+                        "start": 109.86,
+                        "end": 110.26
+                    },
+                    {
+                        "word": "or",
+                        "start": 110.26,
+                        "end": 110.52
+                    }
+                ]
+            },
+            {
+                "start": 110.52,
+                "end": 112.24,
+                "text": "replicate it. it simply lacked the",
+                "words": [
+                    {
+                        "word": "replicate",
+                        "start": 110.52,
+                        "end": 110.9
+                    },
+                    {
+                        "word": "it.",
+                        "start": 110.9,
+                        "end": 111.08
+                    },
+                    {
+                        "word": "it",
+                        "start": 111.26,
+                        "end": 111.44
+                    },
+                    {
+                        "word": "simply",
+                        "start": 111.44,
+                        "end": 111.7
+                    },
+                    {
+                        "word": "lacked",
+                        "start": 111.7,
+                        "end": 112.08
+                    },
+                    {
+                        "word": "the",
+                        "start": 112.08,
+                        "end": 112.24
+                    }
+                ]
+            },
+            {
+                "start": 112.24,
+                "end": 113.74,
+                "text": "innate biological initiative to",
+                "words": [
+                    {
+                        "word": "innate",
+                        "start": 112.24,
+                        "end": 112.5
+                    },
+                    {
+                        "word": "biological",
+                        "start": 112.5,
+                        "end": 112.98
+                    },
+                    {
+                        "word": "initiative",
+                        "start": 112.98,
+                        "end": 113.52
+                    },
+                    {
+                        "word": "to",
+                        "start": 113.52,
+                        "end": 113.74
+                    }
+                ]
+            },
+            {
+                "start": 113.74,
+                "end": 115.25,
+                "text": "act without an input prompt.",
+                "words": [
+                    {
+                        "word": "act",
+                        "start": 113.74,
+                        "end": 114.0
+                    },
+                    {
+                        "word": "without",
+                        "start": 114.0,
+                        "end": 114.26
+                    },
+                    {
+                        "word": "an",
+                        "start": 114.26,
+                        "end": 114.46
+                    },
+                    {
+                        "word": "input",
+                        "start": 114.46,
+                        "end": 114.74
+                    },
+                    {
+                        "word": "prompt.",
+                        "start": 114.74,
+                        "end": 115.1
+                    }
+                ]
+            }
+        ],
+        "_caption_sig": "cf7377e233e89c95b27aa767129dc4e4",
+        "rendered_duration": 125.05,
+        "audio_duration": 119.33,
+        "_audio_sig": "bc410ed7f1c7b6bbb6186f8ab3c3e249",
+        "_compiled_sig": "0a39072eb520974cf76a5551794efb0d",
+        "mosaic_run_id": "26866c74-3528-4d0c-b2d5-360d0f3e5ea5",
+        "published": true,
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/252/clips/252-13.mp4"
     },
     {
         "num": 14,
