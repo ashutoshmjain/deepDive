@@ -30,6 +30,20 @@ Later candidates not now: balance, tree, Venn, orbit.
 ## Out of scope
 - Balance/tree/Venn/orbit shapes, formula/anchor/links/toc kinds, Mosaic, Publish, distribution.
 
+## Build Summary (Option A — 2026-12-22, one builder)
+
+Renderer (`ddma/manim_fresh_design.py`): every diagram branch now draws the clip's diagram text (custom override, else the stage's transcript text) as artifact content `_dtxt` at the top of the 740 pane (font 20, wrap 44, fit width 6.6, height capped 1.2, centered y=2.95). Four new shapes added alongside tunnel/numberline/groundzero (whose geometry lines are byte-identical): funnel (trapezoid + falling drop), loop (circle + MoveAlongPath bead), layers (3 stacked rectangles, foundation up), gate (posts + bar + passing dot). `DIAGRAM_KINDS` = the 7; unknown shapes still fall back to groundzero, now with a `diagram-unknown` report (was silent).
+
+Enum sync: server prompt template, client prompt composer (`beats.html:608`), configurator select options (Tunnel/Numberline/Ground zero/Funnel/Loop/Layers/Gate), init clamp, and server default/query clamps in the design-prompt endpoint all carry the 7. No shape selectable that the renderer cannot draw.
+
+Silent-drop: `design_clip_artifact` appends `diagram-text-dropped: typed text '<...>' not drawn (kind=<kind>); re-render with kind=diagram to show it` to reports + outcome (→ `directive_report`) and stores `design["diagram_text_warning"]` (always present, None when nothing dropped) whenever typed diagram_text meets a non-diagram final kind — directive-forced, kind-forced, and Gemini paths all funnel through the one end-of-function hook. Beats panel renders it as a persistent selectable block with a Copy button (clipboard + fallback); read/write guarded for non-window JS harnesses.
+
+Supersession note: Issues 163/XXIX pinned "no stage text on any kind". 266 intentionally carves diagrams out (the pin encoded bug 177). Two existing tests updated to the new pin (footer `test_sentence_on_pane_all_kinds` diagram case split into `test_sentence_on_pane_diagram_draws_text`; v6 no-captions diagram case likewise); `_sent` overlay stays absent everywhere — verified.
+
+Fixture drift from live publishes during the build (user published 252-13/252-14): GOLDEN_252 + detector pins grew 0..12 → 0..14 (plan titles verbatim: `252-13 Reality check !`, `252-14 Instruction Ambiguity`); 264 exclusion proof rotated 252-13 → untracked 253-5.mp4 (live proof preserved); 260 button counts 13 → 15, out-of-range index 13 → 15, active array widened.
+
+Verification: new `ddma/tests/test_issue_266_diagram_revamp.py` 9/9 (custom + transcript-default text in code for all 7 shapes, compile() passes, select options == DIAGRAM_KINDS, drop-warning payload incl. directive-forced, unknown-shape fallback). deepDive: ddma 499 passed + 223/v5 (both stash-proven pre-existing); ingest 107 passed + 2 narrative (stash-proven pre-existing). mdIngest: ddma 497 passed + same 2; ingest 89 passed + same 2 narrative. Smoke 17/17 both repos; `check_fanout.py` All pairs in sync. No Mosaic, no Publish, no distribution. Residue untouched (6 user plan files in deepDive; untracked 253-5.mp4 + 252-13-era files left alone). Manual test left to user: Beats clip 252-14, new shapes + text; Issue 177 closes on his pass.
+
 ## His-call options
 - A (recommended): 4 new shapes + text fix together.
 - B: text fix only on existing 3, shapes later.
