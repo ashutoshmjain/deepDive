@@ -20,3 +20,13 @@
 
 ## Out of scope
 - Clip titles/order, social links, Publish gate, mouse-trail (parked 2026-12-22), other mdbook pages.
+
+## Build Summary (2026-12-22, one builder)
+
+Generator (`ingest/clips_player.py::render_player_block`, the only layout source — pages and the publish sync both consume it): flex row now `align-items: stretch`; list pane `min-height: 0; overflow-y: auto` so it scrolls internally; JS `oph_clip_fit()` caps the list at the stage's rendered height on parse/load/resize (exact equality desktop; cleared ≤640px where the CSS `max-height: 220px` cap governs); `oph_clip_select` and init scroll the active button into view (`block: nearest`). Mobile (≤640px, existing breakpoint): `column-reverse` puts stage first, socials under it, picker below capped. Socials bar moved inside `.oph-clipstage` under the caption between `OPH_SOCIALS_START/END` markers (required by req 1–2: right pane = player + social bar; content/socials/order byte-identical otherwise). No autoplay, native controls, caption, footer bar unchanged; Publish gate untouched.
+
+Sync path (`ddma/carousel_sync.py::_sync_player_page`): trailer extraction reads the OPH_SOCIALS markers first, legacy after-script split as fallback — old pages still sync, rebuilds emit the new shape. `src/252.md` (15 clips) + `src/253.md` (5) regenerated via the generator CLI; rerun reports `changed: False` (idempotent).
+
+Supersession note: `test_trailer_socials_preserved_after_strip` pinned socials-after-script; updated to the new pin (socials inside stage, before script, markers present).
+
+Verification: new `ingest/tests/test_issue_267_compact_clips_player.py` 7/7 (desktop CSS, mobile order + cap, socials-in-stage, fit/autoscroll JS, clip set/titles unchanged both eps, pages == generator output, idempotent migrate). deepDive: ingest 114 passed + 2 narrative (stash-proven pre-existing); ddma 499 passed + 223/v5 (stash-proven pre-existing). mdIngest: ingest 93 passed + 27 skipped (src pages deepDive-only) + same 2 narrative; ddma 497 passed + same 2. Smoke 17/17 both repos; `check_fanout.py` All pairs in sync. No Mosaic, no Publish, no distribution. Residue untouched (7 user plan files in deepDive; untracked 253-5.mp4 etc. left alone). Manual test left to user: 252 desktop + mobile width after deploy.
