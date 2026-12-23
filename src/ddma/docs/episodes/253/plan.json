@@ -41,7 +41,7 @@
                 "music_file": "deepDive-strong.mp3"
             }
         ],
-        "locked": true,
+        "locked": false,
         "visual_source": "mosaic",
         "_caption_words": [
             {
@@ -8590,23 +8590,23 @@
                 "end": 155.1
             }
         ],
-        "_caption_words_sig": "eae79fe0bd85983b3678382ebd413452",
-        "_caption_sig": "e9ae3bcac7bcd1aaef22737b3810463e",
+        "_caption_words_sig": "5ba0c73ce70ca55e6d37ef1885bfaf6a",
+        "_caption_sig": "6159fd04fcc9ee2aedcd4d5c59d32270",
         "rendered_duration": 166.69,
         "audio_duration": 160.97,
         "intro_offset": 1.7,
         "outro_duration": 5.0,
         "source_start": 175.87,
         "source_end": 341.24,
-        "_audio_sig": "eae79fe0bd85983b3678382ebd413452",
-        "_compiled_sig": "c83a69384f8d6d48aed32f906d85fe80",
+        "_audio_sig": "5ba0c73ce70ca55e6d37ef1885bfaf6a",
+        "_compiled_sig": "a882eb02c3886793cc1deaad1196c6d2",
         "infographic_scenes": [
             {
                 "start": 0.0,
                 "end": 26.33,
                 "kind": "toc",
                 "title": "Reimagining Logic",
-                "text": "Reimagining Logic If",
+                "text": "Reimagining Logic",
                 "labels": [
                     "REIMAGINING LOGIC"
                 ],
@@ -8615,10 +8615,10 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Reimagining Logic If",
+                        "Reimagining Logic",
                         "8 Dimensional Space",
                         "8 Dimensional Universe",
-                        "Unfiltered 8 Dimensional",
+                        "Unfiltered 8 D",
                         "Object Completely Dissolves",
                         "Localized Bounded Reality"
                     ],
@@ -8644,10 +8644,10 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Reimagining Logic If",
+                        "Reimagining Logic",
                         "8 Dimensional Space",
                         "8 Dimensional Universe",
-                        "Unfiltered 8 Dimensional",
+                        "Unfiltered 8 D",
                         "Object Completely Dissolves",
                         "Localized Bounded Reality"
                     ],
@@ -8673,10 +8673,10 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Reimagining Logic If",
+                        "Reimagining Logic",
                         "8 Dimensional Space",
                         "8 Dimensional Universe",
-                        "Unfiltered 8 Dimensional",
+                        "Unfiltered 8 D",
                         "Object Completely Dissolves",
                         "Localized Bounded Reality"
                     ],
@@ -8693,7 +8693,7 @@
                 "end": 105.31,
                 "kind": "toc",
                 "title": "Reimagining Logic",
-                "text": "Unfiltered 8 Dimensional",
+                "text": "Unfiltered 8 D",
                 "labels": [
                     "REIMAGINING LOGIC"
                 ],
@@ -8702,10 +8702,10 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Reimagining Logic If",
+                        "Reimagining Logic",
                         "8 Dimensional Space",
                         "8 Dimensional Universe",
-                        "Unfiltered 8 Dimensional",
+                        "Unfiltered 8 D",
                         "Object Completely Dissolves",
                         "Localized Bounded Reality"
                     ],
@@ -8731,10 +8731,10 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Reimagining Logic If",
+                        "Reimagining Logic",
                         "8 Dimensional Space",
                         "8 Dimensional Universe",
-                        "Unfiltered 8 Dimensional",
+                        "Unfiltered 8 D",
                         "Object Completely Dissolves",
                         "Localized Bounded Reality"
                     ],
@@ -8760,10 +8760,10 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Reimagining Logic If",
+                        "Reimagining Logic",
                         "8 Dimensional Space",
                         "8 Dimensional Universe",
-                        "Unfiltered 8 Dimensional",
+                        "Unfiltered 8 D",
                         "Object Completely Dissolves",
                         "Localized Bounded Reality"
                     ],
@@ -8778,7 +8778,10 @@
         ],
         "infographic_ready": true,
         "published": true,
-        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/253/clips/253-1.mp4"
+        "published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/253/clips/253-1.mp4",
+        "vertical_published": true,
+        "vertical_published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/253/clips/253-1-vertical.mp4",
+        "vertical_published_duration": 155.47
     },
     {
         "num": 2,
@@ -28607,8 +28610,8 @@
             }
         ],
         "_caption_sig": "232615060d6806faaedf13baa1a11261",
-        "rendered_duration": 167.65,
-        "audio_duration": 161.94,
+        "rendered_duration": 167.64,
+        "audio_duration": 161.92,
         "intro_offset": 1.7,
         "outro_duration": 5.0,
         "source_start": 1018.59,
