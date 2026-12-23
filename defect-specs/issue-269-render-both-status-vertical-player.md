@@ -15,3 +15,39 @@
 
 ## Out of scope
 - Vertical layout/kinds, Mosaic, Publish, distribution.
+
+## Build Summary (2026-12-23, deepDive + mdIngest)
+- Move: `render_both_status` now lives only in `do_GET` (after `design_status`);
+  the full do_POST leftover was deleted (it was headless — its success tail was
+  already gone, so a POST with a valid group fell through toward `merge_clip`).
+  `render_both` (launch) stays POST. Verified: status string absent from the
+  do_POST region, present in do_GET.
+- Hardening: `triggerRenderBoth` and `renderRenderBothStatus` check `res.ok`
+  and content-type before `json()`; a non-JSON/non-OK response stops the poll
+  and renders a persistent copyable error (`showRenderBothError` ->
+  `#lf-renderboth-message` + Copy button) naming the HTTP status and telling
+  the user to restart the Beats server from the current tree.
+- Player: `#lf-vertical-panel` under the horizontal player — 9:16
+  `#lf-studio-vertical-player` + state line. `refreshVerticalPlayer`
+  (called from the panel render with the storyboard `mergeStatus`) maps
+  `vertical_done` -> `Vertical 1080x1920 — <file> (<dur>s)` + src
+  `/api/beats/vertical_video?ep=&clip_num=`; `vertical_failed` -> red reason;
+  `vertical_rendering` -> % ; `vertical_waiting` -> Mosaic note; absent ->
+  "No vertical render yet — press Render Both". Fixed a param mismatch found
+  by the test: the endpoint reads `clip_num` (clip_media convention), the
+  client first sent `clip`.
+- Tests: new `ddma/tests/test_issue_269_render_both_status_vertical.py`
+  (10 tests: route placement, live GET unknown-group JSON 404, POST gone,
+  vertical route wired, poller/POST hardening, server->page status vocabulary,
+  player states). Live server is spun up in-process on 127.0.0.1:0.
+- Results: new file 10/10 both repos; ddma suite 527 passed deepDive
+  (525 mdIngest + 9 asset-skips by design) with the same 2 pre-existing
+  environment failures in both (223 pill + H2-v5 node harness: harness
+  decodes node UTF-8 stdout as cp1252; proven identical on HEAD content —
+  node rc 0, assertions hold — curator.html untouched); ingest suite same 2
+  pre-existing narrative node-harness failures; smoke 17/17 both;
+  `check_fanout.py` "All pairs in sync".
+- No Mosaic runs, no Publish, no distribution, no plan/data/media changes.
+  User residue (plan jsons, storyboards, 253-5.mp4, mdIngest clips/temp png)
+  untouched. Manual step left to user: restart Beats, refresh P1, confirm
+  the vertical player shows 252-1-vertical.mp4 and Render Both reports done.
