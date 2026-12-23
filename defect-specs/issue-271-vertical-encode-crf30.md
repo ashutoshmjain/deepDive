@@ -38,7 +38,10 @@
   threads" + two bars.
 - Sizes: `j["bytes"]` on jobs; `segment_bytes`/`vertical_bytes` outcomes;
   group message, configurator message and panel show
-  `name (res, dur, MB)`.
+  `name (res, dur, MB)`. Follow-up fix: the storyboard reattach picked
+  explicit keys and dropped both byte fields (panel showed dur without
+  size after any restart) — it now computes both live from the resolved
+  files, so sizes are always current; pinned by a live reattach test.
 - Superseded pins (spec authority, documented): 268 single-button label +
   retry-only-failed test (replaced with always-both pin); v5_v8 progress
   block retargeted to per-format bars; 270 placement test → separate card.
@@ -50,7 +53,7 @@
   why the layout is in the key now. No Publish clicked, no Mosaic.
   Port note: user batch restarted servers mid-job (10:38); acceptance ran
   on 18001 to stay deterministic; all my servers terminated.
-- Results: ddma 559 passed deepDive (557 + 9 asset-skips mdIngest), same
+- Results: ddma 560 passed deepDive (558 + 9 asset-skips mdIngest), same
   2 pre-existing env node/cp1252 failures both; ingest same 2 narrative;
   smoke 17/17 both; fanout in sync. Residue untouched.
 
