@@ -1,7 +1,40 @@
-<!doctype html><meta charset=utf-8><title>271 one button v2</title>
-<style>body{font-family:system-ui;background:#f6f6f4;margin:20px}.grid{display:grid;grid-template-columns:220px 1fr 360px;gap:14px}.pane,.card{background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px}.card{margin-top:14px}.one{width:100%;padding:14px;background:#4f46e5;color:#fff;border:0;border-radius:8px;font-weight:800}.bar{height:8px;background:#e5e7eb;border-radius:99px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:#16a34a}</style>
-<div class=grid><div class=pane>LEFT P0…P15</div><div class=pane>CENTER master<br><br>⚡ Patch separate</div>
-<div><div class=pane><button class=one>▶ Design + Render + Merge both formats</button>
-<p>Horizontal 62% · Vertical 38% parallel</p><div class=bar><i style=width:62%></i></div><div class=bar><i style=width:38%></i></div>
-<hr><b>Manim configurator</b><br>Title/Items/Directive/Prompt</div>
-<div class=card><b>Vertical panel</b><br>player + Publish vertical</div></div></div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mock — Issue 272: one button above the configurator (right pane)</title>
+<style>
+  body { background: #fbf9f5; color: #1c1917; font-family: monospace; margin: 0; padding: 16px; }
+  .pane { width: 440px; margin-left: auto; background: #fff; border: 1px solid #e7e5e4; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .head { display: flex; justify-content: space-between; border-bottom: 1px solid #e7e5e4; padding-bottom: 8px; font-weight: 800; }
+  .card { border: 1px solid #e7e5e4; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+  .one { width: 100%; background: #4f46e5; color: #fff; border: none; border-radius: 8px; padding: 14px; font-size: 0.8rem; font-weight: 800; cursor: pointer; }
+  .one:disabled { opacity: 0.45; cursor: not-allowed; }
+  .status { display: block; font-size: 0.72rem; color: #44403c; text-align: center; }
+  .msg { display: block; font-size: 0.78rem; }
+  .cfg { border: 1px dashed #a8a29e; border-radius: 8px; padding: 10px; font-size: 0.75rem; }
+  .gone { color: #b91c1c; font-size: 0.75rem; }
+  .note { font-size: 0.72rem; color: #44403c; }
+</style>
+</head>
+<body>
+<h2>Issue 272 mock — Beats Studio right pane (MANIM — Design)</h2>
+<p class="note">ONE pipeline card sits directly above the configurator. Removed: "Design this clip",
+"Re-render both formats", "Re-merge". Patch stays in the below-player Manim panel (separate, untouched).</p>
+<div class="pane">
+  <div class="head"><span>&#9654;</span><span>MANIM &mdash; Design</span><span>Part 1</span></div>
+  <div class="card">
+    <button class="one" disabled title="No stored design for Part 1">&#9654; Design + Render + Merge both formats</button>
+    <div class="status">&#9203; 8% (rendering Manim)</div>
+    <div class="msg">Part 1 done: horizontal 249-1-segment.mp4 (1920x1080, 134.65s, 14.22MB) + vertical 249-1-vertical.mp4 (1080x1920, 134.65s, 14.22MB) <button>Copy</button></div>
+    <div class="note">Progress label: stage % (stage) &mdash; design, rendering Manim, merging horizontal + vertical.
+    Per-format bars (Horizontal % &middot; Vertical %) appear below during the merge phase.
+    Gate: disabled with "No stored design" until a stored design exists; busy-guarded while a run is in flight.
+    No stored design &rarr; reported refusal, never a fresh cast (rerender + force_regen:false).</div>
+  </div>
+  <div class="cfg">[Manim configurator: Kind / Equation / Diagram / Anchor / Links / Directive / Effective prompt &mdash; unchanged]</div>
+  <div class="gone">GONE from configurator: "Re-render both formats" button (its div lf-renderboth-progress-status + last-outcome message stay).</div>
+  <div class="gone">GONE from Manim panel: "Design this clip", "Re-merge" buttons.</div>
+</div>
+</body>
+</html>
