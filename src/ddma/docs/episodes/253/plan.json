@@ -41,7 +41,7 @@
                 "music_file": "deepDive-strong.mp3"
             }
         ],
-        "locked": false,
+        "locked": true,
         "visual_source": "mosaic",
         "_caption_words": [
             {
@@ -1655,7 +1655,7 @@
                 "end": 122.44
             }
         ],
-        "_caption_words_sig": "073aa751811bfede0773f81f79d06073",
+        "_caption_words_sig": "93a0c6d7dd575b50c81f153933811ce9",
         "rendered_duration": 138.12,
         "audio_duration": 132.39,
         "intro_offset": 1.7,
@@ -3758,16 +3758,16 @@
                 ]
             }
         ],
-        "_caption_sig": "7ca935570c682bd0bee3e76e41300735",
-        "_audio_sig": "073aa751811bfede0773f81f79d06073",
-        "_compiled_sig": "4685b4f99f53a2be2079afdf10360d82",
+        "_caption_sig": "62c1c118f528b9ff3d0bb2812ec7ffcf",
+        "_audio_sig": "93a0c6d7dd575b50c81f153933811ce9",
+        "_compiled_sig": "14b557e72154711b4093f62c7aab267a",
         "infographic_scenes": [
             {
                 "start": 0.0,
-                "end": 22.0,
+                "end": 21.56,
                 "kind": "toc",
                 "title": "What exactly is LOGIC",
-                "text": "What exactly is LOGIC",
+                "text": "Processing Information",
                 "labels": [
                     "WHAT EXACTLY IS LOGIC"
                 ],
@@ -3776,56 +3776,27 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Processing Information Right",
-                        "Picture Aristotle Syllogisms",
-                        "Study Aggressively Challenges",
+                        "Processing Information",
+                        "Aristotle Syllogisms",
+                        "Aggressive Challenge",
                         "Invisible Eight Dimensional",
                         "Raw Unbridled Potential",
                         "Introduce The 8d"
                     ],
-                    "title": "Logic",
+                    "title": "What exactly is LOGIC",
                     "progress": 0.0,
                     "stage_index": 0,
-                    "stage_count": 7,
-                    "toc_bright": -2,
-                    "toc_visible": 0
-                }
-            },
-            {
-                "start": 22.0,
-                "end": 39.34,
-                "kind": "toc",
-                "title": "What exactly is LOGIC",
-                "text": "Processing Information Right",
-                "labels": [
-                    "WHAT EXACTLY IS LOGIC"
-                ],
-                "archetype": "fresh-toc",
-                "footer_label": "TOC",
-                "visual": {
-                    "type": "toc",
-                    "items": [
-                        "Processing Information Right",
-                        "Picture Aristotle Syllogisms",
-                        "Study Aggressively Challenges",
-                        "Invisible Eight Dimensional",
-                        "Raw Unbridled Potential",
-                        "Introduce The 8d"
-                    ],
-                    "title": "Logic",
-                    "progress": 0.167,
-                    "stage_index": 1,
-                    "stage_count": 7,
+                    "stage_count": 6,
                     "toc_bright": 0,
                     "toc_visible": 1
                 }
             },
             {
-                "start": 39.34,
-                "end": 57.32,
+                "start": 21.56,
+                "end": 43.13,
                 "kind": "toc",
                 "title": "What exactly is LOGIC",
-                "text": "Picture Aristotle Syllogisms",
+                "text": "Aristotle Syllogisms",
                 "labels": [
                     "WHAT EXACTLY IS LOGIC"
                 ],
@@ -3834,27 +3805,27 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Processing Information Right",
-                        "Picture Aristotle Syllogisms",
-                        "Study Aggressively Challenges",
+                        "Processing Information",
+                        "Aristotle Syllogisms",
+                        "Aggressive Challenge",
                         "Invisible Eight Dimensional",
                         "Raw Unbridled Potential",
                         "Introduce The 8d"
                     ],
-                    "title": "Logic",
-                    "progress": 0.333,
-                    "stage_index": 2,
-                    "stage_count": 7,
+                    "title": "What exactly is LOGIC",
+                    "progress": 0.2,
+                    "stage_index": 1,
+                    "stage_count": 6,
                     "toc_bright": 1,
                     "toc_visible": 2
                 }
             },
             {
-                "start": 57.32,
-                "end": 70.34,
+                "start": 43.13,
+                "end": 64.69,
                 "kind": "toc",
                 "title": "What exactly is LOGIC",
-                "text": "Study Aggressively Challenges",
+                "text": "Aggressive Challenge",
                 "labels": [
                     "WHAT EXACTLY IS LOGIC"
                 ],
@@ -3863,24 +3834,24 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Processing Information Right",
-                        "Picture Aristotle Syllogisms",
-                        "Study Aggressively Challenges",
+                        "Processing Information",
+                        "Aristotle Syllogisms",
+                        "Aggressive Challenge",
                         "Invisible Eight Dimensional",
                         "Raw Unbridled Potential",
                         "Introduce The 8d"
                     ],
-                    "title": "Logic",
-                    "progress": 0.5,
-                    "stage_index": 3,
-                    "stage_count": 7,
+                    "title": "What exactly is LOGIC",
+                    "progress": 0.4,
+                    "stage_index": 2,
+                    "stage_count": 6,
                     "toc_bright": 2,
                     "toc_visible": 3
                 }
             },
             {
-                "start": 70.34,
-                "end": 104.02,
+                "start": 64.69,
+                "end": 86.26,
                 "kind": "toc",
                 "title": "What exactly is LOGIC",
                 "text": "Invisible Eight Dimensional",
@@ -3892,24 +3863,24 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Processing Information Right",
-                        "Picture Aristotle Syllogisms",
-                        "Study Aggressively Challenges",
+                        "Processing Information",
+                        "Aristotle Syllogisms",
+                        "Aggressive Challenge",
                         "Invisible Eight Dimensional",
                         "Raw Unbridled Potential",
                         "Introduce The 8d"
                     ],
-                    "title": "Logic",
-                    "progress": 0.667,
-                    "stage_index": 4,
-                    "stage_count": 7,
+                    "title": "What exactly is LOGIC",
+                    "progress": 0.6,
+                    "stage_index": 3,
+                    "stage_count": 6,
                     "toc_bright": 3,
                     "toc_visible": 4
                 }
             },
             {
-                "start": 104.02,
-                "end": 121.22,
+                "start": 86.26,
+                "end": 107.82,
                 "kind": "toc",
                 "title": "What exactly is LOGIC",
                 "text": "Raw Unbridled Potential",
@@ -3921,23 +3892,23 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Processing Information Right",
-                        "Picture Aristotle Syllogisms",
-                        "Study Aggressively Challenges",
+                        "Processing Information",
+                        "Aristotle Syllogisms",
+                        "Aggressive Challenge",
                         "Invisible Eight Dimensional",
                         "Raw Unbridled Potential",
                         "Introduce The 8d"
                     ],
-                    "title": "Logic",
-                    "progress": 0.833,
-                    "stage_index": 5,
-                    "stage_count": 7,
+                    "title": "What exactly is LOGIC",
+                    "progress": 0.8,
+                    "stage_index": 4,
+                    "stage_count": 6,
                     "toc_bright": 4,
                     "toc_visible": 5
                 }
             },
             {
-                "start": 121.22,
+                "start": 107.82,
                 "end": 132.39,
                 "kind": "toc",
                 "title": "What exactly is LOGIC",
@@ -3950,23 +3921,26 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Processing Information Right",
-                        "Picture Aristotle Syllogisms",
-                        "Study Aggressively Challenges",
+                        "Processing Information",
+                        "Aristotle Syllogisms",
+                        "Aggressive Challenge",
                         "Invisible Eight Dimensional",
                         "Raw Unbridled Potential",
                         "Introduce The 8d"
                     ],
-                    "title": "Logic",
+                    "title": "What exactly is LOGIC",
                     "progress": 1.0,
-                    "stage_index": 6,
-                    "stage_count": 7,
+                    "stage_index": 5,
+                    "stage_count": 6,
                     "toc_bright": -1,
                     "toc_visible": 6
                 }
             }
         ],
-        "infographic_ready": true
+        "infographic_ready": true,
+        "vertical_published": true,
+        "vertical_published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/253/clips/253-0-vertical.mp4",
+        "vertical_published_duration": 122.8
     },
     {
         "num": 1,
