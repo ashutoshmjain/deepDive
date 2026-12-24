@@ -13264,7 +13264,7 @@
             ]
         },
         "_audio_sig": "80409a85745b066419ed5085923866d7",
-        "_compiled_sig": "915fc770c3933fbedbbcf42015a711ef",
+        "_compiled_sig": "0b58589ff218683b40444b3bc4ec6c0c",
         "mosaic_run_id": "26ad2c77-0a94-4ff4-a63f-439c542547b7",
         "infographic_scenes": [
             {
@@ -13272,7 +13272,7 @@
                 "end": 26.18,
                 "kind": "toc",
                 "title": "Octonions and Alternativity",
-                "text": "Frobenius In 1877",
+                "text": "Frobenius 1877",
                 "labels": [
                     "OCTONIONS AND ALTERNATIV"
                 ],
@@ -13281,11 +13281,11 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Frobenius In 1877",
-                        "Critically Division",
-                        "8 Dimensions",
+                        "Frobenius 1877",
+                        "Basic Algebra",
+                        "One Two Four and Eight",
                         "8d Octonian Space",
-                        "Complete Mathematical Nonsense",
+                        "(aa)b=a(ab) ; b(aa)=b(aa)",
                         "4d Observer Bracket"
                     ],
                     "title": "Octonions and Alternativity",
@@ -13301,7 +13301,7 @@
                 "end": 52.37,
                 "kind": "toc",
                 "title": "Octonions and Alternativity",
-                "text": "Critically Division",
+                "text": "Basic Algebra",
                 "labels": [
                     "OCTONIONS AND ALTERNATIV"
                 ],
@@ -13310,11 +13310,11 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Frobenius In 1877",
-                        "Critically Division",
-                        "8 Dimensions",
+                        "Frobenius 1877",
+                        "Basic Algebra",
+                        "One Two Four and Eight",
                         "8d Octonian Space",
-                        "Complete Mathematical Nonsense",
+                        "(aa)b=a(ab) ; b(aa)=b(aa)",
                         "4d Observer Bracket"
                     ],
                     "title": "Octonions and Alternativity",
@@ -13330,7 +13330,7 @@
                 "end": 78.55,
                 "kind": "toc",
                 "title": "Octonions and Alternativity",
-                "text": "8 Dimensions",
+                "text": "One Two Four and Eight",
                 "labels": [
                     "OCTONIONS AND ALTERNATIV"
                 ],
@@ -13339,11 +13339,11 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Frobenius In 1877",
-                        "Critically Division",
-                        "8 Dimensions",
+                        "Frobenius 1877",
+                        "Basic Algebra",
+                        "One Two Four and Eight",
                         "8d Octonian Space",
-                        "Complete Mathematical Nonsense",
+                        "(aa)b=a(ab) ; b(aa)=b(aa)",
                         "4d Observer Bracket"
                     ],
                     "title": "Octonions and Alternativity",
@@ -13368,11 +13368,11 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Frobenius In 1877",
-                        "Critically Division",
-                        "8 Dimensions",
+                        "Frobenius 1877",
+                        "Basic Algebra",
+                        "One Two Four and Eight",
                         "8d Octonian Space",
-                        "Complete Mathematical Nonsense",
+                        "(aa)b=a(ab) ; b(aa)=b(aa)",
                         "4d Observer Bracket"
                     ],
                     "title": "Octonions and Alternativity",
@@ -13388,7 +13388,7 @@
                 "end": 130.92,
                 "kind": "toc",
                 "title": "Octonions and Alternativity",
-                "text": "Complete Mathematical Nonsense",
+                "text": "(aa)b=a(ab) ; b(aa)=b(aa)",
                 "labels": [
                     "OCTONIONS AND ALTERNATIV"
                 ],
@@ -13397,11 +13397,11 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Frobenius In 1877",
-                        "Critically Division",
-                        "8 Dimensions",
+                        "Frobenius 1877",
+                        "Basic Algebra",
+                        "One Two Four and Eight",
                         "8d Octonian Space",
-                        "Complete Mathematical Nonsense",
+                        "(aa)b=a(ab) ; b(aa)=b(aa)",
                         "4d Observer Bracket"
                     ],
                     "title": "Octonions and Alternativity",
@@ -13426,11 +13426,11 @@
                 "visual": {
                     "type": "toc",
                     "items": [
-                        "Frobenius In 1877",
-                        "Critically Division",
-                        "8 Dimensions",
+                        "Frobenius 1877",
+                        "Basic Algebra",
+                        "One Two Four and Eight",
                         "8d Octonian Space",
-                        "Complete Mathematical Nonsense",
+                        "(aa)b=a(ab) ; b(aa)=b(aa)",
                         "4d Observer Bracket"
                     ],
                     "title": "Octonions and Alternativity",
@@ -13442,7 +13442,10 @@
                 }
             }
         ],
-        "infographic_ready": true
+        "infographic_ready": true,
+        "vertical_published": true,
+        "vertical_published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/253/clips/253-2-vertical.mp4",
+        "vertical_published_duration": 154.57
     },
     {
         "num": 3,
