@@ -28625,7 +28625,188 @@
         "source_start": 1018.59,
         "source_end": 1171.58,
         "_audio_sig": "30acf4166b337a57e3347b82faa9c411",
-        "_compiled_sig": "5a315bbdc8595eade0ee27e3d0ec6bbd"
+        "_compiled_sig": "a99763f4843f13bfb47ccf4ce3bc0ebb",
+        "strip_final_sting": false,
+        "infographic_scenes": [
+            {
+                "start": 0.0,
+                "end": 26.49,
+                "kind": "toc",
+                "title": "2D Possibility Space",
+                "text": "2d Possibility Space",
+                "labels": [
+                    "2D POSSIBILITY SPACE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "2d Possibility Space",
+                        "Complex Numbers",
+                        "2d Complex Space",
+                        "Hop vibrations",
+                        "a x b = b x a",
+                        "1d Decisional Line"
+                    ],
+                    "title": "2D Possibility Space",
+                    "progress": 0.0,
+                    "stage_index": 0,
+                    "stage_count": 6,
+                    "toc_bright": 0,
+                    "toc_visible": 1
+                }
+            },
+            {
+                "start": 26.49,
+                "end": 52.97,
+                "kind": "toc",
+                "title": "2D Possibility Space",
+                "text": "Complex Numbers",
+                "labels": [
+                    "2D POSSIBILITY SPACE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "2d Possibility Space",
+                        "Complex Numbers",
+                        "2d Complex Space",
+                        "Hop vibrations",
+                        "a x b = b x a",
+                        "1d Decisional Line"
+                    ],
+                    "title": "2D Possibility Space",
+                    "progress": 0.2,
+                    "stage_index": 1,
+                    "stage_count": 6,
+                    "toc_bright": 1,
+                    "toc_visible": 2
+                }
+            },
+            {
+                "start": 52.97,
+                "end": 79.46,
+                "kind": "toc",
+                "title": "2D Possibility Space",
+                "text": "2d Complex Space",
+                "labels": [
+                    "2D POSSIBILITY SPACE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "2d Possibility Space",
+                        "Complex Numbers",
+                        "2d Complex Space",
+                        "Hop vibrations",
+                        "a x b = b x a",
+                        "1d Decisional Line"
+                    ],
+                    "title": "2D Possibility Space",
+                    "progress": 0.4,
+                    "stage_index": 2,
+                    "stage_count": 6,
+                    "toc_bright": 2,
+                    "toc_visible": 3
+                }
+            },
+            {
+                "start": 79.46,
+                "end": 105.95,
+                "kind": "toc",
+                "title": "2D Possibility Space",
+                "text": "Hop vibrations",
+                "labels": [
+                    "2D POSSIBILITY SPACE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "2d Possibility Space",
+                        "Complex Numbers",
+                        "2d Complex Space",
+                        "Hop vibrations",
+                        "a x b = b x a",
+                        "1d Decisional Line"
+                    ],
+                    "title": "2D Possibility Space",
+                    "progress": 0.6,
+                    "stage_index": 3,
+                    "stage_count": 6,
+                    "toc_bright": 3,
+                    "toc_visible": 4
+                }
+            },
+            {
+                "start": 105.95,
+                "end": 132.43,
+                "kind": "toc",
+                "title": "2D Possibility Space",
+                "text": "a x b = b x a",
+                "labels": [
+                    "2D POSSIBILITY SPACE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "2d Possibility Space",
+                        "Complex Numbers",
+                        "2d Complex Space",
+                        "Hop vibrations",
+                        "a x b = b x a",
+                        "1d Decisional Line"
+                    ],
+                    "title": "2D Possibility Space",
+                    "progress": 0.8,
+                    "stage_index": 4,
+                    "stage_count": 6,
+                    "toc_bright": 4,
+                    "toc_visible": 5
+                }
+            },
+            {
+                "start": 132.43,
+                "end": 161.92,
+                "kind": "toc",
+                "title": "2D Possibility Space",
+                "text": "1d Decisional Line",
+                "labels": [
+                    "2D POSSIBILITY SPACE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "2d Possibility Space",
+                        "Complex Numbers",
+                        "2d Complex Space",
+                        "Hop vibrations",
+                        "a x b = b x a",
+                        "1d Decisional Line"
+                    ],
+                    "title": "2D Possibility Space",
+                    "progress": 1.0,
+                    "stage_index": 5,
+                    "stage_count": 6,
+                    "toc_bright": -1,
+                    "toc_visible": 6
+                }
+            }
+        ],
+        "infographic_ready": true,
+        "vertical_published": true,
+        "vertical_published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/253/clips/253-5-vertical.mp4",
+        "vertical_published_duration": 161.93
     },
     {
         "num": 6,
