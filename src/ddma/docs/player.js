@@ -37,19 +37,78 @@ const viewportStatus = document.getElementById('viewportStatus');
 const clipsList = document.getElementById('clipsList');
 const videoPlayer = document.getElementById('videoPlayer') || document.getElementById('videoElement') || document.createElement('video');
 
+// Issue 286: the stage follows the active clip format. Vertical clips
+// (player.json format "vertical", ep >= 253) play 9:16 full-height;
+// horizontal clips keep the legacy square stage byte-for-byte.
+function activeClipFormat() {
+    const item = timeline[activeTimelineIndex];
+    if (!item || item.type !== 'video') return 'horizontal';
+    const entry = playerManifestMap[String(item.clipNum)];
+    return (entry && entry.format === 'vertical') ? 'vertical' : 'horizontal';
+}
+
 // Setup page resize constraints to preserve square aspect ratio
+// (horizontal), or 9:16 full-height (vertical, Issue 286).
 function resizeViewport() {
     const parent = viewport.parentElement;
     const parentW = parent ? parent.clientWidth : window.innerWidth;
     const parentH = parent && parent.clientHeight > 0 ? parent.clientHeight : parentW;
-    const size = Math.min(parentW || 360, parentH || 740, 740);
-    viewport.width = size;
-    viewport.height = size;
+    const wrapper = viewport.parentElement;
+    if (activeClipFormat() === 'vertical') {
+        let w = Math.min(parentW || 360, 460);
+        let h = Math.round(w * 16 / 9);
+        const maxH = (parentH && parentH > 0) ? parentH : 900;
+        if (h > maxH) { h = maxH; w = Math.round(h * 9 / 16); }
+        viewport.width = w;
+        viewport.height = h;
+        if (wrapper && wrapper.classList) wrapper.classList.add('tall-916');
+    } else {
+        const size = Math.min(parentW || 360, parentH || 740, 740);
+        viewport.width = size;
+        viewport.height = size;
+        if (wrapper && wrapper.classList) wrapper.classList.remove('tall-916');
+    }
     drawFrame();
 }
 
 let episodesManifest = [];
 let currentEpisodeId = "244";
+
+// Issue 286: per-clip web pickup from player.json (vertical-first at/after
+// the vertical floor). {clipNum: {src, format}}. The manifest is the ONLY
+// vertical source — a re-rendered -vertical file without the Publish-vertical
+// plan flag never enters the manifest, so it never picks up here.
+let playerManifestMap = {};
+
+async function loadPlayerManifest(planPath) {
+    playerManifestMap = {};
+    const m = /^(.*\/)?plan\.json(\?.*)?$/.exec(planPath || '');
+    if (!m) return;
+    const url = (m[1] || '') + 'player.json?t=' + Date.now();
+    try {
+        const res = await fetch(url);
+        if (!res.ok) return;
+        const manifest = await res.json();
+        (manifest.clips || []).forEach(c => {
+            playerManifestMap[String(c.num)] = { src: c.src, format: c.format || 'horizontal' };
+        });
+    } catch (err) {
+        console.warn("No player.json for this episode, horizontal fallback", err);
+    }
+}
+
+// Manifest src verbatim when the clip is listed (vertical-first already
+// resolved server-side); legacy horizontal construction otherwise.
+function resolveClipSrc(clipsDir, clipNum, isAudioOnly) {
+    if (isAudioOnly) {
+        return `/previews/preview_episode_${currentEpisodeId}_${clipNum}.mp3?v=3`;
+    }
+    const entry = playerManifestMap[String(clipNum)];
+    // Manifest srcs are site-root-relative (ddma/docs/...); the page lives
+    // at ddma/docs/index.html, so absolutize to avoid doubling the prefix.
+    if (entry && entry.src) return '/' + entry.src.replace(/^\//, '') + '?v=3';
+    return `${clipsDir}/${currentEpisodeId}-${clipNum}.mp4?v=3`;
+}
 
 window.addEventListener('DOMContentLoaded', () => {
     resizeViewport();
@@ -173,10 +232,13 @@ async function initEpisodeData() {
         return;
     }
 
+    // Issue 286: vertical-first pickup (no-op pre-253: no player.json).
+    await loadPlayerManifest(planPath);
     await filterAvailableClips();
     buildTimeline();
     renderSidebar();
     seekTo(0);
+    resizeViewport();
     await loadVideoDurations().catch(e => console.warn(e));
     updateTotalDuration();
     renderSidebar();
@@ -194,11 +256,18 @@ async function filterAvailableClips() {
         return;
     }
 
+    // Issue 286: player.json clips are website-present by construction —
+    // no HEAD probe, no fallback to the old horizontal file.
+    plan.forEach(clip => {
+        if (playerManifestMap[String(clip.num)]) {
+            clip.isAvailable = true;
+        }
+    });
+
     await Promise.all(plan.map(async (clip) => {
+        if (clip.isAvailable === true) return;
         const isAudioOnly = clip.audio_only === true;
-        const clipSrc = isAudioOnly 
-            ? `/previews/preview_episode_${currentEpisodeId}_${clip.num}.mp3?v=3`
-            : `${clipsDir}/${currentEpisodeId}-${clip.num}.mp4?v=3`;
+        const clipSrc = resolveClipSrc(clipsDir, clip.num, isAudioOnly);
         try {
             const resp = await fetch(clipSrc, { method: 'HEAD' });
             clip.isAvailable = resp.ok;
@@ -230,10 +299,9 @@ function buildTimeline() {
 
     filteredPlan.forEach((clip, index) => {
         // Video Clip segment (compiled MP4 clips already include intro title card and outro curiosity question slide)
+        // Issue 286: manifest src verbatim (vertical-first), legacy fallback otherwise.
         const isAudioOnly = clip.audio_only === true;
-        const clipSrc = isAudioOnly 
-            ? `/previews/preview_episode_${currentEpisodeId}_${clip.num}.mp3?v=3`
-            : `${clipsDir}/${currentEpisodeId}-${clip.num}.mp4?v=3`;
+        const clipSrc = resolveClipSrc(clipsDir, clip.num, isAudioOnly);
 
         timeline.push({
             type: 'video',
@@ -517,40 +585,6 @@ function initUI() {
     skipBackBtn.addEventListener('click', skipBackward);
     skipForwardBtn.addEventListener('click', skipForward);
     
-    // Master Full Episode Export Button Handler
-    const exportBtn = document.getElementById('exportFullEpisodeBtn');
-    if (exportBtn) {
-        exportBtn.addEventListener('click', async () => {
-            const epKey = currentEpisodeId ? `episode_${currentEpisodeId}` : 'episode_245';
-            exportBtn.disabled = true;
-            exportBtn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Compiling...';
-            
-            try {
-                const res = await fetch(`/combine-project-video?id=${epKey}`, { method: 'POST' });
-                if (!res.ok) {
-                    const errData = await res.json().catch(() => ({}));
-                    throw new Error(errData.error || `Export failed with status ${res.status}`);
-                }
-                const data = await res.json();
-                exportBtn.innerHTML = '<i class="fa-solid fa-check"></i> Export Complete!';
-                exportBtn.style.background = 'linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)';
-                
-                const downloadUrl = data.combined_url || `/previews/combined_${epKey}.mp4`;
-                const promptDownload = confirm(`Master Episode Video Export Complete!\n\nDuration: ${totalTimeLabel.textContent}\n\n• Click [OK] to open/download the full master video file.\n• Click [Cancel] to continue reviewing.`);
-                if (promptDownload) {
-                    window.open(downloadUrl, '_blank');
-                }
-            } catch (err) {
-                alert(`Episode Export Error: ${err.message}`);
-            } finally {
-                setTimeout(() => {
-                    exportBtn.disabled = false;
-                    exportBtn.innerHTML = '<i class="fa-solid fa-film"></i> Export';
-                    exportBtn.style.background = '';
-                }, 3000);
-            }
-        });
-    }
     
     volumeSlider.addEventListener('input', (e) => {
         setVolume(parseFloat(e.target.value));
@@ -889,11 +923,14 @@ function onTimelineItemChanged() {
         activeCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
     
+    // Issue 286: the stage follows the clip format (9:16 vertical, square fallback).
+    resizeViewport();
+
     if (item.type === 'video') {
         const localTime = Math.max(0, currentGlobalTime - item.startGlobal);
         const playOffset = item.playOffset || 0.0;
         const targetTime = localTime + playOffset;
-        
+
         if (videoPlayer.getAttribute('data-src') !== item.src) {
             videoPlayer.setAttribute('data-src', item.src);
             videoPlayer.src = item.src;

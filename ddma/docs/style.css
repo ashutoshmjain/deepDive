@@ -248,7 +248,8 @@ html, body {
     flex-direction: column;
     gap: 0.5rem;
     overflow-y: auto;
-    max-height: 520px;
+    /* Issue 286: taller index beside the 9:16 vertical stage. */
+    max-height: 860px;
     padding-right: 3px;
 }
 
@@ -425,6 +426,12 @@ html, body {
     overflow: hidden;
     background: #1c1917;
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Issue 286: 9:16 vertical stage (class toggled from player.js per clip). */
+.canvas-wrapper.tall-916 {
+    aspect-ratio: 9 / 16;
+    max-width: 460px;
 }
 
 #viewport {
@@ -698,6 +705,11 @@ html, body {
     .canvas-wrapper {
         max-width: 100%;
         border-radius: 8px;
+    }
+
+    /* Issue 286: vertical stage spans full width on mobile, no overflow. */
+    .canvas-wrapper.tall-916 {
+        max-width: 100%;
     }
 
     .controls-card {
