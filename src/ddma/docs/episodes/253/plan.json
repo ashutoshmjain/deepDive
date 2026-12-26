@@ -23658,137 +23658,189 @@
         "source_start": 808.99,
         "source_end": 1018.55,
         "_audio_sig": "a8b848cabe6a1eb3cf0c8adfe79930aa",
-        "_compiled_sig": "5d99bb178e098d265f30d5574d0594f5",
+        "_compiled_sig": "cf6b4609771c159ed8e81c64518acc16",
         "mosaic_run_id": "b36ea517-34b2-4cb4-ac88-cff1dafb36fb",
         "infographic_scenes": [
             {
                 "start": 0.0,
-                "end": 3.0,
-                "kind": "links",
+                "end": 27.79,
+                "kind": "toc",
                 "title": "Catalog Of Realities",
-                "text": "Web",
+                "text": "Every Possible 4d Universe",
                 "labels": [
                     "CATALOG OF REALITIES"
                 ],
-                "archetype": "fresh-links",
-                "footer_label": "LINKS",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "links",
-                    "link_platform": "web",
-                    "link_label": "Web",
-                    "link_url": "https://deepdive.shutri.com/253.html",
+                    "type": "toc",
+                    "items": [
+                        "Every Possible 4d Universe",
+                        "Artin's Theorem",
+                        "6 D Stabilizer : SO4",
+                        "Specific 4d Reality",
+                        "Orthogonal Realities",
+                        "Multiple Perspectives"
+                    ],
+                    "title": "Catalog Of Realities",
                     "progress": 0.0,
                     "stage_index": 0,
-                    "stage_count": 6
+                    "stage_count": 6,
+                    "toc_bright": 0,
+                    "toc_visible": 1
                 }
             },
             {
-                "start": 3.0,
-                "end": 38.02,
-                "kind": "links",
+                "start": 27.79,
+                "end": 55.57,
+                "kind": "toc",
                 "title": "Catalog Of Realities",
-                "text": "Web",
+                "text": "Artin's Theorem",
                 "labels": [
                     "CATALOG OF REALITIES"
                 ],
-                "archetype": "fresh-links",
-                "footer_label": "LINKS",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "links",
-                    "link_platform": "web",
-                    "link_label": "Web",
-                    "link_url": "https://deepdive.shutri.com/253.html",
+                    "type": "toc",
+                    "items": [
+                        "Every Possible 4d Universe",
+                        "Artin's Theorem",
+                        "6 D Stabilizer : SO4",
+                        "Specific 4d Reality",
+                        "Orthogonal Realities",
+                        "Multiple Perspectives"
+                    ],
+                    "title": "Catalog Of Realities",
                     "progress": 0.2,
                     "stage_index": 1,
-                    "stage_count": 6
+                    "stage_count": 6,
+                    "toc_bright": 1,
+                    "toc_visible": 2
                 }
             },
             {
-                "start": 38.02,
-                "end": 69.06,
-                "kind": "links",
+                "start": 55.57,
+                "end": 83.36,
+                "kind": "toc",
                 "title": "Catalog Of Realities",
-                "text": "Web",
+                "text": "6 D Stabilizer : SO4",
                 "labels": [
                     "CATALOG OF REALITIES"
                 ],
-                "archetype": "fresh-links",
-                "footer_label": "LINKS",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "links",
-                    "link_platform": "web",
-                    "link_label": "Web",
-                    "link_url": "https://deepdive.shutri.com/253.html",
+                    "type": "toc",
+                    "items": [
+                        "Every Possible 4d Universe",
+                        "Artin's Theorem",
+                        "6 D Stabilizer : SO4",
+                        "Specific 4d Reality",
+                        "Orthogonal Realities",
+                        "Multiple Perspectives"
+                    ],
+                    "title": "Catalog Of Realities",
                     "progress": 0.4,
                     "stage_index": 2,
-                    "stage_count": 6
+                    "stage_count": 6,
+                    "toc_bright": 2,
+                    "toc_visible": 3
                 }
             },
             {
-                "start": 69.06,
-                "end": 94.89,
-                "kind": "links",
+                "start": 83.36,
+                "end": 111.15,
+                "kind": "toc",
                 "title": "Catalog Of Realities",
-                "text": "Web",
+                "text": "Specific 4d Reality",
                 "labels": [
                     "CATALOG OF REALITIES"
                 ],
-                "archetype": "fresh-links",
-                "footer_label": "LINKS",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "links",
-                    "link_platform": "web",
-                    "link_label": "Web",
-                    "link_url": "https://deepdive.shutri.com/253.html",
+                    "type": "toc",
+                    "items": [
+                        "Every Possible 4d Universe",
+                        "Artin's Theorem",
+                        "6 D Stabilizer : SO4",
+                        "Specific 4d Reality",
+                        "Orthogonal Realities",
+                        "Multiple Perspectives"
+                    ],
+                    "title": "Catalog Of Realities",
                     "progress": 0.6,
                     "stage_index": 3,
-                    "stage_count": 6
+                    "stage_count": 6,
+                    "toc_bright": 3,
+                    "toc_visible": 4
                 }
             },
             {
-                "start": 94.89,
-                "end": 131.65,
-                "kind": "links",
+                "start": 111.15,
+                "end": 138.93,
+                "kind": "toc",
                 "title": "Catalog Of Realities",
-                "text": "Web",
+                "text": "Orthogonal Realities",
                 "labels": [
                     "CATALOG OF REALITIES"
                 ],
-                "archetype": "fresh-links",
-                "footer_label": "LINKS",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "links",
-                    "link_platform": "web",
-                    "link_label": "Web",
-                    "link_url": "https://deepdive.shutri.com/253.html",
+                    "type": "toc",
+                    "items": [
+                        "Every Possible 4d Universe",
+                        "Artin's Theorem",
+                        "6 D Stabilizer : SO4",
+                        "Specific 4d Reality",
+                        "Orthogonal Realities",
+                        "Multiple Perspectives"
+                    ],
+                    "title": "Catalog Of Realities",
                     "progress": 0.8,
                     "stage_index": 4,
-                    "stage_count": 6
+                    "stage_count": 6,
+                    "toc_bright": 4,
+                    "toc_visible": 5
                 }
             },
             {
-                "start": 131.65,
+                "start": 138.93,
                 "end": 169.72,
-                "kind": "links",
+                "kind": "toc",
                 "title": "Catalog Of Realities",
-                "text": "Web",
+                "text": "Multiple Perspectives",
                 "labels": [
                     "CATALOG OF REALITIES"
                 ],
-                "archetype": "fresh-links",
-                "footer_label": "LINKS",
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
                 "visual": {
-                    "type": "links",
-                    "link_platform": "web",
-                    "link_label": "Web",
-                    "link_url": "https://deepdive.shutri.com/253.html",
+                    "type": "toc",
+                    "items": [
+                        "Every Possible 4d Universe",
+                        "Artin's Theorem",
+                        "6 D Stabilizer : SO4",
+                        "Specific 4d Reality",
+                        "Orthogonal Realities",
+                        "Multiple Perspectives"
+                    ],
+                    "title": "Catalog Of Realities",
                     "progress": 1.0,
                     "stage_index": 5,
-                    "stage_count": 6
+                    "stage_count": 6,
+                    "toc_bright": -1,
+                    "toc_visible": 6
                 }
             }
         ],
-        "infographic_ready": true
+        "infographic_ready": true,
+        "strip_final_sting": false,
+        "vertical_published": true,
+        "vertical_published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/253/clips/253-4-vertical.mp4",
+        "vertical_published_duration": 169.73
     },
     {
         "num": 5,
