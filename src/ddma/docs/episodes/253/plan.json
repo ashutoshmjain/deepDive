@@ -33505,8 +33505,189 @@
         "source_start": 1171.88,
         "source_end": 1326.71,
         "_audio_sig": "5a3267a60dc5e3ee39a4bc2798d70663",
-        "_compiled_sig": "490102730fc24e730ba5bd8df97bc679",
-        "mosaic_run_id": "b720b9dc-2341-4819-8f48-9d58b60178ea"
+        "_compiled_sig": "b4ee8c3611021979d68f0870f22f7ce1",
+        "mosaic_run_id": "b720b9dc-2341-4819-8f48-9d58b60178ea",
+        "strip_final_sting": false,
+        "infographic_scenes": [
+            {
+                "start": 0.0,
+                "end": 26.76,
+                "kind": "toc",
+                "title": "Decisional Collapse",
+                "text": "Decisional Collapse",
+                "labels": [
+                    "DECISIONAL COLLAPSE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "Decisional Collapse",
+                        "a > b or a < b",
+                        "Binary commitment",
+                        "Norm extraction",
+                        "Quantum Phase information",
+                        "Logical deduction"
+                    ],
+                    "title": "Decisional Collapse",
+                    "progress": 0.0,
+                    "stage_index": 0,
+                    "stage_count": 6,
+                    "toc_bright": 0,
+                    "toc_visible": 1
+                }
+            },
+            {
+                "start": 26.76,
+                "end": 53.53,
+                "kind": "toc",
+                "title": "Decisional Collapse",
+                "text": "a > b or a < b",
+                "labels": [
+                    "DECISIONAL COLLAPSE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "Decisional Collapse",
+                        "a > b or a < b",
+                        "Binary commitment",
+                        "Norm extraction",
+                        "Quantum Phase information",
+                        "Logical deduction"
+                    ],
+                    "title": "Decisional Collapse",
+                    "progress": 0.2,
+                    "stage_index": 1,
+                    "stage_count": 6,
+                    "toc_bright": 1,
+                    "toc_visible": 2
+                }
+            },
+            {
+                "start": 53.53,
+                "end": 80.29,
+                "kind": "toc",
+                "title": "Decisional Collapse",
+                "text": "Binary commitment",
+                "labels": [
+                    "DECISIONAL COLLAPSE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "Decisional Collapse",
+                        "a > b or a < b",
+                        "Binary commitment",
+                        "Norm extraction",
+                        "Quantum Phase information",
+                        "Logical deduction"
+                    ],
+                    "title": "Decisional Collapse",
+                    "progress": 0.4,
+                    "stage_index": 2,
+                    "stage_count": 6,
+                    "toc_bright": 2,
+                    "toc_visible": 3
+                }
+            },
+            {
+                "start": 80.29,
+                "end": 107.05,
+                "kind": "toc",
+                "title": "Decisional Collapse",
+                "text": "Norm extraction",
+                "labels": [
+                    "DECISIONAL COLLAPSE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "Decisional Collapse",
+                        "a > b or a < b",
+                        "Binary commitment",
+                        "Norm extraction",
+                        "Quantum Phase information",
+                        "Logical deduction"
+                    ],
+                    "title": "Decisional Collapse",
+                    "progress": 0.6,
+                    "stage_index": 3,
+                    "stage_count": 6,
+                    "toc_bright": 3,
+                    "toc_visible": 4
+                }
+            },
+            {
+                "start": 107.05,
+                "end": 133.82,
+                "kind": "toc",
+                "title": "Decisional Collapse",
+                "text": "Quantum Phase information",
+                "labels": [
+                    "DECISIONAL COLLAPSE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "Decisional Collapse",
+                        "a > b or a < b",
+                        "Binary commitment",
+                        "Norm extraction",
+                        "Quantum Phase information",
+                        "Logical deduction"
+                    ],
+                    "title": "Decisional Collapse",
+                    "progress": 0.8,
+                    "stage_index": 4,
+                    "stage_count": 6,
+                    "toc_bright": 4,
+                    "toc_visible": 5
+                }
+            },
+            {
+                "start": 133.82,
+                "end": 163.58,
+                "kind": "toc",
+                "title": "Decisional Collapse",
+                "text": "Logical deduction",
+                "labels": [
+                    "DECISIONAL COLLAPSE"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "Decisional Collapse",
+                        "a > b or a < b",
+                        "Binary commitment",
+                        "Norm extraction",
+                        "Quantum Phase information",
+                        "Logical deduction"
+                    ],
+                    "title": "Decisional Collapse",
+                    "progress": 1.0,
+                    "stage_index": 5,
+                    "stage_count": 6,
+                    "toc_bright": -1,
+                    "toc_visible": 6
+                }
+            }
+        ],
+        "infographic_ready": true,
+        "vertical_published": true,
+        "vertical_published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/253/clips/253-6-vertical.mp4",
+        "vertical_published_duration": 163.57
     },
     {
         "num": 7,
