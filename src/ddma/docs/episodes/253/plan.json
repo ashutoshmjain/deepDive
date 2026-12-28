@@ -33701,10 +33701,10 @@
         "segments": [
             {
                 "type": "audio",
-                "start": 1326.77,
-                "end": 1337.76,
-                "duration": 10.99,
-                "text": "Clip 7, the feedback loop. Your 1D choices don't just happen. They rewrite your 4D reality. The report emphasizes that this logic cycle is deeply stateful."
+                "start": 1327.68,
+                "end": 1337.64,
+                "duration": 9.96,
+                "text": "the  feedback  loop.  Your  1D  choices  don't  just  happen.  They  rewrite  your  4D  reality.  The  report  emphasizes  that  this  logic  cycle  is  deeply  stateful."
             },
             {
                 "type": "music",
@@ -33736,8 +33736,5267 @@
                 "music_file": "music/deepDive-conclusion.mp3"
             }
         ],
-        "locked": false,
-        "visual_source": "mosaic"
+        "locked": true,
+        "visual_source": "mosaic",
+        "mosaic_run_id": "a3495271-67b2-415b-852f-50178c8c64ad",
+        "_caption_words": [
+            {
+                "word": "the",
+                "start": 0.0,
+                "end": 0.08
+            },
+            {
+                "word": "feedback",
+                "start": 0.08,
+                "end": 0.3
+            },
+            {
+                "word": "loop.",
+                "start": 0.3,
+                "end": 0.6
+            },
+            {
+                "word": "Your",
+                "start": 1.0,
+                "end": 1.42
+            },
+            {
+                "word": "1D",
+                "start": 1.42,
+                "end": 1.72
+            },
+            {
+                "word": "choices",
+                "start": 1.72,
+                "end": 2.08
+            },
+            {
+                "word": "don't",
+                "start": 2.08,
+                "end": 2.42
+            },
+            {
+                "word": "just",
+                "start": 2.42,
+                "end": 2.64
+            },
+            {
+                "word": "happen.",
+                "start": 2.64,
+                "end": 3.12
+            },
+            {
+                "word": "They",
+                "start": 3.36,
+                "end": 3.98
+            },
+            {
+                "word": "rewrite",
+                "start": 3.98,
+                "end": 4.52
+            },
+            {
+                "word": "your",
+                "start": 4.52,
+                "end": 5.06
+            },
+            {
+                "word": "4D",
+                "start": 5.06,
+                "end": 5.38
+            },
+            {
+                "word": "reality.",
+                "start": 5.38,
+                "end": 5.84
+            },
+            {
+                "word": "The",
+                "start": 6.18,
+                "end": 6.74
+            },
+            {
+                "word": "report",
+                "start": 6.74,
+                "end": 7.04
+            },
+            {
+                "word": "emphasizes",
+                "start": 7.04,
+                "end": 7.54
+            },
+            {
+                "word": "that",
+                "start": 7.54,
+                "end": 7.94
+            },
+            {
+                "word": "this",
+                "start": 7.94,
+                "end": 8.14
+            },
+            {
+                "word": "logic",
+                "start": 8.14,
+                "end": 8.5
+            },
+            {
+                "word": "cycle",
+                "start": 8.5,
+                "end": 8.86
+            },
+            {
+                "word": "is",
+                "start": 8.86,
+                "end": 9.08
+            },
+            {
+                "word": "deeply",
+                "start": 9.08,
+                "end": 9.42
+            },
+            {
+                "word": "stateful.",
+                "start": 9.42,
+                "end": 9.96
+            },
+            {
+                "word": "It",
+                "start": 14.66,
+                "end": 14.84
+            },
+            {
+                "word": "doesn't",
+                "start": 14.84,
+                "end": 15.04
+            },
+            {
+                "word": "just",
+                "start": 15.04,
+                "end": 15.18
+            },
+            {
+                "word": "go",
+                "start": 15.18,
+                "end": 15.36
+            },
+            {
+                "word": "from",
+                "start": 15.36,
+                "end": 15.62
+            },
+            {
+                "word": "8",
+                "start": 15.62,
+                "end": 15.9
+            },
+            {
+                "word": "to",
+                "start": 15.9,
+                "end": 16.16
+            },
+            {
+                "word": "4",
+                "start": 16.16,
+                "end": 16.42
+            },
+            {
+                "word": "to",
+                "start": 16.42,
+                "end": 16.68
+            },
+            {
+                "word": "2",
+                "start": 16.68,
+                "end": 16.86
+            },
+            {
+                "word": "to",
+                "start": 16.86,
+                "end": 17.06
+            },
+            {
+                "word": "1",
+                "start": 17.06,
+                "end": 17.3
+            },
+            {
+                "word": "and",
+                "start": 17.3,
+                "end": 17.46
+            },
+            {
+                "word": "stop.",
+                "start": 17.46,
+                "end": 17.84
+            },
+            {
+                "word": "It's",
+                "start": 18.06,
+                "end": 18.5
+            },
+            {
+                "word": "a",
+                "start": 18.5,
+                "end": 18.58
+            },
+            {
+                "word": "continuous",
+                "start": 18.58,
+                "end": 19.04
+            },
+            {
+                "word": "dynamic",
+                "start": 19.04,
+                "end": 19.64
+            },
+            {
+                "word": "loop.",
+                "start": 19.64,
+                "end": 20.0
+            },
+            {
+                "word": "It",
+                "start": 20.18,
+                "end": 20.6
+            },
+            {
+                "word": "goes",
+                "start": 20.6,
+                "end": 20.78
+            },
+            {
+                "word": "from",
+                "start": 20.78,
+                "end": 21.0
+            },
+            {
+                "word": "4D",
+                "start": 21.0,
+                "end": 21.54
+            },
+            {
+                "word": "to",
+                "start": 21.54,
+                "end": 22.1
+            },
+            {
+                "word": "2D",
+                "start": 22.1,
+                "end": 22.52
+            },
+            {
+                "word": "to",
+                "start": 22.52,
+                "end": 22.84
+            },
+            {
+                "word": "1D",
+                "start": 22.84,
+                "end": 23.2
+            },
+            {
+                "word": "and",
+                "start": 23.2,
+                "end": 23.54
+            },
+            {
+                "word": "then",
+                "start": 23.54,
+                "end": 23.66
+            },
+            {
+                "word": "it",
+                "start": 23.66,
+                "end": 23.78
+            },
+            {
+                "word": "feeds",
+                "start": 23.78,
+                "end": 24.04
+            },
+            {
+                "word": "back",
+                "start": 24.04,
+                "end": 24.54
+            },
+            {
+                "word": "into",
+                "start": 24.54,
+                "end": 25.04
+            },
+            {
+                "word": "4D.",
+                "start": 25.04,
+                "end": 25.5
+            },
+            {
+                "word": "Right.",
+                "start": 25.92,
+                "end": 26.3
+            },
+            {
+                "word": "And",
+                "start": 26.42,
+                "end": 26.48
+            },
+            {
+                "word": "there",
+                "start": 26.48,
+                "end": 26.6
+            },
+            {
+                "word": "is",
+                "start": 26.6,
+                "end": 26.74
+            },
+            {
+                "word": "a",
+                "start": 26.74,
+                "end": 26.88
+            },
+            {
+                "word": "severe",
+                "start": 26.88,
+                "end": 27.4
+            },
+            {
+                "word": "mathematical",
+                "start": 27.4,
+                "end": 28.0
+            },
+            {
+                "word": "issue",
+                "start": 28.0,
+                "end": 28.46
+            },
+            {
+                "word": "we",
+                "start": 28.46,
+                "end": 28.64
+            },
+            {
+                "word": "have",
+                "start": 28.64,
+                "end": 28.8
+            },
+            {
+                "word": "to",
+                "start": 28.8,
+                "end": 28.92
+            },
+            {
+                "word": "resolve",
+                "start": 28.92,
+                "end": 29.24
+            },
+            {
+                "word": "here.",
+                "start": 29.24,
+                "end": 29.44
+            },
+            {
+                "word": "A",
+                "start": 29.7,
+                "end": 30.08
+            },
+            {
+                "word": "1D",
+                "start": 30.08,
+                "end": 30.36
+            },
+            {
+                "word": "scalar",
+                "start": 30.36,
+                "end": 30.72
+            },
+            {
+                "word": "value",
+                "start": 30.72,
+                "end": 31.12
+            },
+            {
+                "word": "only",
+                "start": 31.12,
+                "end": 31.46
+            },
+            {
+                "word": "has",
+                "start": 31.46,
+                "end": 31.78
+            },
+            {
+                "word": "one",
+                "start": 31.78,
+                "end": 32.14
+            },
+            {
+                "word": "degree",
+                "start": 32.14,
+                "end": 32.4
+            },
+            {
+                "word": "of",
+                "start": 32.4,
+                "end": 32.62
+            },
+            {
+                "word": "freedom.",
+                "start": 32.62,
+                "end": 32.86
+            },
+            {
+                "word": "It",
+                "start": 33.08,
+                "end": 33.56
+            },
+            {
+                "word": "is",
+                "start": 33.56,
+                "end": 33.74
+            },
+            {
+                "word": "literally",
+                "start": 33.74,
+                "end": 34.52
+            },
+            {
+                "word": "just",
+                "start": 34.52,
+                "end": 34.86
+            },
+            {
+                "word": "a",
+                "start": 34.86,
+                "end": 35.02
+            },
+            {
+                "word": "point",
+                "start": 35.02,
+                "end": 35.32
+            },
+            {
+                "word": "on",
+                "start": 35.32,
+                "end": 35.68
+            },
+            {
+                "word": "a",
+                "start": 35.68,
+                "end": 35.82
+            },
+            {
+                "word": "line",
+                "start": 35.82,
+                "end": 36.1
+            },
+            {
+                "word": "representing",
+                "start": 36.1,
+                "end": 36.86
+            },
+            {
+                "word": "a",
+                "start": 36.86,
+                "end": 37.04
+            },
+            {
+                "word": "magnitude.",
+                "start": 37.04,
+                "end": 37.42
+            },
+            {
+                "word": "Okay.",
+                "start": 38.02,
+                "end": 38.58
+            },
+            {
+                "word": "A",
+                "start": 38.76,
+                "end": 38.84
+            },
+            {
+                "word": "single",
+                "start": 38.84,
+                "end": 39.02
+            },
+            {
+                "word": "point",
+                "start": 39.02,
+                "end": 39.4
+            },
+            {
+                "word": "cannot",
+                "start": 39.4,
+                "end": 39.7
+            },
+            {
+                "word": "miraculously",
+                "start": 39.7,
+                "end": 40.38
+            },
+            {
+                "word": "generate",
+                "start": 40.38,
+                "end": 40.78
+            },
+            {
+                "word": "a",
+                "start": 40.78,
+                "end": 41.04
+            },
+            {
+                "word": "rich",
+                "start": 41.04,
+                "end": 41.22
+            },
+            {
+                "word": "four",
+                "start": 41.22,
+                "end": 41.82
+            },
+            {
+                "word": "-dimensional",
+                "start": 41.82,
+                "end": 42.18
+            },
+            {
+                "word": "geometric",
+                "start": 42.18,
+                "end": 42.66
+            },
+            {
+                "word": "reality",
+                "start": 42.66,
+                "end": 43.14
+            },
+            {
+                "word": "out",
+                "start": 43.14,
+                "end": 43.38
+            },
+            {
+                "word": "of",
+                "start": 43.38,
+                "end": 43.48
+            },
+            {
+                "word": "nothing.",
+                "start": 43.48,
+                "end": 43.72
+            },
+            {
+                "word": "So",
+                "start": 44.2,
+                "end": 44.76
+            },
+            {
+                "word": "what",
+                "start": 44.76,
+                "end": 45.02
+            },
+            {
+                "word": "actually",
+                "start": 45.02,
+                "end": 45.32
+            },
+            {
+                "word": "happens",
+                "start": 45.32,
+                "end": 45.72
+            },
+            {
+                "word": "to",
+                "start": 45.72,
+                "end": 45.92
+            },
+            {
+                "word": "that",
+                "start": 45.92,
+                "end": 46.06
+            },
+            {
+                "word": "1D",
+                "start": 46.06,
+                "end": 46.36
+            },
+            {
+                "word": "decision?",
+                "start": 46.36,
+                "end": 46.74
+            },
+            {
+                "word": "It",
+                "start": 47.08,
+                "end": 47.6
+            },
+            {
+                "word": "acts",
+                "start": 47.6,
+                "end": 47.88
+            },
+            {
+                "word": "as",
+                "start": 47.88,
+                "end": 48.02
+            },
+            {
+                "word": "a",
+                "start": 48.02,
+                "end": 48.2
+            },
+            {
+                "word": "control",
+                "start": 48.2,
+                "end": 48.58
+            },
+            {
+                "word": "parameter,",
+                "start": 48.58,
+                "end": 49.04
+            },
+            {
+                "word": "doesn't",
+                "start": 49.26,
+                "end": 49.44
+            },
+            {
+                "word": "it?",
+                "start": 49.44,
+                "end": 49.58
+            },
+            {
+                "word": "It",
+                "start": 49.66,
+                "end": 49.82
+            },
+            {
+                "word": "feeds",
+                "start": 49.82,
+                "end": 50.04
+            },
+            {
+                "word": "back",
+                "start": 50.04,
+                "end": 50.28
+            },
+            {
+                "word": "into",
+                "start": 50.28,
+                "end": 50.52
+            },
+            {
+                "word": "the",
+                "start": 50.52,
+                "end": 50.64
+            },
+            {
+                "word": "system.",
+                "start": 50.64,
+                "end": 50.94
+            },
+            {
+                "word": "Yes.",
+                "start": 51.16,
+                "end": 51.4
+            },
+            {
+                "word": "The",
+                "start": 51.56,
+                "end": 51.96
+            },
+            {
+                "word": "1D",
+                "start": 51.96,
+                "end": 52.38
+            },
+            {
+                "word": "decision",
+                "start": 52.38,
+                "end": 52.88
+            },
+            {
+                "word": "feeds",
+                "start": 52.88,
+                "end": 53.6
+            },
+            {
+                "word": "back",
+                "start": 53.6,
+                "end": 53.84
+            },
+            {
+                "word": "into",
+                "start": 53.84,
+                "end": 54.02
+            },
+            {
+                "word": "the",
+                "start": 54.02,
+                "end": 54.14
+            },
+            {
+                "word": "4D",
+                "start": 54.14,
+                "end": 54.5
+            },
+            {
+                "word": "bracket",
+                "start": 54.5,
+                "end": 54.82
+            },
+            {
+                "word": "as",
+                "start": 54.82,
+                "end": 55.02
+            },
+            {
+                "word": "a",
+                "start": 55.02,
+                "end": 55.14
+            },
+            {
+                "word": "scalar",
+                "start": 55.14,
+                "end": 55.42
+            },
+            {
+                "word": "modifier.",
+                "start": 55.42,
+                "end": 56.04
+            },
+            {
+                "word": "I",
+                "start": 56.34,
+                "end": 56.88
+            },
+            {
+                "word": "think",
+                "start": 56.88,
+                "end": 57.02
+            },
+            {
+                "word": "of",
+                "start": 57.02,
+                "end": 57.12
+            },
+            {
+                "word": "it",
+                "start": 57.12,
+                "end": 57.18
+            },
+            {
+                "word": "like",
+                "start": 57.18,
+                "end": 57.36
+            },
+            {
+                "word": "an",
+                "start": 57.36,
+                "end": 57.56
+            },
+            {
+                "word": "angle",
+                "start": 57.56,
+                "end": 57.86
+            },
+            {
+                "word": "of",
+                "start": 57.86,
+                "end": 57.98
+            },
+            {
+                "word": "rotation.",
+                "start": 57.98,
+                "end": 58.38
+            },
+            {
+                "word": "It",
+                "start": 58.76,
+                "end": 59.3
+            },
+            {
+                "word": "takes",
+                "start": 59.3,
+                "end": 59.48
+            },
+            {
+                "word": "the",
+                "start": 59.48,
+                "end": 59.6
+            },
+            {
+                "word": "observer's",
+                "start": 59.6,
+                "end": 60.12
+            },
+            {
+                "word": "existing",
+                "start": 60.12,
+                "end": 60.58
+            },
+            {
+                "word": "4D",
+                "start": 60.58,
+                "end": 60.98
+            },
+            {
+                "word": "quaternion",
+                "start": 60.98,
+                "end": 61.64
+            },
+            {
+                "word": "generators",
+                "start": 61.64,
+                "end": 62.22
+            },
+            {
+                "word": "and",
+                "start": 62.22,
+                "end": 62.76
+            },
+            {
+                "word": "updates",
+                "start": 62.76,
+                "end": 63.1
+            },
+            {
+                "word": "them.",
+                "start": 63.1,
+                "end": 63.3
+            },
+            {
+                "word": "I",
+                "start": 63.64,
+                "end": 64.16
+            },
+            {
+                "word": "want",
+                "start": 64.16,
+                "end": 64.3
+            },
+            {
+                "word": "to",
+                "start": 64.3,
+                "end": 64.38
+            },
+            {
+                "word": "make",
+                "start": 64.38,
+                "end": 64.54
+            },
+            {
+                "word": "sure",
+                "start": 64.54,
+                "end": 64.74
+            },
+            {
+                "word": "I",
+                "start": 64.74,
+                "end": 64.92
+            },
+            {
+                "word": "understand",
+                "start": 64.92,
+                "end": 65.26
+            },
+            {
+                "word": "the",
+                "start": 65.26,
+                "end": 65.44
+            },
+            {
+                "word": "physics",
+                "start": 65.44,
+                "end": 65.68
+            },
+            {
+                "word": "of",
+                "start": 65.68,
+                "end": 65.88
+            },
+            {
+                "word": "this",
+                "start": 65.88,
+                "end": 66.12
+            },
+            {
+                "word": "feedback",
+                "start": 66.12,
+                "end": 66.48
+            },
+            {
+                "word": "loop.",
+                "start": 66.48,
+                "end": 66.78
+            },
+            {
+                "word": "If",
+                "start": 67.12,
+                "end": 67.66
+            },
+            {
+                "word": "I",
+                "start": 67.66,
+                "end": 67.82
+            },
+            {
+                "word": "am",
+                "start": 67.82,
+                "end": 67.96
+            },
+            {
+                "word": "in",
+                "start": 67.96,
+                "end": 68.1
+            },
+            {
+                "word": "my",
+                "start": 68.1,
+                "end": 68.3
+            },
+            {
+                "word": "4D",
+                "start": 68.3,
+                "end": 69.14
+            },
+            {
+                "word": "submarine",
+                "start": 69.14,
+                "end": 69.6
+            },
+            {
+                "word": "and",
+                "start": 69.6,
+                "end": 70.52
+            },
+            {
+                "word": "I",
+                "start": 70.52,
+                "end": 70.74
+            },
+            {
+                "word": "make",
+                "start": 70.74,
+                "end": 70.96
+            },
+            {
+                "word": "a",
+                "start": 70.96,
+                "end": 71.1
+            },
+            {
+                "word": "1D",
+                "start": 71.1,
+                "end": 71.9
+            },
+            {
+                "word": "binary",
+                "start": 71.9,
+                "end": 72.36
+            },
+            {
+                "word": "choice",
+                "start": 72.36,
+                "end": 72.84
+            },
+            {
+                "word": "to",
+                "start": 72.84,
+                "end": 73.06
+            },
+            {
+                "word": "interact",
+                "start": 73.06,
+                "end": 73.34
+            },
+            {
+                "word": "with",
+                "start": 73.34,
+                "end": 73.52
+            },
+            {
+                "word": "something",
+                "start": 73.52,
+                "end": 73.82
+            },
+            {
+                "word": "totally",
+                "start": 73.82,
+                "end": 74.74
+            },
+            {
+                "word": "alien",
+                "start": 74.74,
+                "end": 75.14
+            },
+            {
+                "word": "from",
+                "start": 75.14,
+                "end": 75.5
+            },
+            {
+                "word": "outside",
+                "start": 75.5,
+                "end": 75.84
+            },
+            {
+                "word": "my",
+                "start": 75.84,
+                "end": 76.02
+            },
+            {
+                "word": "hull,",
+                "start": 76.02,
+                "end": 76.26
+            },
+            {
+                "word": "something",
+                "start": 76.54,
+                "end": 77.04
+            },
+            {
+                "word": "from",
+                "start": 77.04,
+                "end": 77.26
+            },
+            {
+                "word": "the",
+                "start": 77.26,
+                "end": 77.38
+            },
+            {
+                "word": "non",
+                "start": 77.38,
+                "end": 77.64
+            },
+            {
+                "word": "-associative",
+                "start": 77.64,
+                "end": 78.22
+            },
+            {
+                "word": "8D",
+                "start": 78.22,
+                "end": 78.88
+            },
+            {
+                "word": "environment,",
+                "start": 78.88,
+                "end": 79.32
+            },
+            {
+                "word": "what",
+                "start": 79.54,
+                "end": 80.24
+            },
+            {
+                "word": "does",
+                "start": 80.24,
+                "end": 80.44
+            },
+            {
+                "word": "that",
+                "start": 80.44,
+                "end": 80.64
+            },
+            {
+                "word": "1D",
+                "start": 80.64,
+                "end": 81.0
+            },
+            {
+                "word": "choice",
+                "start": 81.0,
+                "end": 81.3
+            },
+            {
+                "word": "do",
+                "start": 81.3,
+                "end": 81.54
+            },
+            {
+                "word": "to",
+                "start": 81.54,
+                "end": 81.64
+            },
+            {
+                "word": "my",
+                "start": 81.64,
+                "end": 81.76
+            },
+            {
+                "word": "submarine?",
+                "start": 81.76,
+                "end": 82.08
+            },
+            {
+                "word": "It",
+                "start": 82.36,
+                "end": 82.74
+            },
+            {
+                "word": "doesn't",
+                "start": 82.74,
+                "end": 82.98
+            },
+            {
+                "word": "just",
+                "start": 82.98,
+                "end": 83.14
+            },
+            {
+                "word": "vibrate",
+                "start": 83.14,
+                "end": 83.52
+            },
+            {
+                "word": "the",
+                "start": 83.52,
+                "end": 83.64
+            },
+            {
+                "word": "hull.",
+                "start": 83.64,
+                "end": 83.82
+            },
+            {
+                "word": "That",
+                "start": 84.14,
+                "end": 84.78
+            },
+            {
+                "word": "feedback",
+                "start": 84.78,
+                "end": 85.12
+            },
+            {
+                "word": "loop",
+                "start": 85.12,
+                "end": 85.48
+            },
+            {
+                "word": "physically",
+                "start": 85.48,
+                "end": 86.06
+            },
+            {
+                "word": "rotates",
+                "start": 86.06,
+                "end": 86.48
+            },
+            {
+                "word": "your",
+                "start": 86.48,
+                "end": 86.66
+            },
+            {
+                "word": "entire",
+                "start": 86.66,
+                "end": 87.0
+            },
+            {
+                "word": "four",
+                "start": 87.0,
+                "end": 87.38
+            },
+            {
+                "word": "-dimensional",
+                "start": 87.38,
+                "end": 87.76
+            },
+            {
+                "word": "bracket",
+                "start": 87.76,
+                "end": 88.2
+            },
+            {
+                "word": "to",
+                "start": 88.2,
+                "end": 88.88
+            },
+            {
+                "word": "an",
+                "start": 88.88,
+                "end": 89.1
+            },
+            {
+                "word": "adjacent",
+                "start": 89.1,
+                "end": 89.4
+            },
+            {
+                "word": "frame",
+                "start": 89.4,
+                "end": 89.74
+            },
+            {
+                "word": "on",
+                "start": 89.74,
+                "end": 89.94
+            },
+            {
+                "word": "the",
+                "start": 89.94,
+                "end": 90.08
+            },
+            {
+                "word": "G2",
+                "start": 90.08,
+                "end": 90.56
+            },
+            {
+                "word": "over",
+                "start": 90.56,
+                "end": 90.86
+            },
+            {
+                "word": "SO4",
+                "start": 90.86,
+                "end": 91.42
+            },
+            {
+                "word": "manifold.",
+                "start": 91.42,
+                "end": 91.82
+            },
+            {
+                "word": "Let",
+                "start": 92.2,
+                "end": 92.72
+            },
+            {
+                "word": "me",
+                "start": 92.72,
+                "end": 92.82
+            },
+            {
+                "word": "process",
+                "start": 92.82,
+                "end": 93.16
+            },
+            {
+                "word": "the",
+                "start": 93.16,
+                "end": 93.34
+            },
+            {
+                "word": "magnitude",
+                "start": 93.34,
+                "end": 93.7
+            },
+            {
+                "word": "of",
+                "start": 93.7,
+                "end": 93.9
+            },
+            {
+                "word": "what",
+                "start": 93.9,
+                "end": 94.0
+            },
+            {
+                "word": "you",
+                "start": 94.0,
+                "end": 94.1
+            },
+            {
+                "word": "just",
+                "start": 94.1,
+                "end": 94.28
+            },
+            {
+                "word": "said.",
+                "start": 94.28,
+                "end": 94.46
+            },
+            {
+                "word": "Every",
+                "start": 94.98,
+                "end": 95.62
+            },
+            {
+                "word": "single",
+                "start": 95.62,
+                "end": 95.84
+            },
+            {
+                "word": "time",
+                "start": 95.84,
+                "end": 96.12
+            },
+            {
+                "word": "I",
+                "start": 96.12,
+                "end": 96.38
+            },
+            {
+                "word": "pull",
+                "start": 96.38,
+                "end": 96.58
+            },
+            {
+                "word": "that",
+                "start": 96.58,
+                "end": 96.78
+            },
+            {
+                "word": "1D",
+                "start": 96.78,
+                "end": 97.46
+            },
+            {
+                "word": "lever,",
+                "start": 97.46,
+                "end": 97.88
+            },
+            {
+                "word": "every",
+                "start": 98.38,
+                "end": 98.76
+            },
+            {
+                "word": "time",
+                "start": 98.76,
+                "end": 98.88
+            },
+            {
+                "word": "I",
+                "start": 98.88,
+                "end": 99.02
+            },
+            {
+                "word": "make",
+                "start": 99.02,
+                "end": 99.18
+            },
+            {
+                "word": "a",
+                "start": 99.18,
+                "end": 99.38
+            },
+            {
+                "word": "definitive",
+                "start": 99.38,
+                "end": 100.04
+            },
+            {
+                "word": "binary",
+                "start": 100.04,
+                "end": 100.54
+            },
+            {
+                "word": "choice,",
+                "start": 100.54,
+                "end": 101.1
+            },
+            {
+                "word": "the",
+                "start": 101.44,
+                "end": 101.9
+            },
+            {
+                "word": "recoil",
+                "start": 101.9,
+                "end": 102.34
+            },
+            {
+                "word": "violently",
+                "start": 102.34,
+                "end": 103.14
+            },
+            {
+                "word": "shifts",
+                "start": 103.14,
+                "end": 103.5
+            },
+            {
+                "word": "the",
+                "start": 103.5,
+                "end": 103.66
+            },
+            {
+                "word": "entire",
+                "start": 103.66,
+                "end": 104.0
+            },
+            {
+                "word": "angle",
+                "start": 104.0,
+                "end": 104.34
+            },
+            {
+                "word": "of",
+                "start": 104.34,
+                "end": 104.46
+            },
+            {
+                "word": "my",
+                "start": 104.46,
+                "end": 104.58
+            },
+            {
+                "word": "submarine",
+                "start": 104.58,
+                "end": 104.94
+            },
+            {
+                "word": "within",
+                "start": 104.94,
+                "end": 105.16
+            },
+            {
+                "word": "the",
+                "start": 105.16,
+                "end": 105.4
+            },
+            {
+                "word": "8D",
+                "start": 105.4,
+                "end": 105.84
+            },
+            {
+                "word": "ocean.",
+                "start": 105.84,
+                "end": 106.16
+            },
+            {
+                "word": "That",
+                "start": 106.16,
+                "end": 106.94
+            },
+            {
+                "word": "is",
+                "start": 106.94,
+                "end": 107.12
+            },
+            {
+                "word": "the",
+                "start": 107.12,
+                "end": 107.28
+            },
+            {
+                "word": "direct",
+                "start": 107.28,
+                "end": 107.54
+            },
+            {
+                "word": "consequence",
+                "start": 107.54,
+                "end": 108.0
+            },
+            {
+                "word": "of",
+                "start": 108.0,
+                "end": 108.24
+            },
+            {
+                "word": "the",
+                "start": 108.24,
+                "end": 108.32
+            },
+            {
+                "word": "mathematics.",
+                "start": 108.32,
+                "end": 108.7
+            },
+            {
+                "word": "You",
+                "start": 109.08,
+                "end": 109.64
+            },
+            {
+                "word": "are",
+                "start": 109.64,
+                "end": 109.76
+            },
+            {
+                "word": "actively,",
+                "start": 109.76,
+                "end": 110.28
+            },
+            {
+                "word": "constantly",
+                "start": 110.76,
+                "end": 111.38
+            },
+            {
+                "word": "steering",
+                "start": 111.38,
+                "end": 112.24
+            },
+            {
+                "word": "your",
+                "start": 112.24,
+                "end": 112.5
+            },
+            {
+                "word": "framework",
+                "start": 112.5,
+                "end": 112.82
+            },
+            {
+                "word": "of",
+                "start": 112.82,
+                "end": 113.04
+            },
+            {
+                "word": "reality",
+                "start": 113.04,
+                "end": 113.4
+            },
+            {
+                "word": "through",
+                "start": 113.4,
+                "end": 113.68
+            },
+            {
+                "word": "your",
+                "start": 113.68,
+                "end": 113.9
+            },
+            {
+                "word": "binary",
+                "start": 113.9,
+                "end": 114.22
+            },
+            {
+                "word": "choices.",
+                "start": 114.22,
+                "end": 114.64
+            },
+            {
+                "word": "Your",
+                "start": 114.92,
+                "end": 115.34
+            },
+            {
+                "word": "observation",
+                "start": 115.34,
+                "end": 115.9
+            },
+            {
+                "word": "changes",
+                "start": 115.9,
+                "end": 116.52
+            },
+            {
+                "word": "your",
+                "start": 116.52,
+                "end": 116.8
+            },
+            {
+                "word": "orientation.",
+                "start": 116.8,
+                "end": 117.32
+            },
+            {
+                "word": "This",
+                "start": 117.68,
+                "end": 118.06
+            },
+            {
+                "word": "bridges",
+                "start": 118.06,
+                "end": 118.28
+            },
+            {
+                "word": "the",
+                "start": 118.28,
+                "end": 118.48
+            },
+            {
+                "word": "gap",
+                "start": 118.48,
+                "end": 118.66
+            },
+            {
+                "word": "between",
+                "start": 118.66,
+                "end": 118.9
+            },
+            {
+                "word": "pure",
+                "start": 118.9,
+                "end": 119.32
+            },
+            {
+                "word": "math",
+                "start": 119.32,
+                "end": 119.64
+            },
+            {
+                "word": "and",
+                "start": 119.64,
+                "end": 119.8
+            },
+            {
+                "word": "human",
+                "start": 119.8,
+                "end": 120.0
+            },
+            {
+                "word": "psychology",
+                "start": 120.0,
+                "end": 120.48
+            },
+            {
+                "word": "in",
+                "start": 120.48,
+                "end": 120.68
+            },
+            {
+                "word": "such",
+                "start": 120.68,
+                "end": 121.14
+            },
+            {
+                "word": "a",
+                "start": 121.14,
+                "end": 121.3
+            },
+            {
+                "word": "profound",
+                "start": 121.3,
+                "end": 121.64
+            },
+            {
+                "word": "way.",
+                "start": 121.64,
+                "end": 121.88
+            },
+            {
+                "word": "Think",
+                "start": 122.32,
+                "end": 122.88
+            },
+            {
+                "word": "about",
+                "start": 122.88,
+                "end": 123.04
+            },
+            {
+                "word": "what",
+                "start": 123.04,
+                "end": 123.16
+            },
+            {
+                "word": "this",
+                "start": 123.16,
+                "end": 123.3
+            },
+            {
+                "word": "means",
+                "start": 123.3,
+                "end": 123.44
+            },
+            {
+                "word": "for",
+                "start": 123.44,
+                "end": 123.62
+            },
+            {
+                "word": "you,",
+                "start": 123.62,
+                "end": 123.72
+            },
+            {
+                "word": "the",
+                "start": 123.82,
+                "end": 123.88
+            },
+            {
+                "word": "listener.",
+                "start": 123.88,
+                "end": 124.12
+            },
+            {
+                "word": "Your",
+                "start": 124.96,
+                "end": 125.52
+            },
+            {
+                "word": "moment",
+                "start": 125.52,
+                "end": 125.88
+            },
+            {
+                "word": "-to",
+                "start": 125.88,
+                "end": 126.02
+            },
+            {
+                "word": "-moment",
+                "start": 126.02,
+                "end": 126.28
+            },
+            {
+                "word": "decisions,",
+                "start": 126.28,
+                "end": 126.72
+            },
+            {
+                "word": "what",
+                "start": 127.44,
+                "end": 127.72
+            },
+            {
+                "word": "you",
+                "start": 127.72,
+                "end": 127.84
+            },
+            {
+                "word": "choose",
+                "start": 127.84,
+                "end": 128.06
+            },
+            {
+                "word": "to",
+                "start": 128.06,
+                "end": 128.2
+            },
+            {
+                "word": "focus",
+                "start": 128.2,
+                "end": 128.46
+            },
+            {
+                "word": "on,",
+                "start": 128.46,
+                "end": 128.8
+            },
+            {
+                "word": "the",
+                "start": 129.26,
+                "end": 129.58
+            },
+            {
+                "word": "beliefs",
+                "start": 129.58,
+                "end": 129.88
+            },
+            {
+                "word": "you",
+                "start": 129.88,
+                "end": 130.06
+            },
+            {
+                "word": "accept",
+                "start": 130.06,
+                "end": 130.46
+            },
+            {
+                "word": "or",
+                "start": 130.46,
+                "end": 130.62
+            },
+            {
+                "word": "reject,",
+                "start": 130.62,
+                "end": 131.02
+            },
+            {
+                "word": "the",
+                "start": 131.28,
+                "end": 131.7
+            },
+            {
+                "word": "literal",
+                "start": 131.7,
+                "end": 132.12
+            },
+            {
+                "word": "binary",
+                "start": 132.12,
+                "end": 132.64
+            },
+            {
+                "word": "yes",
+                "start": 132.64,
+                "end": 133.1
+            },
+            {
+                "word": "-or",
+                "start": 133.1,
+                "end": 133.32
+            },
+            {
+                "word": "-no",
+                "start": 133.32,
+                "end": 133.5
+            },
+            {
+                "word": "choices",
+                "start": 133.5,
+                "end": 133.82
+            },
+            {
+                "word": "you",
+                "start": 133.82,
+                "end": 134.06
+            },
+            {
+                "word": "make",
+                "start": 134.06,
+                "end": 134.24
+            },
+            {
+                "word": "every",
+                "start": 134.24,
+                "end": 134.64
+            },
+            {
+                "word": "single",
+                "start": 134.64,
+                "end": 134.9
+            },
+            {
+                "word": "day,",
+                "start": 134.9,
+                "end": 135.14
+            },
+            {
+                "word": "are",
+                "start": 135.3,
+                "end": 135.74
+            },
+            {
+                "word": "not",
+                "start": 135.74,
+                "end": 135.92
+            },
+            {
+                "word": "just",
+                "start": 135.92,
+                "end": 136.18
+            },
+            {
+                "word": "abstract",
+                "start": 136.18,
+                "end": 136.6
+            },
+            {
+                "word": "thoughts.",
+                "start": 136.6,
+                "end": 137.1
+            },
+            {
+                "word": "They",
+                "start": 137.22,
+                "end": 137.68
+            },
+            {
+                "word": "are",
+                "start": 137.68,
+                "end": 137.86
+            },
+            {
+                "word": "literally",
+                "start": 137.86,
+                "end": 138.46
+            },
+            {
+                "word": "mathematically",
+                "start": 138.46,
+                "end": 139.34
+            },
+            {
+                "word": "reorienting",
+                "start": 140.24,
+                "end": 140.76
+            },
+            {
+                "word": "the",
+                "start": 140.76,
+                "end": 140.96
+            },
+            {
+                "word": "geometric",
+                "start": 140.96,
+                "end": 141.5
+            },
+            {
+                "word": "bracket",
+                "start": 141.5,
+                "end": 141.98
+            },
+            {
+                "word": "through",
+                "start": 141.98,
+                "end": 142.28
+            },
+            {
+                "word": "which",
+                "start": 142.28,
+                "end": 142.5
+            },
+            {
+                "word": "you",
+                "start": 142.5,
+                "end": 142.72
+            },
+            {
+                "word": "perceive",
+                "start": 142.72,
+                "end": 143.1
+            },
+            {
+                "word": "the",
+                "start": 143.1,
+                "end": 143.28
+            },
+            {
+                "word": "universe.",
+                "start": 143.28,
+                "end": 143.62
+            },
+            {
+                "word": "You",
+                "start": 143.86,
+                "end": 144.34
+            },
+            {
+                "word": "are",
+                "start": 144.34,
+                "end": 144.48
+            },
+            {
+                "word": "physically",
+                "start": 144.48,
+                "end": 145.04
+            },
+            {
+                "word": "building",
+                "start": 145.04,
+                "end": 145.54
+            },
+            {
+                "word": "and",
+                "start": 145.54,
+                "end": 145.78
+            },
+            {
+                "word": "rotating",
+                "start": 145.78,
+                "end": 146.22
+            },
+            {
+                "word": "your",
+                "start": 146.22,
+                "end": 146.5
+            },
+            {
+                "word": "reality",
+                "start": 146.5,
+                "end": 146.9
+            },
+            {
+                "word": "choice",
+                "start": 146.9,
+                "end": 147.28
+            },
+            {
+                "word": "by",
+                "start": 147.28,
+                "end": 147.46
+            },
+            {
+                "word": "choice.",
+                "start": 147.46,
+                "end": 147.84
+            },
+            {
+                "word": "It",
+                "start": 147.98,
+                "end": 148.14
+            },
+            {
+                "word": "gives",
+                "start": 148.14,
+                "end": 148.32
+            },
+            {
+                "word": "a",
+                "start": 148.32,
+                "end": 148.44
+            },
+            {
+                "word": "rigorous",
+                "start": 148.44,
+                "end": 148.76
+            },
+            {
+                "word": "mathematical",
+                "start": 148.76,
+                "end": 149.26
+            },
+            {
+                "word": "foundation",
+                "start": 149.26,
+                "end": 149.88
+            },
+            {
+                "word": "to",
+                "start": 149.88,
+                "end": 150.18
+            },
+            {
+                "word": "the",
+                "start": 150.18,
+                "end": 150.28
+            },
+            {
+                "word": "idea",
+                "start": 150.28,
+                "end": 150.52
+            },
+            {
+                "word": "that",
+                "start": 150.52,
+                "end": 150.72
+            },
+            {
+                "word": "our",
+                "start": 150.72,
+                "end": 150.88
+            },
+            {
+                "word": "choices",
+                "start": 150.88,
+                "end": 151.28
+            },
+            {
+                "word": "dictate",
+                "start": 151.28,
+                "end": 151.78
+            },
+            {
+                "word": "our",
+                "start": 151.78,
+                "end": 152.04
+            },
+            {
+                "word": "perspective.",
+                "start": 152.04,
+                "end": 152.52
+            },
+            {
+                "word": "But",
+                "start": 153.12,
+                "end": 153.64
+            },
+            {
+                "word": "up",
+                "start": 153.64,
+                "end": 154.12
+            },
+            {
+                "word": "until",
+                "start": 154.12,
+                "end": 154.3
+            },
+            {
+                "word": "now,",
+                "start": 154.3,
+                "end": 154.52
+            },
+            {
+                "word": "we",
+                "start": 154.7,
+                "end": 154.74
+            },
+            {
+                "word": "have",
+                "start": 154.74,
+                "end": 154.86
+            },
+            {
+                "word": "only",
+                "start": 154.86,
+                "end": 155.0
+            },
+            {
+                "word": "discussed",
+                "start": 155.0,
+                "end": 155.32
+            },
+            {
+                "word": "a",
+                "start": 155.32,
+                "end": 155.5
+            },
+            {
+                "word": "solitary",
+                "start": 155.5,
+                "end": 155.98
+            },
+            {
+                "word": "observer",
+                "start": 155.98,
+                "end": 156.42
+            },
+            {
+                "word": "in",
+                "start": 156.42,
+                "end": 156.66
+            },
+            {
+                "word": "a",
+                "start": 156.66,
+                "end": 156.78
+            },
+            {
+                "word": "void.",
+                "start": 156.78,
+                "end": 157.0
+            },
+            {
+                "word": "Okay,",
+                "start": 157.24,
+                "end": 157.62
+            },
+            {
+                "word": "so",
+                "start": 157.7,
+                "end": 157.8
+            },
+            {
+                "word": "that's",
+                "start": 157.8,
+                "end": 158.06
+            },
+            {
+                "word": "how",
+                "start": 158.06,
+                "end": 158.18
+            },
+            {
+                "word": "one",
+                "start": 158.18,
+                "end": 158.52
+            },
+            {
+                "word": "observer",
+                "start": 158.52,
+                "end": 158.86
+            },
+            {
+                "word": "works.",
+                "start": 158.86,
+                "end": 159.22
+            },
+            {
+                "word": "But",
+                "start": 159.38,
+                "end": 159.88
+            },
+            {
+                "word": "what",
+                "start": 159.88,
+                "end": 160.02
+            },
+            {
+                "word": "happens",
+                "start": 160.02,
+                "end": 160.3
+            },
+            {
+                "word": "when",
+                "start": 160.3,
+                "end": 160.44
+            },
+            {
+                "word": "two",
+                "start": 160.44,
+                "end": 160.64
+            },
+            {
+                "word": "observers",
+                "start": 160.64,
+                "end": 161.12
+            },
+            {
+                "word": "bump",
+                "start": 161.12,
+                "end": 161.38
+            },
+            {
+                "word": "into",
+                "start": 161.38,
+                "end": 161.58
+            },
+            {
+                "word": "each",
+                "start": 161.58,
+                "end": 161.78
+            },
+            {
+                "word": "other?",
+                "start": 161.78,
+                "end": 161.96
+            },
+            {
+                "word": "We",
+                "start": 162.14,
+                "end": 162.78
+            },
+            {
+                "word": "tackle",
+                "start": 162.78,
+                "end": 163.04
+            },
+            {
+                "word": "overlapping",
+                "start": 163.04,
+                "end": 163.7
+            },
+            {
+                "word": "realities",
+                "start": 163.7,
+                "end": 164.18
+            },
+            {
+                "word": "next.",
+                "start": 164.18,
+                "end": 164.52
+            }
+        ],
+        "_caption_words_sig": "b05ac42f71d5c6adc967c774304ae016",
+        "caption_chunks": [
+            {
+                "start": 1.7,
+                "end": 2.7,
+                "text": "the feedback loop.",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 1.7,
+                        "end": 1.78
+                    },
+                    {
+                        "word": "feedback",
+                        "start": 1.78,
+                        "end": 2.0
+                    },
+                    {
+                        "word": "loop.",
+                        "start": 2.0,
+                        "end": 2.3
+                    }
+                ]
+            },
+            {
+                "start": 2.7,
+                "end": 5.06,
+                "text": "your 1d choices don't just happen.",
+                "words": [
+                    {
+                        "word": "your",
+                        "start": 2.7,
+                        "end": 3.12
+                    },
+                    {
+                        "word": "1d",
+                        "start": 3.12,
+                        "end": 3.42
+                    },
+                    {
+                        "word": "choices",
+                        "start": 3.42,
+                        "end": 3.78
+                    },
+                    {
+                        "word": "don't",
+                        "start": 3.78,
+                        "end": 4.12
+                    },
+                    {
+                        "word": "just",
+                        "start": 4.12,
+                        "end": 4.34
+                    },
+                    {
+                        "word": "happen.",
+                        "start": 4.34,
+                        "end": 4.82
+                    }
+                ]
+            },
+            {
+                "start": 5.06,
+                "end": 7.88,
+                "text": "they rewrite your 4d reality.",
+                "words": [
+                    {
+                        "word": "they",
+                        "start": 5.06,
+                        "end": 5.68
+                    },
+                    {
+                        "word": "rewrite",
+                        "start": 5.68,
+                        "end": 6.22
+                    },
+                    {
+                        "word": "your",
+                        "start": 6.22,
+                        "end": 6.76
+                    },
+                    {
+                        "word": "4d",
+                        "start": 6.76,
+                        "end": 7.08
+                    },
+                    {
+                        "word": "reality.",
+                        "start": 7.08,
+                        "end": 7.54
+                    }
+                ]
+            },
+            {
+                "start": 7.88,
+                "end": 9.84,
+                "text": "the report emphasizes that this",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 7.88,
+                        "end": 8.44
+                    },
+                    {
+                        "word": "report",
+                        "start": 8.44,
+                        "end": 8.74
+                    },
+                    {
+                        "word": "emphasizes",
+                        "start": 8.74,
+                        "end": 9.24
+                    },
+                    {
+                        "word": "that",
+                        "start": 9.24,
+                        "end": 9.64
+                    },
+                    {
+                        "word": "this",
+                        "start": 9.64,
+                        "end": 9.84
+                    }
+                ]
+            },
+            {
+                "start": 9.84,
+                "end": 16.36,
+                "text": "logic cycle is deeply stateful.",
+                "words": [
+                    {
+                        "word": "logic",
+                        "start": 9.84,
+                        "end": 10.2
+                    },
+                    {
+                        "word": "cycle",
+                        "start": 10.2,
+                        "end": 10.56
+                    },
+                    {
+                        "word": "is",
+                        "start": 10.56,
+                        "end": 10.78
+                    },
+                    {
+                        "word": "deeply",
+                        "start": 10.78,
+                        "end": 11.12
+                    },
+                    {
+                        "word": "stateful.",
+                        "start": 11.12,
+                        "end": 11.66
+                    }
+                ]
+            },
+            {
+                "start": 16.36,
+                "end": 17.6,
+                "text": "it doesn't just go from 8",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 16.36,
+                        "end": 16.54
+                    },
+                    {
+                        "word": "doesn't",
+                        "start": 16.54,
+                        "end": 16.74
+                    },
+                    {
+                        "word": "just",
+                        "start": 16.74,
+                        "end": 16.88
+                    },
+                    {
+                        "word": "go",
+                        "start": 16.88,
+                        "end": 17.06
+                    },
+                    {
+                        "word": "from",
+                        "start": 17.06,
+                        "end": 17.32
+                    },
+                    {
+                        "word": "8",
+                        "start": 17.32,
+                        "end": 17.6
+                    }
+                ]
+            },
+            {
+                "start": 17.6,
+                "end": 19.0,
+                "text": "to 4 to 2 to 1",
+                "words": [
+                    {
+                        "word": "to",
+                        "start": 17.6,
+                        "end": 17.86
+                    },
+                    {
+                        "word": "4",
+                        "start": 17.86,
+                        "end": 18.12
+                    },
+                    {
+                        "word": "to",
+                        "start": 18.12,
+                        "end": 18.38
+                    },
+                    {
+                        "word": "2",
+                        "start": 18.38,
+                        "end": 18.56
+                    },
+                    {
+                        "word": "to",
+                        "start": 18.56,
+                        "end": 18.76
+                    },
+                    {
+                        "word": "1",
+                        "start": 18.76,
+                        "end": 19.0
+                    }
+                ]
+            },
+            {
+                "start": 19.0,
+                "end": 20.74,
+                "text": "and stop. it's a continuous",
+                "words": [
+                    {
+                        "word": "and",
+                        "start": 19.0,
+                        "end": 19.16
+                    },
+                    {
+                        "word": "stop.",
+                        "start": 19.16,
+                        "end": 19.54
+                    },
+                    {
+                        "word": "it's",
+                        "start": 19.76,
+                        "end": 20.2
+                    },
+                    {
+                        "word": "a",
+                        "start": 20.2,
+                        "end": 20.28
+                    },
+                    {
+                        "word": "continuous",
+                        "start": 20.28,
+                        "end": 20.74
+                    }
+                ]
+            },
+            {
+                "start": 20.74,
+                "end": 23.24,
+                "text": "dynamic loop. it goes from 4d",
+                "words": [
+                    {
+                        "word": "dynamic",
+                        "start": 20.74,
+                        "end": 21.34
+                    },
+                    {
+                        "word": "loop.",
+                        "start": 21.34,
+                        "end": 21.7
+                    },
+                    {
+                        "word": "it",
+                        "start": 21.88,
+                        "end": 22.3
+                    },
+                    {
+                        "word": "goes",
+                        "start": 22.3,
+                        "end": 22.48
+                    },
+                    {
+                        "word": "from",
+                        "start": 22.48,
+                        "end": 22.7
+                    },
+                    {
+                        "word": "4d",
+                        "start": 22.7,
+                        "end": 23.24
+                    }
+                ]
+            },
+            {
+                "start": 23.24,
+                "end": 25.36,
+                "text": "to 2d to 1d and then",
+                "words": [
+                    {
+                        "word": "to",
+                        "start": 23.24,
+                        "end": 23.8
+                    },
+                    {
+                        "word": "2d",
+                        "start": 23.8,
+                        "end": 24.22
+                    },
+                    {
+                        "word": "to",
+                        "start": 24.22,
+                        "end": 24.54
+                    },
+                    {
+                        "word": "1d",
+                        "start": 24.54,
+                        "end": 24.9
+                    },
+                    {
+                        "word": "and",
+                        "start": 24.9,
+                        "end": 25.24
+                    },
+                    {
+                        "word": "then",
+                        "start": 25.24,
+                        "end": 25.36
+                    }
+                ]
+            },
+            {
+                "start": 25.36,
+                "end": 27.62,
+                "text": "it feeds back into 4d.",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 25.36,
+                        "end": 25.48
+                    },
+                    {
+                        "word": "feeds",
+                        "start": 25.48,
+                        "end": 25.74
+                    },
+                    {
+                        "word": "back",
+                        "start": 25.74,
+                        "end": 26.24
+                    },
+                    {
+                        "word": "into",
+                        "start": 26.24,
+                        "end": 26.74
+                    },
+                    {
+                        "word": "4d.",
+                        "start": 26.74,
+                        "end": 27.2
+                    }
+                ]
+            },
+            {
+                "start": 27.62,
+                "end": 29.1,
+                "text": "right. and there is a severe",
+                "words": [
+                    {
+                        "word": "right.",
+                        "start": 27.62,
+                        "end": 28.0
+                    },
+                    {
+                        "word": "and",
+                        "start": 28.12,
+                        "end": 28.18
+                    },
+                    {
+                        "word": "there",
+                        "start": 28.18,
+                        "end": 28.3
+                    },
+                    {
+                        "word": "is",
+                        "start": 28.3,
+                        "end": 28.44
+                    },
+                    {
+                        "word": "a",
+                        "start": 28.44,
+                        "end": 28.58
+                    },
+                    {
+                        "word": "severe",
+                        "start": 28.58,
+                        "end": 29.1
+                    }
+                ]
+            },
+            {
+                "start": 29.1,
+                "end": 30.62,
+                "text": "mathematical issue we have to",
+                "words": [
+                    {
+                        "word": "mathematical",
+                        "start": 29.1,
+                        "end": 29.7
+                    },
+                    {
+                        "word": "issue",
+                        "start": 29.7,
+                        "end": 30.16
+                    },
+                    {
+                        "word": "we",
+                        "start": 30.16,
+                        "end": 30.34
+                    },
+                    {
+                        "word": "have",
+                        "start": 30.34,
+                        "end": 30.5
+                    },
+                    {
+                        "word": "to",
+                        "start": 30.5,
+                        "end": 30.62
+                    }
+                ]
+            },
+            {
+                "start": 30.62,
+                "end": 32.82,
+                "text": "resolve here. a 1d scalar value",
+                "words": [
+                    {
+                        "word": "resolve",
+                        "start": 30.62,
+                        "end": 30.94
+                    },
+                    {
+                        "word": "here.",
+                        "start": 30.94,
+                        "end": 31.14
+                    },
+                    {
+                        "word": "a",
+                        "start": 31.4,
+                        "end": 31.78
+                    },
+                    {
+                        "word": "1d",
+                        "start": 31.78,
+                        "end": 32.06
+                    },
+                    {
+                        "word": "scalar",
+                        "start": 32.06,
+                        "end": 32.42
+                    },
+                    {
+                        "word": "value",
+                        "start": 32.42,
+                        "end": 32.82
+                    }
+                ]
+            },
+            {
+                "start": 32.82,
+                "end": 34.78,
+                "text": "only has one degree of freedom.",
+                "words": [
+                    {
+                        "word": "only",
+                        "start": 32.82,
+                        "end": 33.16
+                    },
+                    {
+                        "word": "has",
+                        "start": 33.16,
+                        "end": 33.48
+                    },
+                    {
+                        "word": "one",
+                        "start": 33.48,
+                        "end": 33.84
+                    },
+                    {
+                        "word": "degree",
+                        "start": 33.84,
+                        "end": 34.1
+                    },
+                    {
+                        "word": "of",
+                        "start": 34.1,
+                        "end": 34.32
+                    },
+                    {
+                        "word": "freedom.",
+                        "start": 34.32,
+                        "end": 34.56
+                    }
+                ]
+            },
+            {
+                "start": 34.78,
+                "end": 37.02,
+                "text": "it is literally just a point",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 34.78,
+                        "end": 35.26
+                    },
+                    {
+                        "word": "is",
+                        "start": 35.26,
+                        "end": 35.44
+                    },
+                    {
+                        "word": "literally",
+                        "start": 35.44,
+                        "end": 36.22
+                    },
+                    {
+                        "word": "just",
+                        "start": 36.22,
+                        "end": 36.56
+                    },
+                    {
+                        "word": "a",
+                        "start": 36.56,
+                        "end": 36.72
+                    },
+                    {
+                        "word": "point",
+                        "start": 36.72,
+                        "end": 37.02
+                    }
+                ]
+            },
+            {
+                "start": 37.02,
+                "end": 38.74,
+                "text": "on a line representing a",
+                "words": [
+                    {
+                        "word": "on",
+                        "start": 37.02,
+                        "end": 37.38
+                    },
+                    {
+                        "word": "a",
+                        "start": 37.38,
+                        "end": 37.52
+                    },
+                    {
+                        "word": "line",
+                        "start": 37.52,
+                        "end": 37.8
+                    },
+                    {
+                        "word": "representing",
+                        "start": 37.8,
+                        "end": 38.56
+                    },
+                    {
+                        "word": "a",
+                        "start": 38.56,
+                        "end": 38.74
+                    }
+                ]
+            },
+            {
+                "start": 38.74,
+                "end": 41.1,
+                "text": "magnitude. okay. a single point",
+                "words": [
+                    {
+                        "word": "magnitude.",
+                        "start": 38.74,
+                        "end": 39.12
+                    },
+                    {
+                        "word": "okay.",
+                        "start": 39.72,
+                        "end": 40.28
+                    },
+                    {
+                        "word": "a",
+                        "start": 40.46,
+                        "end": 40.54
+                    },
+                    {
+                        "word": "single",
+                        "start": 40.54,
+                        "end": 40.72
+                    },
+                    {
+                        "word": "point",
+                        "start": 40.72,
+                        "end": 41.1
+                    }
+                ]
+            },
+            {
+                "start": 41.1,
+                "end": 42.74,
+                "text": "cannot miraculously generate a",
+                "words": [
+                    {
+                        "word": "cannot",
+                        "start": 41.1,
+                        "end": 41.4
+                    },
+                    {
+                        "word": "miraculously",
+                        "start": 41.4,
+                        "end": 42.08
+                    },
+                    {
+                        "word": "generate",
+                        "start": 42.08,
+                        "end": 42.48
+                    },
+                    {
+                        "word": "a",
+                        "start": 42.48,
+                        "end": 42.74
+                    }
+                ]
+            },
+            {
+                "start": 42.74,
+                "end": 44.36,
+                "text": "rich four -dimensional geometric",
+                "words": [
+                    {
+                        "word": "rich",
+                        "start": 42.74,
+                        "end": 42.92
+                    },
+                    {
+                        "word": "four",
+                        "start": 42.92,
+                        "end": 43.52
+                    },
+                    {
+                        "word": "-dimensional",
+                        "start": 43.52,
+                        "end": 43.88
+                    },
+                    {
+                        "word": "geometric",
+                        "start": 43.88,
+                        "end": 44.36
+                    }
+                ]
+            },
+            {
+                "start": 44.36,
+                "end": 45.9,
+                "text": "reality out of nothing.",
+                "words": [
+                    {
+                        "word": "reality",
+                        "start": 44.36,
+                        "end": 44.84
+                    },
+                    {
+                        "word": "out",
+                        "start": 44.84,
+                        "end": 45.08
+                    },
+                    {
+                        "word": "of",
+                        "start": 45.08,
+                        "end": 45.18
+                    },
+                    {
+                        "word": "nothing.",
+                        "start": 45.18,
+                        "end": 45.42
+                    }
+                ]
+            },
+            {
+                "start": 45.9,
+                "end": 47.76,
+                "text": "so what actually happens to that",
+                "words": [
+                    {
+                        "word": "so",
+                        "start": 45.9,
+                        "end": 46.46
+                    },
+                    {
+                        "word": "what",
+                        "start": 46.46,
+                        "end": 46.72
+                    },
+                    {
+                        "word": "actually",
+                        "start": 46.72,
+                        "end": 47.02
+                    },
+                    {
+                        "word": "happens",
+                        "start": 47.02,
+                        "end": 47.42
+                    },
+                    {
+                        "word": "to",
+                        "start": 47.42,
+                        "end": 47.62
+                    },
+                    {
+                        "word": "that",
+                        "start": 47.62,
+                        "end": 47.76
+                    }
+                ]
+            },
+            {
+                "start": 47.76,
+                "end": 49.9,
+                "text": "1d decision? it acts as a",
+                "words": [
+                    {
+                        "word": "1d",
+                        "start": 47.76,
+                        "end": 48.06
+                    },
+                    {
+                        "word": "decision?",
+                        "start": 48.06,
+                        "end": 48.44
+                    },
+                    {
+                        "word": "it",
+                        "start": 48.78,
+                        "end": 49.3
+                    },
+                    {
+                        "word": "acts",
+                        "start": 49.3,
+                        "end": 49.58
+                    },
+                    {
+                        "word": "as",
+                        "start": 49.58,
+                        "end": 49.72
+                    },
+                    {
+                        "word": "a",
+                        "start": 49.72,
+                        "end": 49.9
+                    }
+                ]
+            },
+            {
+                "start": 49.9,
+                "end": 51.36,
+                "text": "control parameter, doesn't it?",
+                "words": [
+                    {
+                        "word": "control",
+                        "start": 49.9,
+                        "end": 50.28
+                    },
+                    {
+                        "word": "parameter,",
+                        "start": 50.28,
+                        "end": 50.74
+                    },
+                    {
+                        "word": "doesn't",
+                        "start": 50.96,
+                        "end": 51.14
+                    },
+                    {
+                        "word": "it?",
+                        "start": 51.14,
+                        "end": 51.28
+                    }
+                ]
+            },
+            {
+                "start": 51.36,
+                "end": 52.86,
+                "text": "it feeds back into the system.",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 51.36,
+                        "end": 51.52
+                    },
+                    {
+                        "word": "feeds",
+                        "start": 51.52,
+                        "end": 51.74
+                    },
+                    {
+                        "word": "back",
+                        "start": 51.74,
+                        "end": 51.98
+                    },
+                    {
+                        "word": "into",
+                        "start": 51.98,
+                        "end": 52.22
+                    },
+                    {
+                        "word": "the",
+                        "start": 52.22,
+                        "end": 52.34
+                    },
+                    {
+                        "word": "system.",
+                        "start": 52.34,
+                        "end": 52.64
+                    }
+                ]
+            },
+            {
+                "start": 52.86,
+                "end": 55.54,
+                "text": "yes. the 1d decision feeds back",
+                "words": [
+                    {
+                        "word": "yes.",
+                        "start": 52.86,
+                        "end": 53.1
+                    },
+                    {
+                        "word": "the",
+                        "start": 53.26,
+                        "end": 53.66
+                    },
+                    {
+                        "word": "1d",
+                        "start": 53.66,
+                        "end": 54.08
+                    },
+                    {
+                        "word": "decision",
+                        "start": 54.08,
+                        "end": 54.58
+                    },
+                    {
+                        "word": "feeds",
+                        "start": 54.58,
+                        "end": 55.3
+                    },
+                    {
+                        "word": "back",
+                        "start": 55.3,
+                        "end": 55.54
+                    }
+                ]
+            },
+            {
+                "start": 55.54,
+                "end": 56.84,
+                "text": "into the 4d bracket as a",
+                "words": [
+                    {
+                        "word": "into",
+                        "start": 55.54,
+                        "end": 55.72
+                    },
+                    {
+                        "word": "the",
+                        "start": 55.72,
+                        "end": 55.84
+                    },
+                    {
+                        "word": "4d",
+                        "start": 55.84,
+                        "end": 56.2
+                    },
+                    {
+                        "word": "bracket",
+                        "start": 56.2,
+                        "end": 56.52
+                    },
+                    {
+                        "word": "as",
+                        "start": 56.52,
+                        "end": 56.72
+                    },
+                    {
+                        "word": "a",
+                        "start": 56.72,
+                        "end": 56.84
+                    }
+                ]
+            },
+            {
+                "start": 56.84,
+                "end": 58.88,
+                "text": "scalar modifier. i think of it",
+                "words": [
+                    {
+                        "word": "scalar",
+                        "start": 56.84,
+                        "end": 57.12
+                    },
+                    {
+                        "word": "modifier.",
+                        "start": 57.12,
+                        "end": 57.74
+                    },
+                    {
+                        "word": "i",
+                        "start": 58.04,
+                        "end": 58.58
+                    },
+                    {
+                        "word": "think",
+                        "start": 58.58,
+                        "end": 58.72
+                    },
+                    {
+                        "word": "of",
+                        "start": 58.72,
+                        "end": 58.82
+                    },
+                    {
+                        "word": "it",
+                        "start": 58.82,
+                        "end": 58.88
+                    }
+                ]
+            },
+            {
+                "start": 58.88,
+                "end": 60.46,
+                "text": "like an angle of rotation.",
+                "words": [
+                    {
+                        "word": "like",
+                        "start": 58.88,
+                        "end": 59.06
+                    },
+                    {
+                        "word": "an",
+                        "start": 59.06,
+                        "end": 59.26
+                    },
+                    {
+                        "word": "angle",
+                        "start": 59.26,
+                        "end": 59.56
+                    },
+                    {
+                        "word": "of",
+                        "start": 59.56,
+                        "end": 59.68
+                    },
+                    {
+                        "word": "rotation.",
+                        "start": 59.68,
+                        "end": 60.08
+                    }
+                ]
+            },
+            {
+                "start": 60.46,
+                "end": 62.28,
+                "text": "it takes the observer's existing",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 60.46,
+                        "end": 61.0
+                    },
+                    {
+                        "word": "takes",
+                        "start": 61.0,
+                        "end": 61.18
+                    },
+                    {
+                        "word": "the",
+                        "start": 61.18,
+                        "end": 61.3
+                    },
+                    {
+                        "word": "observer's",
+                        "start": 61.3,
+                        "end": 61.82
+                    },
+                    {
+                        "word": "existing",
+                        "start": 61.82,
+                        "end": 62.28
+                    }
+                ]
+            },
+            {
+                "start": 62.28,
+                "end": 64.46,
+                "text": "4d quaternion generators and",
+                "words": [
+                    {
+                        "word": "4d",
+                        "start": 62.28,
+                        "end": 62.68
+                    },
+                    {
+                        "word": "quaternion",
+                        "start": 62.68,
+                        "end": 63.34
+                    },
+                    {
+                        "word": "generators",
+                        "start": 63.34,
+                        "end": 63.92
+                    },
+                    {
+                        "word": "and",
+                        "start": 63.92,
+                        "end": 64.46
+                    }
+                ]
+            },
+            {
+                "start": 64.46,
+                "end": 66.24,
+                "text": "updates them. i want to make",
+                "words": [
+                    {
+                        "word": "updates",
+                        "start": 64.46,
+                        "end": 64.8
+                    },
+                    {
+                        "word": "them.",
+                        "start": 64.8,
+                        "end": 65.0
+                    },
+                    {
+                        "word": "i",
+                        "start": 65.34,
+                        "end": 65.86
+                    },
+                    {
+                        "word": "want",
+                        "start": 65.86,
+                        "end": 66.0
+                    },
+                    {
+                        "word": "to",
+                        "start": 66.0,
+                        "end": 66.08
+                    },
+                    {
+                        "word": "make",
+                        "start": 66.08,
+                        "end": 66.24
+                    }
+                ]
+            },
+            {
+                "start": 66.24,
+                "end": 67.58,
+                "text": "sure i understand the physics of",
+                "words": [
+                    {
+                        "word": "sure",
+                        "start": 66.24,
+                        "end": 66.44
+                    },
+                    {
+                        "word": "i",
+                        "start": 66.44,
+                        "end": 66.62
+                    },
+                    {
+                        "word": "understand",
+                        "start": 66.62,
+                        "end": 66.96
+                    },
+                    {
+                        "word": "the",
+                        "start": 66.96,
+                        "end": 67.14
+                    },
+                    {
+                        "word": "physics",
+                        "start": 67.14,
+                        "end": 67.38
+                    },
+                    {
+                        "word": "of",
+                        "start": 67.38,
+                        "end": 67.58
+                    }
+                ]
+            },
+            {
+                "start": 67.58,
+                "end": 68.82,
+                "text": "this feedback loop.",
+                "words": [
+                    {
+                        "word": "this",
+                        "start": 67.58,
+                        "end": 67.82
+                    },
+                    {
+                        "word": "feedback",
+                        "start": 67.82,
+                        "end": 68.18
+                    },
+                    {
+                        "word": "loop.",
+                        "start": 68.18,
+                        "end": 68.48
+                    }
+                ]
+            },
+            {
+                "start": 68.82,
+                "end": 70.84,
+                "text": "if i am in my 4d",
+                "words": [
+                    {
+                        "word": "if",
+                        "start": 68.82,
+                        "end": 69.36
+                    },
+                    {
+                        "word": "i",
+                        "start": 69.36,
+                        "end": 69.52
+                    },
+                    {
+                        "word": "am",
+                        "start": 69.52,
+                        "end": 69.66
+                    },
+                    {
+                        "word": "in",
+                        "start": 69.66,
+                        "end": 69.8
+                    },
+                    {
+                        "word": "my",
+                        "start": 69.8,
+                        "end": 70.0
+                    },
+                    {
+                        "word": "4d",
+                        "start": 70.0,
+                        "end": 70.84
+                    }
+                ]
+            },
+            {
+                "start": 70.84,
+                "end": 73.6,
+                "text": "submarine and i make a 1d",
+                "words": [
+                    {
+                        "word": "submarine",
+                        "start": 70.84,
+                        "end": 71.3
+                    },
+                    {
+                        "word": "and",
+                        "start": 71.3,
+                        "end": 72.22
+                    },
+                    {
+                        "word": "i",
+                        "start": 72.22,
+                        "end": 72.44
+                    },
+                    {
+                        "word": "make",
+                        "start": 72.44,
+                        "end": 72.66
+                    },
+                    {
+                        "word": "a",
+                        "start": 72.66,
+                        "end": 72.8
+                    },
+                    {
+                        "word": "1d",
+                        "start": 72.8,
+                        "end": 73.6
+                    }
+                ]
+            },
+            {
+                "start": 73.6,
+                "end": 75.22,
+                "text": "binary choice to interact with",
+                "words": [
+                    {
+                        "word": "binary",
+                        "start": 73.6,
+                        "end": 74.06
+                    },
+                    {
+                        "word": "choice",
+                        "start": 74.06,
+                        "end": 74.54
+                    },
+                    {
+                        "word": "to",
+                        "start": 74.54,
+                        "end": 74.76
+                    },
+                    {
+                        "word": "interact",
+                        "start": 74.76,
+                        "end": 75.04
+                    },
+                    {
+                        "word": "with",
+                        "start": 75.04,
+                        "end": 75.22
+                    }
+                ]
+            },
+            {
+                "start": 75.22,
+                "end": 77.2,
+                "text": "something totally alien from",
+                "words": [
+                    {
+                        "word": "something",
+                        "start": 75.22,
+                        "end": 75.52
+                    },
+                    {
+                        "word": "totally",
+                        "start": 75.52,
+                        "end": 76.44
+                    },
+                    {
+                        "word": "alien",
+                        "start": 76.44,
+                        "end": 76.84
+                    },
+                    {
+                        "word": "from",
+                        "start": 76.84,
+                        "end": 77.2
+                    }
+                ]
+            },
+            {
+                "start": 77.2,
+                "end": 78.24,
+                "text": "outside my hull,",
+                "words": [
+                    {
+                        "word": "outside",
+                        "start": 77.2,
+                        "end": 77.54
+                    },
+                    {
+                        "word": "my",
+                        "start": 77.54,
+                        "end": 77.72
+                    },
+                    {
+                        "word": "hull,",
+                        "start": 77.72,
+                        "end": 77.96
+                    }
+                ]
+            },
+            {
+                "start": 78.24,
+                "end": 79.34,
+                "text": "something from the non",
+                "words": [
+                    {
+                        "word": "something",
+                        "start": 78.24,
+                        "end": 78.74
+                    },
+                    {
+                        "word": "from",
+                        "start": 78.74,
+                        "end": 78.96
+                    },
+                    {
+                        "word": "the",
+                        "start": 78.96,
+                        "end": 79.08
+                    },
+                    {
+                        "word": "non",
+                        "start": 79.08,
+                        "end": 79.34
+                    }
+                ]
+            },
+            {
+                "start": 79.34,
+                "end": 81.24,
+                "text": "-associative 8d environment,",
+                "words": [
+                    {
+                        "word": "-associative",
+                        "start": 79.34,
+                        "end": 79.92
+                    },
+                    {
+                        "word": "8d",
+                        "start": 79.92,
+                        "end": 80.58
+                    },
+                    {
+                        "word": "environment,",
+                        "start": 80.58,
+                        "end": 81.02
+                    }
+                ]
+            },
+            {
+                "start": 81.24,
+                "end": 83.24,
+                "text": "what does that 1d choice do",
+                "words": [
+                    {
+                        "word": "what",
+                        "start": 81.24,
+                        "end": 81.94
+                    },
+                    {
+                        "word": "does",
+                        "start": 81.94,
+                        "end": 82.14
+                    },
+                    {
+                        "word": "that",
+                        "start": 82.14,
+                        "end": 82.34
+                    },
+                    {
+                        "word": "1d",
+                        "start": 82.34,
+                        "end": 82.7
+                    },
+                    {
+                        "word": "choice",
+                        "start": 82.7,
+                        "end": 83.0
+                    },
+                    {
+                        "word": "do",
+                        "start": 83.0,
+                        "end": 83.24
+                    }
+                ]
+            },
+            {
+                "start": 83.24,
+                "end": 84.06,
+                "text": "to my submarine?",
+                "words": [
+                    {
+                        "word": "to",
+                        "start": 83.24,
+                        "end": 83.34
+                    },
+                    {
+                        "word": "my",
+                        "start": 83.34,
+                        "end": 83.46
+                    },
+                    {
+                        "word": "submarine?",
+                        "start": 83.46,
+                        "end": 83.78
+                    }
+                ]
+            },
+            {
+                "start": 84.06,
+                "end": 85.84,
+                "text": "it doesn't just vibrate the hull.",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 84.06,
+                        "end": 84.44
+                    },
+                    {
+                        "word": "doesn't",
+                        "start": 84.44,
+                        "end": 84.68
+                    },
+                    {
+                        "word": "just",
+                        "start": 84.68,
+                        "end": 84.84
+                    },
+                    {
+                        "word": "vibrate",
+                        "start": 84.84,
+                        "end": 85.22
+                    },
+                    {
+                        "word": "the",
+                        "start": 85.22,
+                        "end": 85.34
+                    },
+                    {
+                        "word": "hull.",
+                        "start": 85.34,
+                        "end": 85.52
+                    }
+                ]
+            },
+            {
+                "start": 85.84,
+                "end": 87.76,
+                "text": "that feedback loop physically",
+                "words": [
+                    {
+                        "word": "that",
+                        "start": 85.84,
+                        "end": 86.48
+                    },
+                    {
+                        "word": "feedback",
+                        "start": 86.48,
+                        "end": 86.82
+                    },
+                    {
+                        "word": "loop",
+                        "start": 86.82,
+                        "end": 87.18
+                    },
+                    {
+                        "word": "physically",
+                        "start": 87.18,
+                        "end": 87.76
+                    }
+                ]
+            },
+            {
+                "start": 87.76,
+                "end": 89.08,
+                "text": "rotates your entire four",
+                "words": [
+                    {
+                        "word": "rotates",
+                        "start": 87.76,
+                        "end": 88.18
+                    },
+                    {
+                        "word": "your",
+                        "start": 88.18,
+                        "end": 88.36
+                    },
+                    {
+                        "word": "entire",
+                        "start": 88.36,
+                        "end": 88.7
+                    },
+                    {
+                        "word": "four",
+                        "start": 88.7,
+                        "end": 89.08
+                    }
+                ]
+            },
+            {
+                "start": 89.08,
+                "end": 90.8,
+                "text": "-dimensional bracket to an",
+                "words": [
+                    {
+                        "word": "-dimensional",
+                        "start": 89.08,
+                        "end": 89.46
+                    },
+                    {
+                        "word": "bracket",
+                        "start": 89.46,
+                        "end": 89.9
+                    },
+                    {
+                        "word": "to",
+                        "start": 89.9,
+                        "end": 90.58
+                    },
+                    {
+                        "word": "an",
+                        "start": 90.58,
+                        "end": 90.8
+                    }
+                ]
+            },
+            {
+                "start": 90.8,
+                "end": 92.56,
+                "text": "adjacent frame on the g2 over",
+                "words": [
+                    {
+                        "word": "adjacent",
+                        "start": 90.8,
+                        "end": 91.1
+                    },
+                    {
+                        "word": "frame",
+                        "start": 91.1,
+                        "end": 91.44
+                    },
+                    {
+                        "word": "on",
+                        "start": 91.44,
+                        "end": 91.64
+                    },
+                    {
+                        "word": "the",
+                        "start": 91.64,
+                        "end": 91.78
+                    },
+                    {
+                        "word": "g2",
+                        "start": 91.78,
+                        "end": 92.26
+                    },
+                    {
+                        "word": "over",
+                        "start": 92.26,
+                        "end": 92.56
+                    }
+                ]
+            },
+            {
+                "start": 92.56,
+                "end": 95.04,
+                "text": "so4 manifold. let me process the",
+                "words": [
+                    {
+                        "word": "so4",
+                        "start": 92.56,
+                        "end": 93.12
+                    },
+                    {
+                        "word": "manifold.",
+                        "start": 93.12,
+                        "end": 93.52
+                    },
+                    {
+                        "word": "let",
+                        "start": 93.9,
+                        "end": 94.42
+                    },
+                    {
+                        "word": "me",
+                        "start": 94.42,
+                        "end": 94.52
+                    },
+                    {
+                        "word": "process",
+                        "start": 94.52,
+                        "end": 94.86
+                    },
+                    {
+                        "word": "the",
+                        "start": 94.86,
+                        "end": 95.04
+                    }
+                ]
+            },
+            {
+                "start": 95.04,
+                "end": 96.68,
+                "text": "magnitude of what you just said.",
+                "words": [
+                    {
+                        "word": "magnitude",
+                        "start": 95.04,
+                        "end": 95.4
+                    },
+                    {
+                        "word": "of",
+                        "start": 95.4,
+                        "end": 95.6
+                    },
+                    {
+                        "word": "what",
+                        "start": 95.6,
+                        "end": 95.7
+                    },
+                    {
+                        "word": "you",
+                        "start": 95.7,
+                        "end": 95.8
+                    },
+                    {
+                        "word": "just",
+                        "start": 95.8,
+                        "end": 95.98
+                    },
+                    {
+                        "word": "said.",
+                        "start": 95.98,
+                        "end": 96.16
+                    }
+                ]
+            },
+            {
+                "start": 96.68,
+                "end": 98.48,
+                "text": "every single time i pull that",
+                "words": [
+                    {
+                        "word": "every",
+                        "start": 96.68,
+                        "end": 97.32
+                    },
+                    {
+                        "word": "single",
+                        "start": 97.32,
+                        "end": 97.54
+                    },
+                    {
+                        "word": "time",
+                        "start": 97.54,
+                        "end": 97.82
+                    },
+                    {
+                        "word": "i",
+                        "start": 97.82,
+                        "end": 98.08
+                    },
+                    {
+                        "word": "pull",
+                        "start": 98.08,
+                        "end": 98.28
+                    },
+                    {
+                        "word": "that",
+                        "start": 98.28,
+                        "end": 98.48
+                    }
+                ]
+            },
+            {
+                "start": 98.48,
+                "end": 100.88,
+                "text": "1d lever, every time i make",
+                "words": [
+                    {
+                        "word": "1d",
+                        "start": 98.48,
+                        "end": 99.16
+                    },
+                    {
+                        "word": "lever,",
+                        "start": 99.16,
+                        "end": 99.58
+                    },
+                    {
+                        "word": "every",
+                        "start": 100.08,
+                        "end": 100.46
+                    },
+                    {
+                        "word": "time",
+                        "start": 100.46,
+                        "end": 100.58
+                    },
+                    {
+                        "word": "i",
+                        "start": 100.58,
+                        "end": 100.72
+                    },
+                    {
+                        "word": "make",
+                        "start": 100.72,
+                        "end": 100.88
+                    }
+                ]
+            },
+            {
+                "start": 100.88,
+                "end": 103.14,
+                "text": "a definitive binary choice,",
+                "words": [
+                    {
+                        "word": "a",
+                        "start": 100.88,
+                        "end": 101.08
+                    },
+                    {
+                        "word": "definitive",
+                        "start": 101.08,
+                        "end": 101.74
+                    },
+                    {
+                        "word": "binary",
+                        "start": 101.74,
+                        "end": 102.24
+                    },
+                    {
+                        "word": "choice,",
+                        "start": 102.24,
+                        "end": 102.8
+                    }
+                ]
+            },
+            {
+                "start": 103.14,
+                "end": 105.36,
+                "text": "the recoil violently shifts the",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 103.14,
+                        "end": 103.6
+                    },
+                    {
+                        "word": "recoil",
+                        "start": 103.6,
+                        "end": 104.04
+                    },
+                    {
+                        "word": "violently",
+                        "start": 104.04,
+                        "end": 104.84
+                    },
+                    {
+                        "word": "shifts",
+                        "start": 104.84,
+                        "end": 105.2
+                    },
+                    {
+                        "word": "the",
+                        "start": 105.2,
+                        "end": 105.36
+                    }
+                ]
+            },
+            {
+                "start": 105.36,
+                "end": 106.64,
+                "text": "entire angle of my submarine",
+                "words": [
+                    {
+                        "word": "entire",
+                        "start": 105.36,
+                        "end": 105.7
+                    },
+                    {
+                        "word": "angle",
+                        "start": 105.7,
+                        "end": 106.04
+                    },
+                    {
+                        "word": "of",
+                        "start": 106.04,
+                        "end": 106.16
+                    },
+                    {
+                        "word": "my",
+                        "start": 106.16,
+                        "end": 106.28
+                    },
+                    {
+                        "word": "submarine",
+                        "start": 106.28,
+                        "end": 106.64
+                    }
+                ]
+            },
+            {
+                "start": 106.64,
+                "end": 107.86,
+                "text": "within the 8d ocean.",
+                "words": [
+                    {
+                        "word": "within",
+                        "start": 106.64,
+                        "end": 106.86
+                    },
+                    {
+                        "word": "the",
+                        "start": 106.86,
+                        "end": 107.1
+                    },
+                    {
+                        "word": "8d",
+                        "start": 107.1,
+                        "end": 107.54
+                    },
+                    {
+                        "word": "ocean.",
+                        "start": 107.54,
+                        "end": 107.86
+                    }
+                ]
+            },
+            {
+                "start": 107.86,
+                "end": 109.94,
+                "text": "that is the direct consequence of",
+                "words": [
+                    {
+                        "word": "that",
+                        "start": 107.86,
+                        "end": 108.64
+                    },
+                    {
+                        "word": "is",
+                        "start": 108.64,
+                        "end": 108.82
+                    },
+                    {
+                        "word": "the",
+                        "start": 108.82,
+                        "end": 108.98
+                    },
+                    {
+                        "word": "direct",
+                        "start": 108.98,
+                        "end": 109.24
+                    },
+                    {
+                        "word": "consequence",
+                        "start": 109.24,
+                        "end": 109.7
+                    },
+                    {
+                        "word": "of",
+                        "start": 109.7,
+                        "end": 109.94
+                    }
+                ]
+            },
+            {
+                "start": 109.94,
+                "end": 112.46,
+                "text": "the mathematics. you are actively,",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 109.94,
+                        "end": 110.02
+                    },
+                    {
+                        "word": "mathematics.",
+                        "start": 110.02,
+                        "end": 110.4
+                    },
+                    {
+                        "word": "you",
+                        "start": 110.78,
+                        "end": 111.34
+                    },
+                    {
+                        "word": "are",
+                        "start": 111.34,
+                        "end": 111.46
+                    },
+                    {
+                        "word": "actively,",
+                        "start": 111.46,
+                        "end": 111.98
+                    }
+                ]
+            },
+            {
+                "start": 112.46,
+                "end": 114.52,
+                "text": "constantly steering your framework",
+                "words": [
+                    {
+                        "word": "constantly",
+                        "start": 112.46,
+                        "end": 113.08
+                    },
+                    {
+                        "word": "steering",
+                        "start": 113.08,
+                        "end": 113.94
+                    },
+                    {
+                        "word": "your",
+                        "start": 113.94,
+                        "end": 114.2
+                    },
+                    {
+                        "word": "framework",
+                        "start": 114.2,
+                        "end": 114.52
+                    }
+                ]
+            },
+            {
+                "start": 114.52,
+                "end": 115.92,
+                "text": "of reality through your binary",
+                "words": [
+                    {
+                        "word": "of",
+                        "start": 114.52,
+                        "end": 114.74
+                    },
+                    {
+                        "word": "reality",
+                        "start": 114.74,
+                        "end": 115.1
+                    },
+                    {
+                        "word": "through",
+                        "start": 115.1,
+                        "end": 115.38
+                    },
+                    {
+                        "word": "your",
+                        "start": 115.38,
+                        "end": 115.6
+                    },
+                    {
+                        "word": "binary",
+                        "start": 115.6,
+                        "end": 115.92
+                    }
+                ]
+            },
+            {
+                "start": 115.92,
+                "end": 118.22,
+                "text": "choices. your observation changes",
+                "words": [
+                    {
+                        "word": "choices.",
+                        "start": 115.92,
+                        "end": 116.34
+                    },
+                    {
+                        "word": "your",
+                        "start": 116.62,
+                        "end": 117.04
+                    },
+                    {
+                        "word": "observation",
+                        "start": 117.04,
+                        "end": 117.6
+                    },
+                    {
+                        "word": "changes",
+                        "start": 117.6,
+                        "end": 118.22
+                    }
+                ]
+            },
+            {
+                "start": 118.22,
+                "end": 120.18,
+                "text": "your orientation. this bridges the",
+                "words": [
+                    {
+                        "word": "your",
+                        "start": 118.22,
+                        "end": 118.5
+                    },
+                    {
+                        "word": "orientation.",
+                        "start": 118.5,
+                        "end": 119.02
+                    },
+                    {
+                        "word": "this",
+                        "start": 119.38,
+                        "end": 119.76
+                    },
+                    {
+                        "word": "bridges",
+                        "start": 119.76,
+                        "end": 119.98
+                    },
+                    {
+                        "word": "the",
+                        "start": 119.98,
+                        "end": 120.18
+                    }
+                ]
+            },
+            {
+                "start": 120.18,
+                "end": 121.7,
+                "text": "gap between pure math and human",
+                "words": [
+                    {
+                        "word": "gap",
+                        "start": 120.18,
+                        "end": 120.36
+                    },
+                    {
+                        "word": "between",
+                        "start": 120.36,
+                        "end": 120.6
+                    },
+                    {
+                        "word": "pure",
+                        "start": 120.6,
+                        "end": 121.02
+                    },
+                    {
+                        "word": "math",
+                        "start": 121.02,
+                        "end": 121.34
+                    },
+                    {
+                        "word": "and",
+                        "start": 121.34,
+                        "end": 121.5
+                    },
+                    {
+                        "word": "human",
+                        "start": 121.5,
+                        "end": 121.7
+                    }
+                ]
+            },
+            {
+                "start": 121.7,
+                "end": 124.02,
+                "text": "psychology in such a profound way.",
+                "words": [
+                    {
+                        "word": "psychology",
+                        "start": 121.7,
+                        "end": 122.18
+                    },
+                    {
+                        "word": "in",
+                        "start": 122.18,
+                        "end": 122.38
+                    },
+                    {
+                        "word": "such",
+                        "start": 122.38,
+                        "end": 122.84
+                    },
+                    {
+                        "word": "a",
+                        "start": 122.84,
+                        "end": 123.0
+                    },
+                    {
+                        "word": "profound",
+                        "start": 123.0,
+                        "end": 123.34
+                    },
+                    {
+                        "word": "way.",
+                        "start": 123.34,
+                        "end": 123.58
+                    }
+                ]
+            },
+            {
+                "start": 124.02,
+                "end": 125.32,
+                "text": "think about what this means for",
+                "words": [
+                    {
+                        "word": "think",
+                        "start": 124.02,
+                        "end": 124.58
+                    },
+                    {
+                        "word": "about",
+                        "start": 124.58,
+                        "end": 124.74
+                    },
+                    {
+                        "word": "what",
+                        "start": 124.74,
+                        "end": 124.86
+                    },
+                    {
+                        "word": "this",
+                        "start": 124.86,
+                        "end": 125.0
+                    },
+                    {
+                        "word": "means",
+                        "start": 125.0,
+                        "end": 125.14
+                    },
+                    {
+                        "word": "for",
+                        "start": 125.14,
+                        "end": 125.32
+                    }
+                ]
+            },
+            {
+                "start": 125.32,
+                "end": 126.66,
+                "text": "you, the listener.",
+                "words": [
+                    {
+                        "word": "you,",
+                        "start": 125.32,
+                        "end": 125.42
+                    },
+                    {
+                        "word": "the",
+                        "start": 125.52,
+                        "end": 125.58
+                    },
+                    {
+                        "word": "listener.",
+                        "start": 125.58,
+                        "end": 125.82
+                    }
+                ]
+            },
+            {
+                "start": 126.66,
+                "end": 129.14,
+                "text": "your moment -to -moment decisions,",
+                "words": [
+                    {
+                        "word": "your",
+                        "start": 126.66,
+                        "end": 127.22
+                    },
+                    {
+                        "word": "moment",
+                        "start": 127.22,
+                        "end": 127.58
+                    },
+                    {
+                        "word": "-to",
+                        "start": 127.58,
+                        "end": 127.72
+                    },
+                    {
+                        "word": "-moment",
+                        "start": 127.72,
+                        "end": 127.98
+                    },
+                    {
+                        "word": "decisions,",
+                        "start": 127.98,
+                        "end": 128.42
+                    }
+                ]
+            },
+            {
+                "start": 129.14,
+                "end": 130.96,
+                "text": "what you choose to focus on,",
+                "words": [
+                    {
+                        "word": "what",
+                        "start": 129.14,
+                        "end": 129.42
+                    },
+                    {
+                        "word": "you",
+                        "start": 129.42,
+                        "end": 129.54
+                    },
+                    {
+                        "word": "choose",
+                        "start": 129.54,
+                        "end": 129.76
+                    },
+                    {
+                        "word": "to",
+                        "start": 129.76,
+                        "end": 129.9
+                    },
+                    {
+                        "word": "focus",
+                        "start": 129.9,
+                        "end": 130.16
+                    },
+                    {
+                        "word": "on,",
+                        "start": 130.16,
+                        "end": 130.5
+                    }
+                ]
+            },
+            {
+                "start": 130.96,
+                "end": 132.98,
+                "text": "the beliefs you accept or reject,",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 130.96,
+                        "end": 131.28
+                    },
+                    {
+                        "word": "beliefs",
+                        "start": 131.28,
+                        "end": 131.58
+                    },
+                    {
+                        "word": "you",
+                        "start": 131.58,
+                        "end": 131.76
+                    },
+                    {
+                        "word": "accept",
+                        "start": 131.76,
+                        "end": 132.16
+                    },
+                    {
+                        "word": "or",
+                        "start": 132.16,
+                        "end": 132.32
+                    },
+                    {
+                        "word": "reject,",
+                        "start": 132.32,
+                        "end": 132.72
+                    }
+                ]
+            },
+            {
+                "start": 132.98,
+                "end": 135.2,
+                "text": "the literal binary yes -or -no",
+                "words": [
+                    {
+                        "word": "the",
+                        "start": 132.98,
+                        "end": 133.4
+                    },
+                    {
+                        "word": "literal",
+                        "start": 133.4,
+                        "end": 133.82
+                    },
+                    {
+                        "word": "binary",
+                        "start": 133.82,
+                        "end": 134.34
+                    },
+                    {
+                        "word": "yes",
+                        "start": 134.34,
+                        "end": 134.8
+                    },
+                    {
+                        "word": "-or",
+                        "start": 134.8,
+                        "end": 135.02
+                    },
+                    {
+                        "word": "-no",
+                        "start": 135.02,
+                        "end": 135.2
+                    }
+                ]
+            },
+            {
+                "start": 135.2,
+                "end": 137.0,
+                "text": "choices you make every single day,",
+                "words": [
+                    {
+                        "word": "choices",
+                        "start": 135.2,
+                        "end": 135.52
+                    },
+                    {
+                        "word": "you",
+                        "start": 135.52,
+                        "end": 135.76
+                    },
+                    {
+                        "word": "make",
+                        "start": 135.76,
+                        "end": 135.94
+                    },
+                    {
+                        "word": "every",
+                        "start": 135.94,
+                        "end": 136.34
+                    },
+                    {
+                        "word": "single",
+                        "start": 136.34,
+                        "end": 136.6
+                    },
+                    {
+                        "word": "day,",
+                        "start": 136.6,
+                        "end": 136.84
+                    }
+                ]
+            },
+            {
+                "start": 137.0,
+                "end": 138.92,
+                "text": "are not just abstract thoughts.",
+                "words": [
+                    {
+                        "word": "are",
+                        "start": 137.0,
+                        "end": 137.44
+                    },
+                    {
+                        "word": "not",
+                        "start": 137.44,
+                        "end": 137.62
+                    },
+                    {
+                        "word": "just",
+                        "start": 137.62,
+                        "end": 137.88
+                    },
+                    {
+                        "word": "abstract",
+                        "start": 137.88,
+                        "end": 138.3
+                    },
+                    {
+                        "word": "thoughts.",
+                        "start": 138.3,
+                        "end": 138.8
+                    }
+                ]
+            },
+            {
+                "start": 138.92,
+                "end": 141.94,
+                "text": "they are literally mathematically",
+                "words": [
+                    {
+                        "word": "they",
+                        "start": 138.92,
+                        "end": 139.38
+                    },
+                    {
+                        "word": "are",
+                        "start": 139.38,
+                        "end": 139.56
+                    },
+                    {
+                        "word": "literally",
+                        "start": 139.56,
+                        "end": 140.16
+                    },
+                    {
+                        "word": "mathematically",
+                        "start": 140.16,
+                        "end": 141.04
+                    }
+                ]
+            },
+            {
+                "start": 141.94,
+                "end": 143.68,
+                "text": "reorienting the geometric bracket",
+                "words": [
+                    {
+                        "word": "reorienting",
+                        "start": 141.94,
+                        "end": 142.46
+                    },
+                    {
+                        "word": "the",
+                        "start": 142.46,
+                        "end": 142.66
+                    },
+                    {
+                        "word": "geometric",
+                        "start": 142.66,
+                        "end": 143.2
+                    },
+                    {
+                        "word": "bracket",
+                        "start": 143.2,
+                        "end": 143.68
+                    }
+                ]
+            },
+            {
+                "start": 143.68,
+                "end": 144.98,
+                "text": "through which you perceive the",
+                "words": [
+                    {
+                        "word": "through",
+                        "start": 143.68,
+                        "end": 143.98
+                    },
+                    {
+                        "word": "which",
+                        "start": 143.98,
+                        "end": 144.2
+                    },
+                    {
+                        "word": "you",
+                        "start": 144.2,
+                        "end": 144.42
+                    },
+                    {
+                        "word": "perceive",
+                        "start": 144.42,
+                        "end": 144.8
+                    },
+                    {
+                        "word": "the",
+                        "start": 144.8,
+                        "end": 144.98
+                    }
+                ]
+            },
+            {
+                "start": 144.98,
+                "end": 146.74,
+                "text": "universe. you are physically",
+                "words": [
+                    {
+                        "word": "universe.",
+                        "start": 144.98,
+                        "end": 145.32
+                    },
+                    {
+                        "word": "you",
+                        "start": 145.56,
+                        "end": 146.04
+                    },
+                    {
+                        "word": "are",
+                        "start": 146.04,
+                        "end": 146.18
+                    },
+                    {
+                        "word": "physically",
+                        "start": 146.18,
+                        "end": 146.74
+                    }
+                ]
+            },
+            {
+                "start": 146.74,
+                "end": 148.6,
+                "text": "building and rotating your reality",
+                "words": [
+                    {
+                        "word": "building",
+                        "start": 146.74,
+                        "end": 147.24
+                    },
+                    {
+                        "word": "and",
+                        "start": 147.24,
+                        "end": 147.48
+                    },
+                    {
+                        "word": "rotating",
+                        "start": 147.48,
+                        "end": 147.92
+                    },
+                    {
+                        "word": "your",
+                        "start": 147.92,
+                        "end": 148.2
+                    },
+                    {
+                        "word": "reality",
+                        "start": 148.2,
+                        "end": 148.6
+                    }
+                ]
+            },
+            {
+                "start": 148.6,
+                "end": 149.68,
+                "text": "choice by choice.",
+                "words": [
+                    {
+                        "word": "choice",
+                        "start": 148.6,
+                        "end": 148.98
+                    },
+                    {
+                        "word": "by",
+                        "start": 148.98,
+                        "end": 149.16
+                    },
+                    {
+                        "word": "choice.",
+                        "start": 149.16,
+                        "end": 149.54
+                    }
+                ]
+            },
+            {
+                "start": 149.68,
+                "end": 150.96,
+                "text": "it gives a rigorous mathematical",
+                "words": [
+                    {
+                        "word": "it",
+                        "start": 149.68,
+                        "end": 149.84
+                    },
+                    {
+                        "word": "gives",
+                        "start": 149.84,
+                        "end": 150.02
+                    },
+                    {
+                        "word": "a",
+                        "start": 150.02,
+                        "end": 150.14
+                    },
+                    {
+                        "word": "rigorous",
+                        "start": 150.14,
+                        "end": 150.46
+                    },
+                    {
+                        "word": "mathematical",
+                        "start": 150.46,
+                        "end": 150.96
+                    }
+                ]
+            },
+            {
+                "start": 150.96,
+                "end": 152.58,
+                "text": "foundation to the idea that our",
+                "words": [
+                    {
+                        "word": "foundation",
+                        "start": 150.96,
+                        "end": 151.58
+                    },
+                    {
+                        "word": "to",
+                        "start": 151.58,
+                        "end": 151.88
+                    },
+                    {
+                        "word": "the",
+                        "start": 151.88,
+                        "end": 151.98
+                    },
+                    {
+                        "word": "idea",
+                        "start": 151.98,
+                        "end": 152.22
+                    },
+                    {
+                        "word": "that",
+                        "start": 152.22,
+                        "end": 152.42
+                    },
+                    {
+                        "word": "our",
+                        "start": 152.42,
+                        "end": 152.58
+                    }
+                ]
+            },
+            {
+                "start": 152.58,
+                "end": 154.82,
+                "text": "choices dictate our perspective.",
+                "words": [
+                    {
+                        "word": "choices",
+                        "start": 152.58,
+                        "end": 152.98
+                    },
+                    {
+                        "word": "dictate",
+                        "start": 152.98,
+                        "end": 153.48
+                    },
+                    {
+                        "word": "our",
+                        "start": 153.48,
+                        "end": 153.74
+                    },
+                    {
+                        "word": "perspective.",
+                        "start": 153.74,
+                        "end": 154.22
+                    }
+                ]
+            },
+            {
+                "start": 154.82,
+                "end": 156.4,
+                "text": "but up until now,",
+                "words": [
+                    {
+                        "word": "but",
+                        "start": 154.82,
+                        "end": 155.34
+                    },
+                    {
+                        "word": "up",
+                        "start": 155.34,
+                        "end": 155.82
+                    },
+                    {
+                        "word": "until",
+                        "start": 155.82,
+                        "end": 156.0
+                    },
+                    {
+                        "word": "now,",
+                        "start": 156.0,
+                        "end": 156.22
+                    }
+                ]
+            },
+            {
+                "start": 156.4,
+                "end": 157.68,
+                "text": "we have only discussed a solitary",
+                "words": [
+                    {
+                        "word": "we",
+                        "start": 156.4,
+                        "end": 156.44
+                    },
+                    {
+                        "word": "have",
+                        "start": 156.44,
+                        "end": 156.56
+                    },
+                    {
+                        "word": "only",
+                        "start": 156.56,
+                        "end": 156.7
+                    },
+                    {
+                        "word": "discussed",
+                        "start": 156.7,
+                        "end": 157.02
+                    },
+                    {
+                        "word": "a",
+                        "start": 157.02,
+                        "end": 157.2
+                    },
+                    {
+                        "word": "solitary",
+                        "start": 157.2,
+                        "end": 157.68
+                    }
+                ]
+            },
+            {
+                "start": 157.68,
+                "end": 158.94,
+                "text": "observer in a void.",
+                "words": [
+                    {
+                        "word": "observer",
+                        "start": 157.68,
+                        "end": 158.12
+                    },
+                    {
+                        "word": "in",
+                        "start": 158.12,
+                        "end": 158.36
+                    },
+                    {
+                        "word": "a",
+                        "start": 158.36,
+                        "end": 158.48
+                    },
+                    {
+                        "word": "void.",
+                        "start": 158.48,
+                        "end": 158.7
+                    }
+                ]
+            },
+            {
+                "start": 158.94,
+                "end": 160.56,
+                "text": "okay, so that's how one observer",
+                "words": [
+                    {
+                        "word": "okay,",
+                        "start": 158.94,
+                        "end": 159.32
+                    },
+                    {
+                        "word": "so",
+                        "start": 159.4,
+                        "end": 159.5
+                    },
+                    {
+                        "word": "that's",
+                        "start": 159.5,
+                        "end": 159.76
+                    },
+                    {
+                        "word": "how",
+                        "start": 159.76,
+                        "end": 159.88
+                    },
+                    {
+                        "word": "one",
+                        "start": 159.88,
+                        "end": 160.22
+                    },
+                    {
+                        "word": "observer",
+                        "start": 160.22,
+                        "end": 160.56
+                    }
+                ]
+            },
+            {
+                "start": 160.56,
+                "end": 162.34,
+                "text": "works. but what happens when two",
+                "words": [
+                    {
+                        "word": "works.",
+                        "start": 160.56,
+                        "end": 160.92
+                    },
+                    {
+                        "word": "but",
+                        "start": 161.08,
+                        "end": 161.58
+                    },
+                    {
+                        "word": "what",
+                        "start": 161.58,
+                        "end": 161.72
+                    },
+                    {
+                        "word": "happens",
+                        "start": 161.72,
+                        "end": 162.0
+                    },
+                    {
+                        "word": "when",
+                        "start": 162.0,
+                        "end": 162.14
+                    },
+                    {
+                        "word": "two",
+                        "start": 162.14,
+                        "end": 162.34
+                    }
+                ]
+            },
+            {
+                "start": 162.34,
+                "end": 163.84,
+                "text": "observers bump into each other?",
+                "words": [
+                    {
+                        "word": "observers",
+                        "start": 162.34,
+                        "end": 162.82
+                    },
+                    {
+                        "word": "bump",
+                        "start": 162.82,
+                        "end": 163.08
+                    },
+                    {
+                        "word": "into",
+                        "start": 163.08,
+                        "end": 163.28
+                    },
+                    {
+                        "word": "each",
+                        "start": 163.28,
+                        "end": 163.48
+                    },
+                    {
+                        "word": "other?",
+                        "start": 163.48,
+                        "end": 163.66
+                    }
+                ]
+            },
+            {
+                "start": 163.84,
+                "end": 165.4,
+                "text": "we tackle overlapping",
+                "words": [
+                    {
+                        "word": "we",
+                        "start": 163.84,
+                        "end": 164.48
+                    },
+                    {
+                        "word": "tackle",
+                        "start": 164.48,
+                        "end": 164.74
+                    },
+                    {
+                        "word": "overlapping",
+                        "start": 164.74,
+                        "end": 165.4
+                    }
+                ]
+            },
+            {
+                "start": 165.4,
+                "end": 166.37,
+                "text": "realities next.",
+                "words": [
+                    {
+                        "word": "realities",
+                        "start": 165.4,
+                        "end": 165.88
+                    },
+                    {
+                        "word": "next.",
+                        "start": 165.88,
+                        "end": 166.22
+                    }
+                ]
+            }
+        ],
+        "_caption_sig": "555c957097d1ee2ce0c2b39b43616761",
+        "rendered_duration": 176.2,
+        "audio_duration": 170.46,
+        "intro_offset": 1.7,
+        "outro_duration": 5.0,
+        "source_start": 1326.77,
+        "source_end": 1487.84,
+        "_audio_sig": "b05ac42f71d5c6adc967c774304ae016",
+        "_compiled_sig": "e0ed3e81a64358c2f80eeafd88314775",
+        "infographic_scenes": [
+            {
+                "start": 0.0,
+                "end": 27.91,
+                "kind": "toc",
+                "title": "Feedback Loop",
+                "text": "The feedback loop",
+                "labels": [
+                    "FEEDBACK LOOP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "The feedback loop",
+                        "1d Scalar",
+                        "Angle of rotation",
+                        "G2 / SO(4) manifold",
+                        "Framework of Reality",
+                        "Overlapping Patches"
+                    ],
+                    "title": "Feedback Loop",
+                    "progress": 0.0,
+                    "stage_index": 0,
+                    "stage_count": 6,
+                    "toc_bright": 0,
+                    "toc_visible": 1
+                }
+            },
+            {
+                "start": 27.91,
+                "end": 55.82,
+                "kind": "toc",
+                "title": "Feedback Loop",
+                "text": "1d Scalar",
+                "labels": [
+                    "FEEDBACK LOOP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "The feedback loop",
+                        "1d Scalar",
+                        "Angle of rotation",
+                        "G2 / SO(4) manifold",
+                        "Framework of Reality",
+                        "Overlapping Patches"
+                    ],
+                    "title": "Feedback Loop",
+                    "progress": 0.2,
+                    "stage_index": 1,
+                    "stage_count": 6,
+                    "toc_bright": 1,
+                    "toc_visible": 2
+                }
+            },
+            {
+                "start": 55.82,
+                "end": 83.73,
+                "kind": "toc",
+                "title": "Feedback Loop",
+                "text": "Angle of rotation",
+                "labels": [
+                    "FEEDBACK LOOP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "The feedback loop",
+                        "1d Scalar",
+                        "Angle of rotation",
+                        "G2 / SO(4) manifold",
+                        "Framework of Reality",
+                        "Overlapping Patches"
+                    ],
+                    "title": "Feedback Loop",
+                    "progress": 0.4,
+                    "stage_index": 2,
+                    "stage_count": 6,
+                    "toc_bright": 2,
+                    "toc_visible": 3
+                }
+            },
+            {
+                "start": 83.73,
+                "end": 111.64,
+                "kind": "toc",
+                "title": "Feedback Loop",
+                "text": "G2 / SO(4) manifold",
+                "labels": [
+                    "FEEDBACK LOOP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "The feedback loop",
+                        "1d Scalar",
+                        "Angle of rotation",
+                        "G2 / SO(4) manifold",
+                        "Framework of Reality",
+                        "Overlapping Patches"
+                    ],
+                    "title": "Feedback Loop",
+                    "progress": 0.6,
+                    "stage_index": 3,
+                    "stage_count": 6,
+                    "toc_bright": 3,
+                    "toc_visible": 4
+                }
+            },
+            {
+                "start": 111.64,
+                "end": 139.55,
+                "kind": "toc",
+                "title": "Feedback Loop",
+                "text": "Framework of Reality",
+                "labels": [
+                    "FEEDBACK LOOP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "The feedback loop",
+                        "1d Scalar",
+                        "Angle of rotation",
+                        "G2 / SO(4) manifold",
+                        "Framework of Reality",
+                        "Overlapping Patches"
+                    ],
+                    "title": "Feedback Loop",
+                    "progress": 0.8,
+                    "stage_index": 4,
+                    "stage_count": 6,
+                    "toc_bright": 4,
+                    "toc_visible": 5
+                }
+            },
+            {
+                "start": 139.55,
+                "end": 170.46,
+                "kind": "toc",
+                "title": "Feedback Loop",
+                "text": "Overlapping Patches",
+                "labels": [
+                    "FEEDBACK LOOP"
+                ],
+                "archetype": "fresh-toc",
+                "footer_label": "TOC",
+                "visual": {
+                    "type": "toc",
+                    "items": [
+                        "The feedback loop",
+                        "1d Scalar",
+                        "Angle of rotation",
+                        "G2 / SO(4) manifold",
+                        "Framework of Reality",
+                        "Overlapping Patches"
+                    ],
+                    "title": "Feedback Loop",
+                    "progress": 1.0,
+                    "stage_index": 5,
+                    "stage_count": 6,
+                    "toc_bright": -1,
+                    "toc_visible": 6
+                }
+            }
+        ],
+        "infographic_ready": true,
+        "strip_final_sting": false,
+        "vertical_published": true,
+        "vertical_published_url": "https://github.com/ashutoshmjain/deepDive/blob/master/src/ddma/docs/episodes/253/clips/253-7-vertical.mp4",
+        "vertical_published_duration": 170.47
     },
     {
         "num": 8,
