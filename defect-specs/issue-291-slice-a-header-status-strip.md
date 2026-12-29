@@ -12,3 +12,4 @@ Parent Issue 290 architecture. Evidence ux-review 2026-12-28.
 
 ## Out of scope
 - Gating/dedupe/player (Slices B-D), Electron migration.
+- Brand title exactly "Beats Studio", not SHUTRI BEATS.
