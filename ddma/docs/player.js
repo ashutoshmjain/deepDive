@@ -248,8 +248,16 @@ async function filterAvailableClips() {
     const activeEp = episodesManifest.find(e => e.id === currentEpisodeId);
     const clipsDir = activeEp ? activeEp.clipsDir : 'assets/clips';
 
+    // Issue 289: one manifest at/above the vertical floor (ep >= 253).
+    // player.json is the ONLY availability source there — the episodes.json
+    // availableClips fast path goes stale on vertical publish (publish-vertical
+    // updates player.json/page only, never episodes.json; it missed 253-7),
+    // so it must not gate newer episodes. Legacy (< 253) keeps the fast path
+    // exactly as before.
+    const epNum = parseInt(currentEpisodeId, 10);
+    const oneManifest = !isNaN(epNum) && epNum >= 253;
     // Fast path: if manifest lists availableClips, use it directly (zero 404 probes!)
-    if (activeEp && Array.isArray(activeEp.availableClips) && activeEp.availableClips.length > 0) {
+    if (!oneManifest && activeEp && Array.isArray(activeEp.availableClips) && activeEp.availableClips.length > 0) {
         plan.forEach(clip => {
             clip.isAvailable = activeEp.availableClips.includes(clip.num);
         });
